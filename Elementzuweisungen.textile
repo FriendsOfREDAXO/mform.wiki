@@ -1,14 +1,30 @@
 Formular-Elemente können Attribute, Parameter oder Optionen zugewiesen bekommen. Dabei ist es vom Element Abhängig ob diese möglich oder nötig ist. Text-Input oder Hidden Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen zugewiesen bekommen.
 
+
+h2. Elementen Attribute, Parameter oder Optionen zuweisen
+
+Generell sind die Elementen Methoden so angelegt, dass Attribute, Parameter oder Optionen durch Arrays an die jeweiligen Konstruktoren übergeben werden können, zudem ist es aber auch möglich diese durch Aufruf ihrer eigenen Methoden hinzuzufügen.
+
+h3. Generelle Regel
+
+Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter oder Optionen dem erzeugten Element zugewiesen.*
+
+h3. Übergabe-Array
+
+Der Konstruktor der Methode "setAttributes" erwartet ein Übergabe-Array in welchem die Zuweisung mit Namen und Wert übergeben werden. 
+
+h6. Das Array ist wie folgt aufgebaut:
+
+<code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+
+h5. Hinweis:
+
+* In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden.
+
+
 h2. Elementen Attribute zuweisen
 
-Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute zugewiesen werden. Dabei gilt Folgende Regel: *Vom erzeugten Element bis zum nächsten werden alle durch "setAttributes" eingesetzte Attribute dem erzeugten Element zugewiesen*
-
-
-h4. Die “setAttributes” Methode nutzen
-
-Der Konstruktor der Methode "setAttributes" erwartet ein Übergabe-Array in welchem die Attribute mit Attribut-Namen und Attribut-Wert übergeben werden. Das Array ist wie folgt aufgebaut: <code> array('attribut_1_name'=>'attribut_1_wert', 'attribut_2_name'=>'attribut_2_wert') </code>
-In dem Übergabe-Array können beliebig viele Attribute erfasst werden.
+Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute zugewiesen werden.
 
 h6. Label, CSS-Style und CSS-Klassen-Definition werden durch "setAttributes" definiert:
 
