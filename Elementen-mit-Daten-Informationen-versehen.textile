@@ -1,3 +1,5 @@
+Formular-Elemente können Attribute, Parameter oder Optionen zugewiesen bekommen. Dabei ist es vom Element Abhängig ob diese möglich oder nötig ist. Text-Input oder Hidden Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen zugewiesen bekommen.
+
 h2. Elementen Attribute zuweisen
 
 Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute zugewiesen werden. Dabei gilt Folgende Regel: *Vom erzeugten Element bis zum nächsten werden alle durch "setAttributes" eingesetzte Attribute dem erzeugten Element zugewiesen*
