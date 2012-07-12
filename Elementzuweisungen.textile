@@ -45,16 +45,25 @@ h5. Hinweis:
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
 * Text-Input und Hidden Elemente
-** Input-Text
-** Hidden-Elementen
-* Select-, Multiselect-, Radio-, Check-Boxen
-* Link-, Linklist-, Media, Medialist-Buttons
-* Headlines, Descriptions
+** "addTextField"
+** "addHiddenField"
+** "addReadOnlyField"
+** "addTextAreaField"
+* Select Elemente
+** "addSelectField"
+** "addMultiSelectField"
+* Checkbox Elemente
+** "addCheckboxField"
+** "addRadioField"
+* System-Button Elemente
+** "addLinkField"
+** "addLinklistField"
+** "addMediaField"
+** "addMedialistField"
 
 h5. Hinweis:
 
-* Auch wenn Attribute für Link-, List- und Media-Buttons hinzugefügt werden können, werden diese jedoch nicht im HTML geschrieben.
-
+* Auch wenn Attribute für Link-, List- und Media-Buttons zugewiesen werden können, werden diese jedoch nicht im HTML geschrieben.
 
 h6. Alle zulässigen Attribut Typen:
 
@@ -72,10 +81,16 @@ Mit der Methode "setParameters" können System Button Elementen diverse Paramete
 
 h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
-* Link-Buttons
-* Linklisten-Buttons
-* Media-Buttons
-* Medialisten-Buttons
+* System-Button Elemente
+** "addLinkField"
+** "addLinklistField"
+** "addMediaField"
+** "addMedialistField"
+
+h5. Hinweis: 
+
+* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button Elemente eine Bedeutung.
+
 
 h6. Zulässige Parameter für Link-, und Linklisten-Buttons
 
@@ -97,3 +112,18 @@ h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
 h2. Elementen Optionen zuweisen
 
 Mit der Methode "addOptions" können Formular Elementen diverse Parameter zugewiesen werden.
+
+h6. Folgende Select- und Checkbox Elemente benötigen zwingend Optionen
+
+* Select Elemente
+** "addSelectField"
+** "addMultiSelectField"
+* Checkbox Elemente
+** "addCheckboxField"
+** "addRadioField"
+
+h5. Hinweis:
+
+* Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox Elemente eine Bedeutung. 
+* Select- und Checkbox Elemente Benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
+
