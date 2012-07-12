@@ -54,7 +54,7 @@ h5. Hinweis:
 * Auch wenn Attribute für Link-, List- und Media-Buttons hinzugefügt werden können, werden diese jedoch nicht im HTML geschrieben.
 
 
-h4. Alle zulässigen Attribut Typen
+h6. Alle zulässigen Attribut Typen:
 
 * label
 * style
@@ -66,5 +66,32 @@ h4. Alle zulässigen Attribut Typen
 
 h2. Elementen Parameter zuweisen
 
+Mit der Methode "setParameters" können System Button Elementen diverse Parameter zugewiesen werden.
+
+h6. Folgende System-Button-Elemente reagieren auf Parameter:
+
+* Link-Buttons
+* Linklisten-Buttons
+* Media-Buttons
+* Medialisten-Buttons
+
+h6. Zulässige Parameter für Link-, und Linklisten-Buttons
+
+* category
+* label
+
+<pre><code>  $objForm->setParameters(array('category'=>1,'label'=>'Interner Link'));</code></pre>
+
+h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
+
+* tpyes
+* preview
+* category
+* label
+
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));</code></pre>
+
 
 h2. Elementen Optionen zuweisen
+
+Mit der Methode "addOptions" können Formular Elementen diverse Parameter zugewiesen werden.
