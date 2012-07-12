@@ -1,4 +1,4 @@
-h2. Input-Typen als Formular Element
+h3. Input-Typen als Formular Element
 
 Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 4 Typen:
 
@@ -39,7 +39,7 @@ h6. Selbes Textfeld, Label wird durch die "setLabel" Methode und CSS-Style durch
   $objForm->setLabel('Name');</code></pre>
 
 
-h2. Attribute in Text-Input und Hidden Elementen
+h3. Attribute in Text-Input und Hidden Elementen
 
 h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
 
