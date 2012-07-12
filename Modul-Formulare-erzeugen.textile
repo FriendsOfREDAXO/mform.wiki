@@ -1,4 +1,4 @@
-MForm erzeugt Modul mit Hilfe der entsprechenden "mform" Klasse, diese benötigt ein Formular Objekt dann müssen entsprechend Formular Elemente als Methoden Aufruf erzeugt werden und letztlich wird das Formular geparst und kann per print oder echo ausgegeben werden.
+MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden "mform" Klasse, diese benötigt ein Formular-Objekt. Zudem müssen entsprechend Formular-Elemente durch Aufruf der jeweiligen Methoden erzeugt werden. Letztlich wird dann das Formular geparst und kann via print oder echo ausgegeben werden.
 
 
 h3. MForm Objekt-Initialisierung
