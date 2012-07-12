@@ -1,3 +1,5 @@
+h2. Elementen Attribute zuweisen
+
 Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute zugewiesen werden. Dabei gilt Folgende Regel: *Vom erzeugten Element bis zum nächsten werden alle durch "setAttributes" eingesetzte Attribute dem erzeugten Element zugewiesen*
 
 
@@ -42,3 +44,9 @@ h4. Alle zulässigen Attribut Typen
 * rel
 * alt
 * title
+
+
+h2. Elementen Parameter zuweisen
+
+
+h2. Elementen Optionen zuweisen
