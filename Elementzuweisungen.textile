@@ -11,7 +11,7 @@ Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächste
 
 h3. Übergabe-Array
 
-Der Konstruktor der Methode "setAttributes" erwartet ein Übergabe-Array in welchem die Zuweisung mit Namen und Wert übergeben werden. 
+Der Konstruktor der Methoden "setAttributes", "setParameter" und "addOptions" erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Namen und Wert übergeben werden.
 
 h6. Das Array ist wie folgt aufgebaut:
 
