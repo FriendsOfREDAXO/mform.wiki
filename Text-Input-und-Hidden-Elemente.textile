@@ -37,7 +37,7 @@ h6. Selbes Textfeld, Label wird durch die "setLabel" Methode und CSS-Style durch
   $objForm->setLabel('Name');</code></pre>
 
 
-h3. Attribute in Text-Input und Hidden Elementen
+h2. Attribute in Text-Input und Hidden Elementen
 
 h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
 
