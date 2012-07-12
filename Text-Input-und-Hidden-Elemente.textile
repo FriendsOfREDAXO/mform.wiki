@@ -2,10 +2,10 @@ h5. Input-Typen als Formular Element
 
 h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 4 Typen:
 
-* addTextField
-* addHiddenField
-* addReadOnlyField
-* addTextAreaField
+* "addTextField"
+* "addHiddenField"
+* "addReadOnlyField"
+* "addTextAreaField"
 
 Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,'REX_VALUE[ID]',$arrAttributes)
 
