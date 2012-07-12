@@ -1,6 +1,6 @@
-h3. Input-Typen als Formular Element
+h5. Input-Typen als Formular Element
 
-Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 4 Typen:
+h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 4 Typen:
 
 * addTextField
 * addHiddenField
