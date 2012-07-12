@@ -27,3 +27,9 @@ h5. Hinweis:
 
 h4. Alle zulässigen Attribut Typen
 
+* label
+* style
+* class
+* rel
+* alt
+* title
