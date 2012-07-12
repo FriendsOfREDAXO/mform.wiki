@@ -1,1 +1,21 @@
 Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute zugewiesen werden. Dabei gilt Folgende Regel: *Vom erzeugten Element bis zum nächsten werden alle durch "setAttributes" eingesetzte Attribute dem erzeugten Element zugewiesen*
+
+
+h4. Die “setAttributes” Methode nutzen
+
+Der Konstruktor der Methode "setAttributes" erwartet ein Übergabe-Array in welchem die Attribute mit Attribut-Namen und Attribut-Wert übergeben werden. Das Array ist wie folgt aufgebaut: <code> array('attribut_1_name'=>'attribut_1_wert', 'attribut_2_name'=>'attribut_2_wert') </code>
+
+<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+  $objForm->setAttributes(array('label'=>'Label Name', 'style'=>'width:200px', 'class'=>'text_input_feld'));
+</code></pre>
+
+h5. Hinweis:
+
+* das Attribut "label" ersetzt die "setLabel" Methode.
+
+Attribute können Folenden Formular-Elementen zugewiesen werden:
+
+* Input-Text und Hidden-Elementen
+* Select-, Multiselect-, Radio-, Check-Boxen
+* Link-, Linklist-, Media, Medialist-Buttons
+* Headlines, Descriptions
