@@ -73,3 +73,12 @@ h6. Einfaches Text Input-Element, CSS-Style und CSS-Klassen-Definition werden je
 <pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setAttributes(array('class'=>'text_input_feld')); </code></pre>
+
+h4. Erlaubte Attribut Typen für Input und Hidden Elemente
+
+* label
+* style
+* class
+* rel
+* alt
+* title
