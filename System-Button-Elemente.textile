@@ -1,0 +1,10 @@
+
+<pre><code>   $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
+
+  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
+
+  $objForm->addMediaField(3,'REX_FILE[3]');
+  $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
+  $objForm->setCategory(4);
+  $objForm->setLabel('Bild 3');
+</code></pre>
