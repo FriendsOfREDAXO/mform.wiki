@@ -1,11 +1,13 @@
+h2. Input-Typen als Formular Element
+
 Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 4 Typen:
 
 * addTextField
 * addHiddenField
 * addReadOnlyField
 * addTextAreaField
-	
-Der Konstruktor der Methode erwartet Parameter/Variablen nach folgendem Schema: (ID,'REX_VALUE[ID]',$arrAttributes)
+
+Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,'REX_VALUE[ID]',$arrAttributes)
 
 * ID => <code> 1 </code>
 * 'REX_VALUE[ID]' => <code> 'REX_VALUE[1]' </code>
