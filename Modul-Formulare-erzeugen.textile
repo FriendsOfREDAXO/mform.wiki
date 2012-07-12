@@ -26,7 +26,7 @@ Wurden alle Elemente definiert muss final das Formular geparst und angezeigt wer
 
 
 
-h2. Beispiel Modul Input
+h3. Beispiel Modul Input
 
 <pre><code><?php
   $objForm = new mform();
