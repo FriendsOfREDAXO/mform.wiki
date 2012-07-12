@@ -23,3 +23,7 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 h5. Hinweis:
 
 * Auch wenn Attribute für Link-, List- und Media-Buttons hinzugefügt werden können, werden diese jedoch nicht im HTML geschrieben.
+
+
+h4. Alle zulässigen Attribut Typen
+
