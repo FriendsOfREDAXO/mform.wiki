@@ -44,8 +44,9 @@ h5. Hinweis:
 
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
-* * Input-Text
-* * Hidden-Elementen
+* Text-Input und Hidden Elemente
+** Input-Text
+** Hidden-Elementen
 * Select-, Multiselect-, Radio-, Check-Boxen
 * Link-, Linklist-, Media, Medialist-Buttons
 * Headlines, Descriptions
