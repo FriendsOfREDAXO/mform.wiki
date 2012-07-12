@@ -1,0 +1,3 @@
+MForm ist ein Redaxo Addon, welches das Erstellen von Modul-Formularen erheblich erleichtert. Dabei nutzt MForm Templates  welche es dem Administrator ermöglichen den Modul-Style seinen Vorstellungen anzupassen. MForm stellt alle wesentlichen Modul-Input-Formular Elemente bereit welche sich recht einfach einbinden lassen.
+
+In diesem Wiki sind detaillierte Beschreibungen wie Modul-Input-Formulare mit beliebigen Elementen versehen werden können hinterlegt.
