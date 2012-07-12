@@ -8,14 +8,14 @@ h3. MForm Objekt-Initialisierung
 <pre><code>  $objForm = new mform();
 </code></pre>
 
+
 h3. MForm Element-Erzeugung
 
 Nach dem das Formular-Objekt initialisiert wurde können Element erzeugt werden in dem entsprechende Element-Methoden aufgerufen werden.
 
-h6. Beispiel:
-
 <pre><code>  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
+
 
 h3. MForm Formular-Parsing und Anzeige
 
@@ -23,6 +23,8 @@ Wurden alle Elemente definiert muss final das Formular geparst und angezeigt wer
 
 <pre><code>  echo $objForm->show_mform();
 </code></pre>
+
+
 
 h2. Beispiel Modul Input
 
