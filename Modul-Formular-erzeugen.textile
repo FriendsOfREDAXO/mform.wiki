@@ -1,0 +1,34 @@
+MForm erzeugt Modul mit Hilfe der entsprechenden "mform" Klasse, diese benötigt ein Formular Objekt dann müssen entsprechend Formular Elemente als Methoden Aufruf erzeugt werden und letztlich wird das Formular geparst und kann per print oder echo ausgegeben werden.
+
+
+h3. MForm Objekt-Initialisierung
+
+Ähnlich wie z.B. rex_form muss auch für MForm ein Objekt initialisiert werden.
+
+<pre><code>  $objForm = new mform();
+</code></pre>
+
+h3. MForm Element-Erzeugung
+
+Nach dem das Formular-Objekt initialisiert wurde können Element erzeugt werden in dem entsprechende Element-Methoden aufgerufen werden.
+
+h6. Beispiel:
+
+<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
+</code></pre>
+
+h3. MForm Formular-Parsing und Anzeige
+
+Wurden alle Elemente definiert muss final das Formular geparst und angezeigt werden.
+
+<pre><code>  echo $objForm->show_mform();
+</code></pre>
+
+h2. Beispiel Modul Input
+
+<pre><code><?php
+  $objForm = new mform();
+  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
+  echo $objForm->show_mform();
+?>
+</code></pre>
