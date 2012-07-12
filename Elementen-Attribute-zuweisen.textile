@@ -13,7 +13,7 @@ h5. Hinweis:
 
 * das Attribut "label" ersetzt die "setLabel" Methode.
 
-Attribute können Folenden Formular-Elementen zugewiesen werden:
+h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
 * Input-Text und Hidden-Elementen
 * Select-, Multiselect-, Radio-, Check-Boxen
