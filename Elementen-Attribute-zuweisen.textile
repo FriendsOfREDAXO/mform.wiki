@@ -19,3 +19,7 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 * Select-, Multiselect-, Radio-, Check-Boxen
 * Link-, Linklist-, Media, Medialist-Buttons
 * Headlines, Descriptions
+
+h5. Hinweis:
+
+* Auch wenn Attribute für Link-, List- und Media-Buttons hinzugefügt werden können, werden diese jedoch nicht im HTML geschrieben.
