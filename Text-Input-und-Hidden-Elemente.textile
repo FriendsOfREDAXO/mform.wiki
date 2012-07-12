@@ -1,4 +1,4 @@
-Die Gruppe Text-Input und Hidden Elemente umschließt alle Texteingabe Formular Elemente durch welche Text-Strings erfasst werden können. Ob einzeiliges Eingabefeld oder mehrzeilige Textarea ist abhängig von der Methode die jeweils aufgerufen wird.
+Die Gruppe Text-Input und Hidden Elemente umschließt alle Texteingabe Formular Elemente durch welche Text-Strings erfasst werden können.
 
 h2. Input-Typen als Formular Element
 
