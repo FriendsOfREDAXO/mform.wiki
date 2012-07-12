@@ -1,5 +1,4 @@
-
-<pre><code>   $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
 
   $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
 
