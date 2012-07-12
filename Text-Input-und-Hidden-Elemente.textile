@@ -1,4 +1,4 @@
-h5. Input-Typen als Formular Element
+h2. Input-Typen als Formular Element
 
 h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 4 Typen:
 
