@@ -1,4 +1,15 @@
 <pre><code><?php
+ /*
+ MODUL INPUT DEMO
+ 
+ @copyright  Copyright (c) 2011 by Doerr Softwaredevelopment
+ @author     Joachim Doerr <mail@doerr-softwaredevelopment.com>
+ @version    1.0.3
+
+ @rex_param  id     1
+ @rex_param  name   001 - MODUL INPUT DEMO
+ */
+ 
  // instanziieren
  $objForm = new mform();
  
