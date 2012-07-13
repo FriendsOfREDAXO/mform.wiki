@@ -1,9 +1,49 @@
-<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
+Die Gruppe der System-Button-Elemente enthält alle Redaxo eigenen Link und Medien Buttons, dazu gehören Einzel Buttons und auch Listen Buttons.
 
-  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
+h2. System Buttons als Formular Elemente
 
-  $objForm->addMediaField(3,'REX_FILE[3]');
+h6. Die unterschiedlichen System Buttons werden jeweils durch ihre eigene Methoden angesteuert, es stehen 4 System-Button-Elemente zur Verfügung:
+
+* "addLinkField"
+* "addLinklistField"
+* "addMediaField"
+* "addMedialistField"
+
+Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,‘REX_TYP[ID]’,$arrParameters,CAT_ID,$arrAttributes)
+
+* ID => <code> 1 </code>
+* 'REX_TYP[ID]' => <code> 'REX_LINK[1]' </code> <code> 'REX_LINKLIST[1]' </code> <code> 'REX_FILE[1]' </code> <code> 'REX_MEDIALIST[1]' </code>
+* $arrParameters => <code> array('types'=>'gif,jpg','preview'=>1) </code>
+* CAT_ID => <code> 1 </code>
+* $arrAttributes => <code> array('label'=>'Label Name') </code>
+
+h5. Hinweis:
+
+* die ersten 2 Übergabewerte sind Pflichtwerde
+* die weiteren Übergabewerte ist optional
+* als Parameter und Attribute können nur Arrays übergeben werden
+* "label" ist das einzige zulässige Attribut für die System-Button-Elemente
+* der erste Wert ID muss der REX_TYP_ID entsprechen
+* folgend werden die Beispiel-Werte eingesetzt
+
+
+h6. Link-Button
+
+h6. Linklisten-Button 
+
+h6. Media-Button
+
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
+</code></pre>
+
+<pre><code>  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
+
+</code></pre>
+
+<pre><code>  $objForm->addMediaField(3,'REX_FILE[3]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
-  $objForm->setCategory(4);
+  $objForm->setCategory(1);
   $objForm->setLabel('Bild 3');
 </code></pre>
+
+h6. Medialisten-Button
