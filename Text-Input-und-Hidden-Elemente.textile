@@ -6,8 +6,9 @@ h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" ange
 
 * "addTextField"
 * "addHiddenField"
-* "addReadOnlyField"
 * "addTextAreaField"
+* "addTextReadOnlyField"
+* "addTextAreaReadOnlyField"
 
 Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,'REX_VALUE[ID]',$arrAttributes)
 
@@ -44,7 +45,7 @@ h6. Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttribut
 
 h3. Hidden-Input Element
 
-h3. Readonly-Input Element
+h3. Readonly-Input Elemente
 
 h3. Textarea Element
 
