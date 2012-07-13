@@ -47,8 +47,9 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 * Text-Input und Hidden Elemente
 ** "addTextField"
 ** "addHiddenField"
-** "addReadOnlyField"
 ** "addTextAreaField"
+** "addTextReadOnlyField"
+** "addTextAreaReadOnlyField"
 * Select Elemente
 ** "addSelectField"
 ** "addMultiSelectField"
