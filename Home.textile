@@ -19,4 +19,4 @@ h4. Inhalt
 * Template System
 ** "Templates für Modul-Input-Style"
 * 
-** Formular Erstellung durch die alte Functions-Methode
+** Formular Erstellung durch die Functions-Methode
