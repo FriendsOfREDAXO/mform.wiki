@@ -42,6 +42,8 @@ h6. Types & Preview werden als $arrParameters, Category als CAT_ID und Label als
 <pre><code>  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
 </code></pre>
 
+h6. Types & Preview werden durch die "setParameters" Methode, CAT_ID durch die "setCategory" Methode und Label durch die "setLabel" Methode erfasst:
+
 <pre><code>  $objForm->addMediaField(3,'REX_FILE[3]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
   $objForm->setCategory(1);
