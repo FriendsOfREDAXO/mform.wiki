@@ -16,3 +16,5 @@ h4. Inhalt
 ** "Radio und Checkbox Elemente":https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente 
 ** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
 ** "Text Elemente"
+* Template System
+** Templates für den eigenen Modul-Input-Style nutzen
