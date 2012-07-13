@@ -15,7 +15,7 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 * 'REX_VALUE[ID]' => <code> 'REX_VALUE[1]' </code>
 * $arrAttributes => <code> array('label'=>'Label Name') </code>
 
-h5. Hinweise:
+h5. Hinweis:
 
 * die ersten 2 Übergabewerte sind Pflichtwerde
 * die weiteren Übergabewerte ist optional
