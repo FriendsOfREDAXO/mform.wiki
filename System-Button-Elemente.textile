@@ -37,7 +37,6 @@ h6. Media-Button
 </code></pre>
 
 <pre><code>  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
-
 </code></pre>
 
 <pre><code>  $objForm->addMediaField(3,'REX_FILE[3]');
