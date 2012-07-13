@@ -18,9 +18,10 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 h5. Hinweise:
 
 * die ersten 2 Übergabewerte sind Pflichtwerde
-* der dritte Wert ist optional, hier kann nur ein Array übergeben werden
+* die weiteren Übergabewerte ist optional
+* als Attribute kann nur ein Array übergeben werden
 * der erste Wert ID muss der REX_VALUE_ID entsprechen
-* Folgend werden die Beispiel-Werte eingesetzt
+* folgend werden die Beispiel-Werte eingesetzt
 
 
 h6. Einfaches Text Input-Element, Label und CSS-Style werden in der "addTextField" Methode als $arrAttributes übergeben:
