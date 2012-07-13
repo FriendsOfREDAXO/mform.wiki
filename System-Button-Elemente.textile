@@ -1,8 +1,8 @@
-Die Gruppe der System-Button-Elemente enthält alle Redaxo eigenen Link und Medien Buttons, dazu gehören Einzel Buttons und auch Listen Buttons.
+Die Gruppe der System-Button Elemente enthält alle Redaxo eigenen Link und Medien Buttons, dazu gehören Einzel Buttons und auch Listen Buttons.
 
 h2. System Buttons als Formular Elemente
 
-h6. Die unterschiedlichen System Buttons werden jeweils durch ihre eigene Methoden angesteuert, es stehen 4 System-Button-Elemente zur Verfügung:
+h6. Die unterschiedlichen System-Buttons werden jeweils durch ihre eigene Methoden angesteuert, es stehen 4 System-Button Elemente zur Verfügung:
 
 * "addLinkField"
 * "addLinklistField"
@@ -46,3 +46,5 @@ h6. Media-Button
 </code></pre>
 
 h6. Medialisten-Button
+
+h2. Parameter in System-Button Elementen
