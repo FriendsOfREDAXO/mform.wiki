@@ -1,1 +1,1 @@
-Text
+Die Gruppe Select und Multiselect Elemente umschließt alle Select Formular Elemente. Dabei ist vor allem das Multiselect Element in Modul-Input-Formularen eine Neuheit, da dieses dank jQuery ganz ohne Actions auskommt.
