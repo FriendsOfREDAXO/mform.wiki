@@ -25,18 +25,18 @@ h5. Hinweis:
 
 h3. Einfaches Text Input-Element
 
-h6. Input-Text, Label und CSS-Style werden in der "addTextField" Methode als $arrAttributes übergeben:
+h6. Label und CSS-Style werden in der "addTextField" Methode als $arrAttributes übergeben:
 
 <pre><code>  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
 
-h6. Input-Text, Label und CSS-Style sind durch die "setAttributes" Methode erfasst:
+h6. Label und CSS-Style sind durch die "setAttributes" Methode erfasst:
 
 <pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
   $objForm->setAttributes(array('label'=>'name','style'=>'width:200px'));
 </code></pre>
 
-h6. Input-Text, Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttributes" Methode erfasst:
+h6. Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttributes" Methode erfasst:
 
 <pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
   $objForm->setAttributes(array('style'=>'width:200px'));
