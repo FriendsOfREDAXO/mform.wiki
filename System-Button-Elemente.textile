@@ -27,14 +27,17 @@ h5. Hinweis:
 * folgend werden die Beispiel-Werte eingesetzt
 
 
-h6. Link-Button
+h3. Link-Button
 
-h6. Linklisten-Button 
+h3. Linklisten-Button 
 
-h6. Media-Button
+h3. Media-Button
 
+h6. Media-Button, Types, Preview, Category und Label werden in der "addMediaField" Methode als $arrParameter übergeben:
 <pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
 </code></pre>
+
+h6. Media-Button, Types, Preview werden als $arrParameter, Category als CAT_ID und Label als $arrAttributes  in der "addMediaField" Methode übergeben:
 
 <pre><code>  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
 </code></pre>
@@ -45,7 +48,7 @@ h6. Media-Button
   $objForm->setLabel('Bild 3');
 </code></pre>
 
-h6. Medialisten-Button
+h3. Medialisten-Button
 
 <pre><code>  $objForm->addMedialistField(1,'REX_MEDIALIST[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
 </code></pre>
