@@ -8,13 +8,16 @@
  
  // text field
  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Name','style'=>'width:200px'));
+ 
  // hidden field
  $objForm->addHiddenField(2,'hidden feld string',array('label'=>'Hidden','style'=>'width:200px'));
+ 
  // readonly field
  $objForm->addTextReadOnlyField(3,'readonly feld string',array('label'=>'Readonly','style'=>'width:200px'));
  
  // textarea field
  $objForm->addTextAreaField(4,'REX_VALUE[4]',array('label'=>'Textarea','style'=>'width:300px;height:180px'));
+ 
  // textarea readonly field
  $objForm->addTextReadOnlyField(5,'readonly feld string',array('label'=>'Readonly','style'=>'width:300px;height:180px'));
  
@@ -29,8 +32,10 @@
  $objForm->addOptions(array(1=>'test-1',2=>'test-2'));
  $objForm->setSize(5);
  $objForm->setLabel('Select Name');
+ 
  // multiselect
  $objForm->addMultiSelectField(8,'REX_VALUE[8]',array(1=>'test-1',2=>'test-2'),array('label'=>'Multiselect Name','size'=>'8'));
+ 
  // multiselect
  $objForm->addMultiSelectField(9,'REX_VALUE[9]',array(1=>'test-1',2=>'test-2',3=>'test-3',4=>'test-4'),array('label'=>'Multiselect Name'), 'full');
  
@@ -40,7 +45,8 @@
  
  // checkbox
  $objForm->addCheckboxField(10,'REX_VALUE[10]',array(1=>'test-1'),array('label'=>'Multiselect Name'));
-  // radiobox
+ 
+ // radiobox
  $objForm->addRadioField(11,'REX_VALUE[11]',array(1=>'test-1',2=>'test-2'),array('label'=>'Multiselect Name'));
  
  
@@ -49,11 +55,13 @@
  
  // media button
  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
+ 
  // medialist button
  $objForm->addMedialistField(2,'REX_MEDIALIST[2]',array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bildliste'));
  
  // link button
  $objForm->addLinkField(1,'REX_LINK_ID[1]',array('label'=>'Link','category'=>3));
+ 
  // linklist button
  $objForm->addLinklistField(1,'REX_LINKLIST[1]',array('label'=>'Linkliste','category'=>3));
  
