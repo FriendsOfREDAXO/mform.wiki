@@ -5,8 +5,7 @@ In diesem Wiki sind detaillierte Beschreibungen wie Modul-Input-Formulare mit be
 h4. Inhalt
 
 * "Home":https://github.com/joachimdoerr/mform/wiki 
-* 
-** "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
+* "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
 * Grundlagen
 ** "Modul Formulare erzeugen":https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen 
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
@@ -18,5 +17,4 @@ h4. Inhalt
 ** "Text Elemente"
 * Template System
 ** "Templates für Modul-Input-Style"
-* 
-** Formular Erstellung durch die Functions-Methode
+* Formular Erstellung durch die Functions-Methode
