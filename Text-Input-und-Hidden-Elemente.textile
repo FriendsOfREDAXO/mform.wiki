@@ -23,7 +23,7 @@ h5. Hinweis:
 * der erste Wert ID muss der REX_VALUE_ID entsprechen
 * folgend werden die Beispiel-Werte eingesetzt
 
-h3. Einfaches Text Input-Element
+h3. Einfaches Text-Input Element
 
 h6. Label und CSS-Style werden in der "addTextField" Methode als $arrAttributes übergeben:
 
@@ -42,6 +42,11 @@ h6. Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttribut
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setLabel('Name');</code></pre>
 
+h3. Hidden-Input Element
+
+h3. Readonly-Input Element
+
+h3. Textarea Element
 
 h2. Attribute in Text-Input und Hidden Elementen
 
