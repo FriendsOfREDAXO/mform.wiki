@@ -98,3 +98,52 @@ h6. Modul Input Demo
  
 ?>
 </code></pre>
+
+h6. Markitup Textfeld einsetzen
+
+<pre><code> <?php
+
+ // define module Settings
+ $arrMarkitupSettings = array(
+   'markitup-width'       => '610',
+   'markitup-height'      => '380',
+   'markitup-buttons'     => '
+      
+       h1,h2,h3,h4,h5,h6,separator
+       ,bold,italic,underline,stroke,separator
+       ,listbullet,listnumeric,separator
+       ,table,separator
+       ,subscript,superscript,intlink,extlink,separator
+       ,mailtolink,filelink,separator
+       ,blockquote,preview
+      
+   '
+ );
+ 
+ if (OOAddon::isAvailable('markitup')) {
+ {
+   // markitup instanzieren
+   a287_markitup::markitup(
+     'textarea.markitup1',str_replace(array(' ',"\n"),
+     '',$arrMarkitupSettings["markitup-buttons"]),
+     $arrMarkitupSettings["markitup-width"],
+     $arrMarkitupSettings["markitup-height"]
+   );
+ }
+ 
+ 
+ // instanziieren
+ $objForm = new mform();
+ 
+  
+ // headline
+ $objForm->addHeadline('Markitup Textfeld');
+ 
+ // markitup
+ $objForm->addTextAreaField(14,'REX_VALUE[14]',array('label'=>'Textarea','class'=>"markitup1"));
+ 
+ 
+ // get formular
+ echo $objForm->show_mform();
+ 
+?></code></pre>
