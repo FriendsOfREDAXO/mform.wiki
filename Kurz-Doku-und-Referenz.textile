@@ -81,6 +81,16 @@ h6. Modul Input Demo
  $objForm->addLinklistField(1,'REX_LINKLIST[1]',array('label'=>'Linkliste','category'=>3));
  
  
+ // headline
+ $objForm->addHeadline('Text Elemente');
+ 
+ // description
+ $objForm->addDescription('Beschreibungstext auch Mehrzeilig');
+ 
+ // HTML
+ $objForm->addHtml('<b>HTML <i>Text</i></b>');
+ 
+ 
  // get formular
  echo $objForm->show_mform();
  
