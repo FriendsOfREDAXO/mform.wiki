@@ -140,7 +140,7 @@ h6. Markitup Textfeld einsetzen
  $objForm->addHeadline('Markitup Textfeld');
  
  // markitup
- $objForm->addTextAreaField(14,'REX_VALUE[14]',array('label'=>'Textarea','class'=>"markitup1"));
+ $objForm->addTextAreaField(1,'REX_VALUE[1]',array('label'=>'Textarea','class'=>"markitup1"));
  
  
  // get formular
