@@ -101,7 +101,7 @@ h6. Modul Input Demo
 
 h6. Markitup Textfeld einsetzen
 
-<pre><code> <?php
+<pre><code><?php
 
  // define module Settings
  $arrMarkitupSettings = array(
