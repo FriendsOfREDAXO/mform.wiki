@@ -20,6 +20,6 @@ h5. Hinweis:
 
 * die ersten 2 Übergabewerte sind Pflichtwerde
 * die weiteren Übergabewerte ist optional
-* als Attribute kann nur ein Array übergeben werden
+* Optionen und Attribute können nur als Arrays übergeben werden
 * der erste Wert ID muss der REX_VALUE_ID entsprechen
-* im folgenden werden Beispiel-Werte eingesetzt
+* im Folgenden werden Beispiel-Werte eingesetzt
