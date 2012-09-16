@@ -14,7 +14,6 @@ h4. Inhalt
 ** "Select und Multiselect Elemente":https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente 
 ** "Radio und Checkbox Elemente":https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente 
 ** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
-** "Text Elemente"
+** "Text Elemente":https://github.com/joachimdoerr/mform/wiki/wiki/Text-Elemente
 * Template System
 ** "Templates für Modul-Input-Style"
-* Formular Erstellung durch die Functions-Methode
