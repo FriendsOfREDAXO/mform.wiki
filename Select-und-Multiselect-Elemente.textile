@@ -36,7 +36,7 @@ h5. Es gibt 2 Wege Select- und Multiselect-Elemente mit Optionen zu versehen:
 
 h5. Es gibt 2 Wege Select- und Multiselect-Elemente Attribute zuzuweisen:
 
-* als Wert über den Konstruktor der Input-Methode
+* als Wert über den Konstruktor der Select-Elemente
 * als Wert über den Konstruktor der "setAttributes" Methode
 
 h5. Hinweis:
