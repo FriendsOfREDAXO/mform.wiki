@@ -132,3 +132,18 @@ h5. Hinweis:
 
 * Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox Elemente eine Bedeutung. 
 * Select- und Checkbox Elemente Benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
+
+
+h6. Optionen für Select- oder Checkboxen setzen
+
+<pre><code>  $objForm->addSelectField(1,'REX_FILE[1]');
+  $objForm->addOptions(array(1=>'test-1',2=>'test-2'));
+  $objForm->setLabel('Select Name');
+
+  $objForm->addSelectField(2,'REX_VALUE[2]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select Name'));
+
+  $objForm->addCheckboxField(3,'REX_FILE[3]');
+  $objForm->addOptions(array(1=>'test-1'));
+  $objForm->setLabel('Checkbox Name');
+
+  $objForm->addCheckboxField(4,'REX_VALUE[4]',array(1=>'test-1',2=>'test-2'),array('label'=>'Checkbox Name'));</code></pre>
