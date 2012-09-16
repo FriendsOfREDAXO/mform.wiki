@@ -102,7 +102,7 @@ h6. Zulässige Parameter für Link-, und Linklisten-Buttons
 
 h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
 
-* tpyes
+* types
 * preview
 * category
 * label
