@@ -18,11 +18,11 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 h5. Hinweis:
 
-* die ersten 2 Übergabewerte sind Pflichtwerde
-* die weiteren Übergabewerte ist optional
-* als Attribute kann nur ein Array übergeben werden
-* der erste Wert ID muss der REX_VALUE_ID entsprechen
-* im Folgenden werden Beispiel-Werte eingesetzt
+* Die ersten 2 Übergabewerte sind Pflichtwerde.
+* Die weiteren Übergabewerte ist optional.
+* Attribute können nur als Array übergeben werden.
+* Der erste Wert ID muss der REX_VALUE_ID entsprechen.
+* Im Folgenden werden Beispiel-Werte eingesetzt.
 
 h3. Einfaches Text-Input Element
 
@@ -65,8 +65,8 @@ h5. Es gibt 2 Wege Text-Input oder Hidden-Elemente Attribute zuzuweisen:
 
 h5. Hinweis:
 
-* Attributes werden als Array dem Konstruktor übergeben
-* das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('attribut_1_name'=>'attribut_1_wert', 'attribut_2_name'=>'attribut_2_wert') </code>
+* Attributes werden als Array dem Konstruktor übergeben.
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('attribut_1_name'=>'attribut_1_wert', 'attribut_2_name'=>'attribut_2_wert') </code>
 
 
 h3. Attribute dem Konstruktor der Input-Methode übergeben
