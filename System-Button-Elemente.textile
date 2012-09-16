@@ -112,10 +112,13 @@ Der Konstruktor der System-Button-Element Methoden verarbeitet 5 Übergabewerte,
 
 Um eine möglich kurze Schreibweise gewährleisten zu können ist es auch möglich durch das Parameter Array die Category_ID als auch alle erlaubten Attribute für den jeweiligen System-Button zu erfassen.
 
+h6. Media-Field-Button, Media-Types, Preview-Option, Category-ID und Label werden dem Konstruktor der System-Button-Methode zugewiesen:
 
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1), 2, array('label'=>'Bild'));</code></code>
 
-h3. Parameter durch die "setParameters" Methode übergeben
+h3. Parameter oder Attribute durch die "setParameters" oder "setAttributes" Methode übergeben
 
+Nach dem erzeugen eines System-Button-Elements kann diesem durch die “setParameters” oder “setAttributes” Methode nachträglich beliebige Parameter oder Attribute zugewiesen werden, dazu werden alle "setParameters" oder “setAttributes” Methoden die nach dem erzeugten Element eingesetzt werden diesem zugewiesen. Parameter können ausschließlich durch die "setParameters" Methode übergeben werden, Attribute hingegen können nicht nur durch die "setAttributes" sondern auch durch die "setParameters" Methode zugewiesen werden. Ein neues Formular-Element unterbricht dann diese Logik, die diesem dann folgenden Aufrufe der "setParameters" oder “setAttributes” Methode würden dann im Weiteren dem neuen Element zugewiesen.
 
 h3. Erlaubte Parameter- und Attribut-Typen für System-Button-Elemente
 
