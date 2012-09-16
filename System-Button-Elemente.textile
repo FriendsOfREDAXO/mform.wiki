@@ -34,6 +34,7 @@ h3. Linklisten-Button
 h3. Media-Button
 
 h6. Types & Preview, Category und Label werden in der "addMediaField" Methode als $arrParameters übergeben:
+
 <pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
 </code></pre>
 
