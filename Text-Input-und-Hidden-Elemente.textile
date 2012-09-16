@@ -22,7 +22,7 @@ h5. Hinweis:
 * die weiteren Übergabewerte ist optional
 * als Attribute kann nur ein Array übergeben werden
 * der erste Wert ID muss der REX_VALUE_ID entsprechen
-* folgend werden die Beispiel-Werte eingesetzt
+* im Folgenden werden Beispiel-Werte eingesetzt
 
 h3. Einfaches Text-Input Element
 
