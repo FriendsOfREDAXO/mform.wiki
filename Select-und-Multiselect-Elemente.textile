@@ -26,3 +26,15 @@ h5. Hinweis:
 h3. Einfaches Select-Element
 
 h3. Multiselect-Element
+
+h2. Optionen und Attribute in Select- und Multiselect-Elementen
+
+h5. Es gibt 2 Wege Select- und Multiselect-Elementen mit Optionen zu versehen:
+
+* als Wert über den Konstruktor der Select-Elemente
+* als Wert über den Konstruktor der "setOptions" Methode
+
+h5. Hinweis:
+
+* Optionen werden als Array dem Konstruktor übergeben
+* das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
