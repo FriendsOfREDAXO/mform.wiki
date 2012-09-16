@@ -108,8 +108,17 @@ h5. Hinweis:
 
 h3. Parameter dem Konstruktor der System-Button-Methode übergeben
 
+Der Konstruktor der System-Button-Element Methoden verarbeitet 5 Übergabewerte, dabei sind die ersten 2 Übergabewerte zwingend erforderlich. Die Letzten sind optional, über sie können Parameter, Category_ID und Attribute übergeben werden. Parameter und Attribute werden als Array erwartet.
 
-h3. Attribute durch die "setParameters" Methode übergeben
+Um eine möglich kurze Schreibweise gewährleisten zu können ist es auch möglich durch das Parameter Array die Category_ID als auch alle erlaubten Attribute für den jeweiligen System-Button zu erfassen.
 
 
-h3. Erlaubte Attribut Typen für System-Button Elemente
+
+h3. Parameter durch die "setParameters" Methode übergeben
+
+
+h3. Erlaubte Parameter- und Attribut-Typen für System-Button-Elemente
+
+h6. Liste aller erlaubten Parameter für System-Button-Elemente
+
+h6. Liste aller erlaubter Attribute für System-Button-Elemente
