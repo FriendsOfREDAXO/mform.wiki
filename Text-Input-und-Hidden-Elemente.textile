@@ -65,7 +65,7 @@ h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
 
 h5. Hinweis:
 
-* Attributes werden in als Array dem Konstruktor übergeben
+* Attributes werden als Array dem Konstruktor übergeben
 * das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('attribut_1_name'=>'attribut_1_wert', 'attribut_2_name'=>'attribut_2_wert') </code>
 
 
