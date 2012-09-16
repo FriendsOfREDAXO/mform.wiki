@@ -1,6 +1,6 @@
 Die Gruppe der System-Button Elemente enthält alle Redaxo eigenen Link und Medien Buttons, dazu gehören Einzel Buttons und auch Listen Buttons.
 
-h2. System Buttons als Formular Elemente
+h2. System-Buttons als Formular Elemente
 
 h6. Die unterschiedlichen System-Buttons werden jeweils durch ihre eigene Methoden angesteuert, es stehen 4 System-Button Elemente zur Verfügung:
 
@@ -95,4 +95,14 @@ h3. Medialisten-Button
 
 
 h2. Parameter in System-Button Elementen
+
+h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
+
+* als Wert über den Konstruktor der Input-Methode
+* als Wert über den Konstruktor der "setAttributes" Methode
+
+h5. Hinweis:
+
+* Parameter werden als Array dem Konstruktor übergeben
+* das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('parameter_1_name'=>'parameter_1_wert', 'parameter_2_name'=>'parameter_2_wert') </code>
 
