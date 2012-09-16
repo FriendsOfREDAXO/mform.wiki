@@ -29,6 +29,23 @@ h5. Hinweis:
 
 h3. Link-Button
 
+h6. Category und Label werden in der "addLinkField" Methode als $arrParameters übergeben:
+
+<pre><code>  $objForm->addLinkField(1,'REX_LINK_ID[1]',array('label'=>'Link','category'=>1));
+</code></pre>
+
+h6. $arrParameters muss leer sein wenn Category als CAT_ID und Label als $arrAttributes der "addLinkField" Methode übergeben wird:
+
+<pre><code>  $objForm->addLinkField(2,'REX_LINK_ID[2]',array(), 4, array('label'=>'Link 2'));
+</code></pre>
+
+h6. CAT_ID wird durch die "setCategory" Methode und Label durch die "setLabel" Methode erfasst:
+
+<pre><code>  $objForm->addLinkField(3,'REX_LINK_ID[3]');
+  $objForm->setCategory(1);
+  $objForm->setLabel('Link 3');
+</code></pre>
+
 h3. Linklisten-Button 
 
 h3. Media-Button
@@ -53,17 +70,11 @@ h6. Types & Preview werden durch die "setParameters" Methode, CAT_ID durch die "
 
 h3. Medialisten-Button
 
-h6. Types & Preview, Category und Label werden in der "addMedialistField" Methode als $arrParameters übergeben:
-
 <pre><code>  $objForm->addMedialistField(1,'REX_MEDIALIST[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
 </code></pre>
 
-h6. Types & Preview werden als $arrParameters, Category als CAT_ID und Label als $arrAttributes der "addMedialistField" Methode übergeben:
-
 <pre><code>  $objForm->addMedialistField(2,'REX_MEDIALIST[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
 </code></pre>
-
-h6. Types & Preview werden durch die "setParameters" Methode, CAT_ID durch die "setCategory" Methode und Label durch die "setLabel" Methode erfasst:
 
 <pre><code>  $objForm->addMedialistField(3,'REX_MEDIALIST[3]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
