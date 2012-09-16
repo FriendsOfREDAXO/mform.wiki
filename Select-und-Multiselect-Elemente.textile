@@ -31,12 +31,19 @@ h6. Optionen und Label werden in der "addLinkField" Methode als $arrOptions und 
 
 h6. Optionen werden durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
 
-<pre><code>  $objForm->addSelectField(2,'REX_LINK_ID[2]');
+<pre><code>  $objForm->addSelectField(2,'REX_VALUE[2]');
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
 </code></pre>
 
 h3. Multiselect-Element
+
+<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));</code></pre>
+
+<pre><code>  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+  $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
+  $objForm->setLabel('Select 2');
+</code></pre>
 
 h2. Optionen und Attribute in Select- und Multiselect-Elementen
 
