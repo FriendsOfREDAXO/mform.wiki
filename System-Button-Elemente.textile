@@ -46,7 +46,18 @@ h6. CAT_ID wird durch die "setCategory" Methode und Label durch die "setLabel" M
   $objForm->setLabel('Link 3');
 </code></pre>
 
-h3. Linklisten-Button 
+h3. Linklisten-Button
+
+<pre><code>  $objForm->addLinklistField(1,'REX_LINKLIST[1]',array('label'=>'Linkliste','category'=>1));
+</code></pre>
+
+<pre><code>  $objForm->addLinklistField(2,'REX_LINKLIST[2]',array(), 4, array('label'=>'Linkliste 2'));
+</code></pre>
+
+<pre><code>  $objForm->addLinklistField(3,'REX_LINKLIST[3]');
+  $objForm->setCategory(1);
+  $objForm->setLabel('Linkliste 3');
+</code></pre>
 
 h3. Media-Button
 
