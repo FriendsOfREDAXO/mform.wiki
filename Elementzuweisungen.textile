@@ -1,4 +1,4 @@
-Formular-Elemente können Attribute, Parameter oder Optionen zugewiesen bekommen. Dabei ist es vom Element Abhängig ob diese möglich oder nötig ist. Text-Input oder Hidden Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen zugewiesen bekommen.
+Formular-Elemente können Attribute, Parameter oder Optionen zugewiesen bekommen. Dabei ist es vom Element Abhängig ob diese möglich oder nötig ist. Text-Input oder Hidden-Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen zugewiesen bekommen.
 
 
 h2. Elementen Attribute, Parameter oder Optionen zuweisen
@@ -43,7 +43,7 @@ h5. Hinweis:
 
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
-* Text-Input und Hidden Elemente
+* Text-Input- und Hidden-Elemente
 ** "addTextField"
 ** "addHiddenField"
 ** "addTextAreaField"
