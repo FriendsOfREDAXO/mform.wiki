@@ -106,3 +106,10 @@ h5. Hinweis:
 * Parameter werden als Array dem Konstruktor übergeben
 * das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('parameter_1_name'=>'parameter_1_wert', 'parameter_2_name'=>'parameter_2_wert') </code>
 
+h3. Parameter dem Konstruktor der System-Button-Methode übergeben
+
+
+h3. Attribute durch die "setParameters" Methode übergeben
+
+
+h3. Erlaubte Attribut Typen für System-Button Elemente
