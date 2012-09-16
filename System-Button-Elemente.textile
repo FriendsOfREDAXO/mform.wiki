@@ -122,7 +122,6 @@ Nach dem erzeugen eines System-Button-Elements kann diesem durch die “setParam
 
 <pre><code>  $objForm->addMediaField(1,'REX_FILE[1]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
-  $objForm->setCategory(2);
   $objForm->setLabel('Bild');
 
   $objForm->addMediaField(2,'REX_FILE[2]');
@@ -130,8 +129,31 @@ Nach dem erzeugen eines System-Button-Elements kann diesem durch die “setParam
 
 h3. Erlaubte Parameter- und Attribut-Typen für System-Button-Elemente
 
-h6. Liste aller erlaubten Parameter für System-Button-Elemente
+h6. Liste aller erlaubten Parameter für System-Button-Elemente:
+
+* Media-Button und Medialist-Button
+** types
+** preview
+** category
+** label
+* Link-Button und Linklist-Button
+** category
+** label
+
+h5. Hinweis:
+
+* Der Parameter "category" verarbeitet nur numerische Werte.
 
 h6. Liste aller erlaubter Attribute für System-Button-Elemente
 
+* label
+
 h2. Kategorie durch die "setCategory" Methode festlegen
+
+Redaxo bietet die Möglichkeit Link-, Linklisten-Buttons oder Media- und Medialisten-Buttons jeweils eine Kategorie zuzuweisen. Es handelt sich bei Link-Buttons um Kategorien aus der Seiten Struktur und bei Media-Buttons um Medienpool-Kategorien welche jeweils durch eine eindeutige ID definiert werden können.
+
+Die "setCategory" Methode verarbeitet ausschließlich numerische Werte.
+
+<pre><code>  $objForm-> addLinkField(1,'REX_LINK_ID[1]');
+  $objForm->setCategory(2);
+  $objForm->setLabel('Link');</code></pre>
