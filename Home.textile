@@ -16,4 +16,4 @@ h4. Inhalt
 ** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
 ** "Text Elemente":https://github.com/joachimdoerr/mform/wiki/wiki/Text-Elemente
 * Template System
-** "Templates für Modul-Input-Style"
+** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
