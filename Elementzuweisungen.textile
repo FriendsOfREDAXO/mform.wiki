@@ -52,10 +52,10 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 * Select Elemente
 ** "addSelectField"
 ** "addMultiSelectField"
-* Checkbox Elemente
+* Checkbox-Elemente
 ** "addCheckboxField"
 ** "addRadioField"
-* System-Button Elemente
+* System-Button-Elemente
 ** "addLinkField"
 ** "addLinklistField"
 ** "addMediaField"
@@ -77,11 +77,11 @@ h6. Alle zulässigen Attribut Typen:
 
 h2. Elementen Parameter zuweisen
 
-Mit der Methode "setParameters" können System Button Elementen diverse Parameter zugewiesen werden.
+Mit der Methode "setParameters" können System-Button-Elementen diverse Parameter zugewiesen werden.
 
 h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
-* System-Button Elemente
+* System-Button-Elemente
 ** "addLinkField"
 ** "addLinklistField"
 ** "addMediaField"
@@ -89,7 +89,7 @@ h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
 h5. Hinweis: 
 
-* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button Elemente eine Bedeutung.
+* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
 
 
 h6. Zulässige Parameter für Link-, und Linklisten-Buttons
@@ -117,21 +117,21 @@ h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
 
 h2. Elementen Optionen zuweisen
 
-Mit der Methode "addOptions" können Formular Elementen diverse Parameter zugewiesen werden.
+Mit der Methode "addOptions" können Formular-Elementen diverse Parameter zugewiesen werden.
 
-h6. Folgende Select- und Checkbox Elemente benötigen zwingend Optionen
+h6. Folgende Select- und Checkbox-Elemente benötigen zwingend Optionen
 
 * Select Elemente
 ** "addSelectField"
 ** "addMultiSelectField"
-* Checkbox Elemente
+* Checkbox-Elemente
 ** "addCheckboxField"
 ** "addRadioField"
 
 h5. Hinweis:
 
-* Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox Elemente eine Bedeutung. 
-* Select- und Checkbox Elemente Benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
+* Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox-Elemente eine Bedeutung. 
+* Select- und Checkbox-Elemente Benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
 
 
 h6. Optionen für Select- oder Checkboxen setzen
