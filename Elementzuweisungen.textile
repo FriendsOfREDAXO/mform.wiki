@@ -39,7 +39,7 @@ h6. Label, CSS-Style und CSS-Klassen-Definition werden durch "setAttributes" def
 
 h5. Hinweis:
 
-* das Attribut "label" ersetzt die "setLabel" Methode.
+* Das Attribut "label" ersetzt die "setLabel" Methode.
 
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
