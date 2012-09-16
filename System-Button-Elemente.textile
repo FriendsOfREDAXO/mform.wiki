@@ -94,7 +94,7 @@ h3. Medialisten-Button
 </code></pre>
 
 
-h2. Parameter in System-Button Elementen
+h2. Parameter und Attribute in System-Button-Elementen
 
 h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
 
