@@ -96,15 +96,15 @@ h3. Medialisten-Button
 
 h2. Parameter und Attribute in System-Button-Elementen
 
-h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
+h5. Es gibt 2 Wege System-Buttons mit Parametern zu versehen:
 
-* als Wert über den Konstruktor der Input-Methode
-* als Wert über den Konstruktor der "setAttributes" Methode
+* als Wert über den Konstruktor der System-Button-Methode
+* als Wert über den Konstruktor der "setParameters" Methode
 
 h5. Hinweis:
 
 * Parameter werden als Array dem Konstruktor übergeben.
-* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('parameter_1_name'=>'parameter_1_wert', 'parameter_2_name'=>'parameter_2_wert') </code>
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
 
 h3. Parameter dem Konstruktor der System-Button-Methode übergeben
 
