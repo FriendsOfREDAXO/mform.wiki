@@ -53,11 +53,17 @@ h6. Types & Preview werden durch die "setParameters" Methode, CAT_ID durch die "
 
 h3. Medialisten-Button
 
+h6. Types & Preview, Category und Label werden in der "addMedialistField" Methode als $arrParameters übergeben:
+
 <pre><code>  $objForm->addMedialistField(1,'REX_MEDIALIST[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
 </code></pre>
 
+h6. Types & Preview werden als $arrParameters, Category als CAT_ID und Label als $arrAttributes der "addMedialistField" Methode übergeben:
+
 <pre><code>  $objForm->addMedialistField(2,'REX_MEDIALIST[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
 </code></pre>
+
+h6. Types & Preview werden durch die "setParameters" Methode, CAT_ID durch die "setCategory" Methode und Label durch die "setLabel" Methode erfasst:
 
 <pre><code>  $objForm->addMedialistField(3,'REX_MEDIALIST[3]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
@@ -67,3 +73,4 @@ h3. Medialisten-Button
 
 
 h2. Parameter in System-Button Elementen
+
