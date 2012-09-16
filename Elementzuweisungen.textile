@@ -33,7 +33,10 @@ h6. Label, CSS-Style und CSS-Klassen-Definition werden durch "setAttributes" def
 
 h6. Label, CSS-Style und CSS-Klasse werden jeweils durch "setAttributes" definiert:
 
-<pre><code>  $objForm->setAttributes(array('label'=>'Label Name', 'style'=>'width:200px', 'class'=>'text_input_feld'));
+<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+  $objForm->setAttributes(array('label'=>'Label Name', 'style'=>'width:200px', 'class'=>'text_input_feld'));
+
+  $objForm->addTextField(2,'REX_VALUE[2]');
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setAttributes(array('class'=>'text_input_feld'));
 </code></pre>
@@ -98,7 +101,8 @@ h6. Zulässige Parameter für Link-, und Linklisten-Buttons
 * category
 * label
 
-<pre><code>  $objForm->setParameters(array('category'=>1,'label'=>'Interner Link'));</code></pre>
+<pre><code>  $objForm->addLinkField(1,'REX_LINK_ID[1]');
+  $objForm->setParameters(array('category'=>1,'label'=>'Interner Link'));</code></pre>
 
 h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
 
@@ -127,4 +131,3 @@ h5. Hinweis:
 
 * Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox Elemente eine Bedeutung. 
 * Select- und Checkbox Elemente Benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
-
