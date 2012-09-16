@@ -24,7 +24,7 @@ h5. Hinweis:
 * als Parameter und Attribute können nur Arrays übergeben werden
 * "label" ist das einzige zulässige Attribut für die System-Button-Elemente
 * der erste Wert ID muss der REX_TYP_ID entsprechen
-* folgend werden die Beispiel-Werte eingesetzt
+* im folgenden werden Beispiel-Werte eingesetzt
 
 
 h3. Link-Button
