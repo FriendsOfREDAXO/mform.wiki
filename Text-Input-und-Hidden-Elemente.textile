@@ -50,7 +50,7 @@ h3. Hidden-Input Element
 h3. Readonly-Input Elemente
 
 <pre><code>  $objForm->addTextReadOnlyField(1,'Readonly Value Wert',array('label'=>'Text Readonly','style'=>'width:200px'));
-  $objForm->addTextAreaReadOnlyField(1,'Readonly Value Wert',,array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
+  $objForm->addTextAreaReadOnlyField(2,'Readonly Value Wert',array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
 
 h3. Textarea Element
 
