@@ -7,3 +7,10 @@ h6. Es gibt 2 Select-Typen die bereit gestellt werden, diese werden durch ihre j
 * "addSelectField"
 * "addMultiSelectField"
 
+Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,‘REX_VALUE[ID]’,$arrOptions,$arrAttributes,$strSize)
+
+* ID => <code> 1 </code>
+* 'REX_VALUE[ID]' => <code> 'REX_VALUE[1]' </code>
+* $arrOptions => <code> array('option_1'=>'option_1_wert','option_2'=>'option_2_wert') </code>
+* $arrAttributes => <code> array('label'=>'Label Name') </code>
+* $strSize => <code> 1 </code> <code> full </code>
