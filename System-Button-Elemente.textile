@@ -31,31 +31,31 @@ h3. Link-Button
 
 h6. Category und Label werden in der "addLinkField" Methode als $arrParameters übergeben:
 
-<pre><code>  $objForm->addLinkField(1,'REX_LINK_ID[1]',array('label'=>'Link','category'=>1));
+<pre><code>  $objForm->addLinkField(1,'REX_LINK_ID[1]',array('label'=>'Link','category'=>2));
 </code></pre>
 
 h6. $arrParameters muss leer sein wenn Category als CAT_ID und Label als $arrAttributes der "addLinkField" Methode übergeben wird:
 
-<pre><code>  $objForm->addLinkField(2,'REX_LINK_ID[2]',array(), 4, array('label'=>'Link 2'));
+<pre><code>  $objForm->addLinkField(2,'REX_LINK_ID[2]',array(), 2, array('label'=>'Link 2'));
 </code></pre>
 
 h6. CAT_ID wird durch die "setCategory" Methode und Label durch die "setLabel" Methode erfasst:
 
 <pre><code>  $objForm->addLinkField(3,'REX_LINK_ID[3]');
-  $objForm->setCategory(1);
+  $objForm->setCategory(2);
   $objForm->setLabel('Link 3');
 </code></pre>
 
 h3. Linklisten-Button
 
-<pre><code>  $objForm->addLinklistField(1,'REX_LINKLIST[1]',array('label'=>'Linkliste','category'=>1));
+<pre><code>  $objForm->addLinklistField(1,'REX_LINKLIST[1]',array('label'=>'Linkliste','category'=>2));
 </code></pre>
 
-<pre><code>  $objForm->addLinklistField(2,'REX_LINKLIST[2]',array(), 4, array('label'=>'Linkliste 2'));
+<pre><code>  $objForm->addLinklistField(2,'REX_LINKLIST[2]',array(), 2, array('label'=>'Linkliste 2'));
 </code></pre>
 
 <pre><code>  $objForm->addLinklistField(3,'REX_LINKLIST[3]');
-  $objForm->setCategory(1);
+  $objForm->setCategory(2);
   $objForm->setLabel('Linkliste 3');
 </code></pre>
 
@@ -63,33 +63,33 @@ h3. Media-Button
 
 h6. Types & Preview, Category und Label werden in der "addMediaField" Methode als $arrParameters übergeben:
 
-<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>2,'label'=>'Bild'));
 </code></pre>
 
 h6. Types & Preview werden als $arrParameters, Category als CAT_ID und Label als $arrAttributes der "addMediaField" Methode übergeben:
 
-<pre><code>  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
+<pre><code>  $objForm->addMediaField(2,'REX_FILE[2]',array('types'=>'gif,jpg','preview'=>1), 2, array('label'=>'Bild 2'));
 </code></pre>
 
 h6. Types & Preview werden durch die "setParameters" Methode, CAT_ID durch die "setCategory" Methode und Label durch die "setLabel" Methode erfasst:
 
 <pre><code>  $objForm->addMediaField(3,'REX_FILE[3]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
-  $objForm->setCategory(1);
+  $objForm->setCategory(2);
   $objForm->setLabel('Bild 3');
 </code></pre>
 
 h3. Medialisten-Button
 
-<pre><code>  $objForm->addMedialistField(1,'REX_MEDIALIST[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>1,'label'=>'Bild'));
+<pre><code>  $objForm->addMedialistField(1,'REX_MEDIALIST[1]',array('types'=>'gif,jpg','preview'=>1,'category'=>2,'label'=>'Bild'));
 </code></pre>
 
-<pre><code>  $objForm->addMedialistField(2,'REX_MEDIALIST[2]',array('types'=>'gif,jpg','preview'=>1), 4, array('label'=>'Bild 2'));
+<pre><code>  $objForm->addMedialistField(2,'REX_MEDIALIST[2]',array('types'=>'gif,jpg','preview'=>1), 2, array('label'=>'Bild 2'));
 </code></pre>
 
 <pre><code>  $objForm->addMedialistField(3,'REX_MEDIALIST[3]');
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
-  $objForm->setCategory(1);
+  $objForm->setCategory(2);
   $objForm->setLabel('Bild 3');
 </code></pre>
 
@@ -118,7 +118,15 @@ h6. Media-Field-Button, Media-Types, Preview-Option, Category-ID und Label werde
 
 h3. Parameter oder Attribute durch die "setParameters" oder "setAttributes" Methode übergeben
 
-Nach dem erzeugen eines System-Button-Elements kann diesem durch die “setParameters” oder “setAttributes” Methode nachträglich beliebige Parameter oder Attribute zugewiesen werden, dazu werden alle "setParameters" oder “setAttributes” Methoden die nach dem erzeugten Element eingesetzt werden diesem zugewiesen. Parameter können ausschließlich durch die "setParameters" Methode übergeben werden, Attribute hingegen können nicht nur durch die "setAttributes" sondern auch durch die "setParameters" Methode zugewiesen werden. Ein neues Formular-Element unterbricht dann diese Logik, die diesem dann folgenden Aufrufe der "setParameters" oder “setAttributes” Methode würden dann im Weiteren dem neuen Element zugewiesen.
+Nach dem erzeugen eines System-Button-Elements kann diesem durch die “setParameters” oder “setAttributes” Methode nachträglich beliebige Parameter oder Attribute zugewiesen werden, dazu werden alle "setParameters" oder “setAttributes” Methoden die nach dem erzeugten Element eingesetzt werden diesem zugewiesen. Parameter können ausschließlich durch die "setParameters" Methode übergeben werden, die erlaubten Attribute für System-Buttons hingegen können nicht nur durch die "setAttributes" sondern auch durch die "setParameters" Methode zugewiesen werden. Ein neues Formular-Element unterbricht dann diese Logik, die diesem dann folgenden Aufrufe der "setParameters" oder “setAttributes” Methode würden dann im Weiteren dem neuen Element zugewiesen.
+
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]');
+  $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1));
+  $objForm->setCategory(2);
+  $objForm->setLabel('Bild');
+
+  $objForm->addMediaField(2,'REX_FILE[2]');
+  $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1,'category'=>2,'label'=>'Bild'));</code></pre>
 
 h3. Erlaubte Parameter- und Attribut-Typen für System-Button-Elemente
 
