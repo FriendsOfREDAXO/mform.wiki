@@ -19,12 +19,12 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 h5. Hinweis:
 
-* die ersten 2 Übergabewerte sind Pflichtwerde
-* die weiteren Übergabewerte sind optional
-* als Parameter und Attribute können nur Arrays übergeben werden
-* "label" ist das einzige zulässige Attribut für die System-Button-Elemente
-* der erste Wert ID muss der REX_TYP_ID entsprechen
-* im folgenden werden Beispiel-Werte eingesetzt
+* Die ersten 2 Übergabewerte sind Pflichtwerde.
+* Die weiteren Übergabewerte sind optional.
+* Parameter und Attribute können nur als Arrays übergeben werden.
+* "label" ist das einzige zulässige Attribut für die System-Button-Elemente.
+* Der erste Wert ID muss der REX_TYP_ID entsprechen.
+* Im folgenden werden Beispiel-Werte eingesetzt.
 
 
 h3. Link-Button
@@ -103,8 +103,8 @@ h5. Es gibt 2 Wege Text-Input oder Hidden Elemente Attribute zuzuweisen:
 
 h5. Hinweis:
 
-* Parameter werden als Array dem Konstruktor übergeben
-* das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('parameter_1_name'=>'parameter_1_wert', 'parameter_2_name'=>'parameter_2_wert') </code>
+* Parameter werden als Array dem Konstruktor übergeben.
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('parameter_1_name'=>'parameter_1_wert', 'parameter_2_name'=>'parameter_2_wert') </code>
 
 h3. Parameter dem Konstruktor der System-Button-Methode übergeben
 
