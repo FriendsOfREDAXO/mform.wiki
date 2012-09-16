@@ -114,7 +114,7 @@ Um eine möglich kurze Schreibweise gewährleisten zu können ist es auch mögli
 
 h6. Media-Field-Button, Media-Types, Preview-Option, Category-ID und Label werden dem Konstruktor der System-Button-Methode zugewiesen:
 
-<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1), 2, array('label'=>'Bild'));</code></code>
+<pre><code>  $objForm->addMediaField(1,'REX_FILE[1]',array('types'=>'gif,jpg','preview'=>1), 2, array('label'=>'Bild'));</code></pre>
 
 h3. Parameter oder Attribute durch die "setParameters" oder "setAttributes" Methode übergeben
 
