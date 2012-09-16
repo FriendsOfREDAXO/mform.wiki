@@ -133,3 +133,5 @@ h3. Erlaubte Parameter- und Attribut-Typen für System-Button-Elemente
 h6. Liste aller erlaubten Parameter für System-Button-Elemente
 
 h6. Liste aller erlaubter Attribute für System-Button-Elemente
+
+h2. Kategorie durch die "setCategory" Methode festlegen
