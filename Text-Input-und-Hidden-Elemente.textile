@@ -45,9 +45,16 @@ h6. Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttribut
 
 h3. Hidden-Input Element
 
+<pre><code>  $objForm->addHiddenField(1,'Hidden Value Wert');</code></pre>
+
 h3. Readonly-Input Elemente
 
+<pre><code>  $objForm->addTextReadOnlyField(1,'Readonly Value Wert',array('label'=>'Text Readonly','style'=>'width:200px'));
+  $objForm->addTextAreaReadOnlyField(1,'Readonly Value Wert',,array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
+
 h3. Textarea Element
+
+<pre><code>  $objForm->addTextAreaField(1,'REX_VALUE[1]',array('label'=>'Textarea','style'=>'width:300px;height:180px'));</code></pre>
 
 h2. Attribute in Text-Input und Hidden Elementen
 
