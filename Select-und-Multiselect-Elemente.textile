@@ -61,5 +61,14 @@ h5. Hinweis:
 
 * Optionen und Attribute werden als Array dem Konstruktor übergeben.
 * Die Übergabe-Arrays müssen nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+* Optionen sind erforderlich. 
 
-h2. Größe des Select Feldes durch "setSize" festlegen
+h3. Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
+
+Der Konstruktor der Select- und Multiselect-Methode verarbeitet 5 Übergabewerte, dabei sind die ersten 2 Übergabewerte zwingend erforderlich. Die Weiteren sind optional, über sie können Optionen, Attribute und Größe des Select-Feldes übergeben werden. Optionen und Attribute werden als Array erwartet.
+
+Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erforderlich.
+
+<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
+
+h2. Größe des Select-Feldes durch "setSize" festlegen
