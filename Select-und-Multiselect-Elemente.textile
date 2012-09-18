@@ -61,3 +61,5 @@ h5. Hinweis:
 
 * Optionen und Attribute werden als Array dem Konstruktor übergeben.
 * Die Übergabe-Arrays müssen nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+
+h2. Größe des Select Feldes durch "setSize" festlegen
