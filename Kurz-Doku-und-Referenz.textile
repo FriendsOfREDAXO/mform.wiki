@@ -36,7 +36,7 @@ h6. Modul Input Demo
  $objForm->addTextAreaField(4,'REX_VALUE[4]',array('label'=>'Textarea','style'=>'width:300px;height:180px'));
  
  // textarea readonly field
- $objForm->addTextReadOnlyField(5,'readonly feld string',array('label'=>'Readonly','style'=>'width:300px;height:180px'));
+ $objForm->addTextAreaReadOnlyField(5,'readonly feld string',array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px'));
  
  
  // headline
@@ -48,23 +48,23 @@ h6. Modul Input Demo
  $objForm->addSelectField(7,'REX_VALUE[7]');
  $objForm->addOptions(array(1=>'test-1',2=>'test-2'));
  $objForm->setSize(5);
- $objForm->setLabel('Select Name');
+ $objForm->setLabel('Select');
  
  // multiselect
- $objForm->addMultiSelectField(8,'REX_VALUE[8]',array(1=>'test-1',2=>'test-2'),array('label'=>'Multiselect Name','size'=>'8'));
+ $objForm->addMultiSelectField(8,'REX_VALUE[8]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select','size'=>'8'));
  
  // multiselect
- $objForm->addMultiSelectField(9,'REX_VALUE[9]',array(1=>'test-1',2=>'test-2',3=>'test-3',4=>'test-4'),array('label'=>'Multiselect Name'), 'full');
+ $objForm->addMultiSelectField(9,'REX_VALUE[9]',array(1=>'test-1',2=>'test-2',3=>'test-3',4=>'test-4'),array('label'=>'Multiselect'), 'full');
  
  
  // headline
  $objForm->addHeadline('Radio und Checkbox Elemente');
  
  // checkbox
- $objForm->addCheckboxField(10,'REX_VALUE[10]',array(1=>'test-1'),array('label'=>'Multiselect Name'));
+ $objForm->addCheckboxField(10,'REX_VALUE[10]',array(1=>'test-1'),array('label'=>'Checkbox'));
  
  // radiobox
- $objForm->addRadioField(11,'REX_VALUE[11]',array(1=>'test-1',2=>'test-2'),array('label'=>'Multiselect Name'));
+ $objForm->addRadioField(11,'REX_VALUE[11]',array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
  
  
  // headline
@@ -102,46 +102,30 @@ h6. Modul Input Demo
 h6. Markitup Textfeld einsetzen
 
 <pre><code><?php
+ /*
+ MODUL INPUT DEMO
+ 
+ @copyright  Copyright (c) 2011 by Doerr Softwaredevelopment
+ @author     Joachim Doerr <mail@doerr-softwaredevelopment.com>
+ @version    1.0.3
 
- // define module Settings
- $arrMarkitupSettings = array(
-   'markitup-width'       => '610',
-   'markitup-height'      => '380',
-   'markitup-buttons'     => '
-      
-       h1,h2,h3,h4,h5,h6,separator
-       ,bold,italic,underline,stroke,separator
-       ,listbullet,listnumeric,separator
-       ,table,separator
-       ,subscript,superscript,intlink,extlink,separator
-       ,mailtolink,filelink,separator
-       ,blockquote,preview
-      
-   '
- );
- 
- if (OOAddon::isAvailable('markitup')) {
+ @rex_param  id     2
+ @rex_param  name   002 - MODUL MARKITUP INPUT DEMO
+ */
+
+ if(OOAddon::isAvailable('markitup'))
  {
-   // markitup instanzieren
-   a287_markitup::markitup(
-     'textarea.markitup1',str_replace(array(' ',"\n"),
-     '',$arrMarkitupSettings["markitup-buttons"]),
-     $arrMarkitupSettings["markitup-width"],
-     $arrMarkitupSettings["markitup-height"]
-   );
+   a287_markitup::markitup('textarea.markitup1');
  }
- 
- 
+
  // instanziieren
  $objForm = new mform();
  
-  
  // headline
  $objForm->addHeadline('Markitup Textfeld');
  
  // markitup
  $objForm->addTextAreaField(1,'REX_VALUE[1]',array('label'=>'Textarea','class'=>"markitup1"));
- 
  
  // get formular
  echo $objForm->show_mform();
