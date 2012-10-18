@@ -50,7 +50,7 @@ h2. Optionen und Attribute in Select- und Multiselect-Elementen
 h5. Es gibt 2 Wege Select- und Multiselect-Elemente Attribute zuzuweisen:
 
 * als Wert über den Konstruktor der Select-Elemente
-* als Wert über den Konstruktor der "setAttributes" Methode
+* als Wert über den Konstruktor der "setAttributes" Methode.
 
 h5. Hinweis:
 
@@ -69,3 +69,16 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erford
 h2. Größe des Select-Feldes durch "setSize" festlegen
 
 Es ist durch die Methode "setSize" möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerisheen Wert entscheiden oder via "full" das Feld automatisch berechnen lassen. "full" sorgt dann Dafür, dass alle Select-Optionen angezeigt werden. "setSize" ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
+
+<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
+
+<pre><code>  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+  $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
+  $objForm->setLabel('Select 2');
+  $objForm->setSize(2);
+</code></pre>
+
+Hinweis: 
+
+* Es sind ausschließlich nummerische Werte und das Wort "full" erlaubt.
+* die Methode "setSize" wirkt sich nur auf Select-Elemente aus.
