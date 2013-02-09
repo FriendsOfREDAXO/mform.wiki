@@ -86,3 +86,9 @@ Der Konstruktor der Radio- oder Checkboxen-Methode verarbeitet 4 Übergabewerte,
 Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erforderlich.
 
 <pre><code>  $objForm->addRadioField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));</code></pre>
+
+h3. Erlaubte Attribut Typen für Radiobutton- und Checkbox-Elemente
+
+h6. Liste aller erlaubten Attribut Typen für Radiobutton- und Checkbox-Elemente:
+
+* label
