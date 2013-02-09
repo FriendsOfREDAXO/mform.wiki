@@ -16,6 +16,6 @@ h3. Wiki Inhalt
 
 hr. 
 
-h1. Text und html Elemente
+h1. Text und HTML Elemente
 
 Mit der Gruppe Text- und HTML-Elemente wird die Möglichkeit bereitgestellt Beschreibungstexte und Individuellen HTML-Code im Formular zu integrieren.
