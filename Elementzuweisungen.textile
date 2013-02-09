@@ -14,6 +14,8 @@ h3. Wiki Inhalt
 * Template System
 ** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
 
+hr. 
+
 h1. Elementzuweisungen
 
 Formular-Elemente können Attribute, Parameter oder Optionen zugewiesen bekommen. Dabei ist es vom Element Abhängig ob diese möglich oder nötig ist. Text-Input oder Hidden-Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen zugewiesen bekommen.
