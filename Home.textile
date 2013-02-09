@@ -4,7 +4,7 @@ In diesem Wiki sind detaillierte Beschreibungen wie Modul-Input-Formulare mit be
 
 MForm wird sowohl für Redaxo 4.4.x & < als auch für Redaxo 5.x bereitgestellt und entwickelt. Die hier im Wiki enthaltene Informationen sollten für beide Versionen Gültigkeit haben, unterschiede in der Handhabung zwischen diesen Versionen werden sofern vorhanden entsprechend besprochen.
 
-h4. Inhalt
+h3. Wiki Inhalt
 
 * "Home":https://github.com/joachimdoerr/mform/wiki 
 * "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
