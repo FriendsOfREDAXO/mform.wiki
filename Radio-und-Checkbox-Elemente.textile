@@ -92,3 +92,5 @@ h3. Erlaubte Attribut Typen für Radiobutton- und Checkbox-Elemente
 h6. Liste aller erlaubten Attribut Typen für Radiobutton- und Checkbox-Elemente:
 
 * label
+* radio-attr
+* alle in HTML erlaubten Attribute
