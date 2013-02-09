@@ -14,6 +14,8 @@ h3. Wiki Inhalt
 * Template System
 ** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
 
+hr. 
+
 h1. Select und Multiselect Elemente
 
 Die Gruppe Select und Multiselect Elemente umschließt alle Select Formular Elemente. Dabei ist vor allem das Multiselect Element in Modul-Input-Formularen eine Neuheit, da dieses dank jQuery ganz ohne Actions auskommt.
