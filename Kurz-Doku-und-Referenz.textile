@@ -1,3 +1,21 @@
+h4. Inhaltsverzeichnis
+
+* "Home":https://github.com/joachimdoerr/mform/wiki 
+* "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
+* Grundlagen
+** "Modul Formulare erzeugen":https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen 
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+* Formular Elemente
+** "Text Input und Hidden Elemente":https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente 
+** "Select und Multiselect Elemente":https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente 
+** "Radio und Checkbox Elemente":https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente 
+** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
+** "Text und HTML Elemente":https://github.com/joachimdoerr/mform/wiki/Text-und-html-Elemente
+* Template System
+** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
+
+h2. Kurz Doku und Referenz
+
 MForm kann ähnlich eingesetzt werden wie die "rex_form" Klasse, dabei kann man mit verschiedenen Methoden einer Instanz Formular Elemente hinzufügen und durch weitere Methoden den Elementen Attribute, Parameter oder Optionen zuweisen. Bei der Konstruktion von MForm wurden die Element Methoden jedoch so angelegt, dass deren Konstruktoren jeweils alle möglichen Attribute, Parameter und Optionen als Übergabe-Arrays verarbeiten, wodurch alle möglichen Elemente kurzgesagt "einzeilig" und mit wenig Aufwand angelegt werden können. In dem folgenden "Modul Input Demo" sind die Element Methoden weitestgehend mit allen möglichen Übergabe-Arrays versehen.
 
 Es können ohne weiteres beliebig viele Formulare erzeugt werden.
