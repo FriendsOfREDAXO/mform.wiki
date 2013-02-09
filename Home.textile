@@ -23,3 +23,8 @@ h3. Wiki Inhalt
 ** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
 
 hr. 
+
+h5. Noch unvollständige Bereichen der Dokumentation
+
+* Text und HTML Elemente
+* Templates für Modul-Input-Style
