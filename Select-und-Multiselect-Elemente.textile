@@ -70,7 +70,7 @@ h2. Optionen und Attribute in Select- und Multiselect-Elementen
 h5. Es gibt 2 Wege Select- und Multiselect-Elemente Attribute zuzuweisen:
 
 * als Wert über den Konstruktor der Select-Elemente
-* als Wert über den Konstruktor der "setAttributes" Methode.
+* als Wert über den Konstruktor der "setAttributes" oder "setOptions" Methode.
 
 h5. Hinweis:
 
