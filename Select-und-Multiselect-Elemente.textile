@@ -102,3 +102,22 @@ h5. Hinweis:
 
 * Es sind ausschließlich nummerische Werte und das Wort "full" erlaubt.
 * Die Methode "setSize" wirkt sich nur auf Select-Elemente aus.
+
+h3. Erlaubte Attribut Typen für Select- und Multiselect-Elemente
+
+h6. Liste aller erlaubten Attribut Typen für Select- und Multiselect-Elemente:
+
+* label
+* size
+* multiple
+* style
+* class
+* rel
+* alt
+* title
+* data
+* alle weitere in html Erlaubte Attribute
+
+h5. Hinweis:
+
+Die Attribute werden in den <code><select></code>-Tag geschrieben.
