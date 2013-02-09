@@ -14,6 +14,8 @@ h3. Wiki Inhalt
 * Template System
 ** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
 
+hr.
+
 h1. Radio und Checkbox Elemente
 
 Die Gruppe Radio- und Checkbox-Elemente stellt Checkbox-Formular-Elemente und Radio-Buttons zur Verfügung.
