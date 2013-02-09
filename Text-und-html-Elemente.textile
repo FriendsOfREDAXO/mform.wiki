@@ -18,4 +18,4 @@ hr.
 
 h1. Text und html Elemente
 
-Die Gruppe Text- und HTML-Elemente stellt die Möglichkeit bereit Beschreibungs Texte und Individuellen HTML-Code im Formular zu integrieren.
+Mit der Gruppe Text- und HTML-Elemente wird die Möglichkeit bereitgestellt Beschreibungstexte und Individuellen HTML-Code im Formular zu integrieren.
