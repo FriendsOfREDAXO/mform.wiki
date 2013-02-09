@@ -14,6 +14,8 @@ h3. Wiki Inhalt
 * Template System
 ** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
 
+hr. 
+
 h1. Text Input und Hidden Elemente
 
 Die Gruppe Text-Input- und Hidden-Elemente umschließt alle Texteingabe Formular Elemente durch welche Text-Strings erfasst werden können.
