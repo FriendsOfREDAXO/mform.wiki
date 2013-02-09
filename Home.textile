@@ -2,6 +2,8 @@ MForm ist ein Redaxo Addon, welches das Erstellen von Modul-Formularen erheblich
 
 In diesem Wiki sind detaillierte Beschreibungen wie Modul-Input-Formulare mit beliebigen Elementen versehen werden können hinterlegt.
 
+MForm wird sowohl für Redaxo 4.4.x & < als auch für Redaxo 5.x bereitgestellt und entwickelt. Die hier im Wiki enthaltene Informationen sollten für beide Versionen Gültigkeit haben, unterschiede in der Handhabung zwischen diesen Versionen werden sofern vorhanden entsprechend besprochen.
+
 h4. Inhalt
 
 * "Home":https://github.com/joachimdoerr/mform/wiki 
