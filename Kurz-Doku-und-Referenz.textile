@@ -1,7 +1,7 @@
-h4. Inhaltsverzeichnis
+h2. Inhaltsverzeichnis
 
 * "Home":https://github.com/joachimdoerr/mform/wiki 
-* "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
+* "_Kurz Doku und Referenz_":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
 * Grundlagen
 ** "Modul Formulare erzeugen":https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen 
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
