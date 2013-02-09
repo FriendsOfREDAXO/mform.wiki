@@ -124,3 +124,4 @@ h6. Liste aller erlaubten Attribut Typen für Input- und Hidden-Elemente:
 * rel
 * alt
 * title
+* alle weitere in HTML erlaubte Attribute
