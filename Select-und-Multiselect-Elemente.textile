@@ -99,7 +99,7 @@ h6. Liste aller erlaubten Attribut Typen für Select- und Multiselect-Elemente:
 * alt
 * title
 * data
-* alle weitere in html Erlaubte Attribute
+* alle weitere in HTML erlaubte Attribute
 
 h5. Hinweis:
 
