@@ -14,7 +14,7 @@ h3. Wiki Inhalt
 * Template System
 ** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
 
-h2. Modul Formulare erzeugen Vorwort
+h2. Modul Formulare erzeugen
 
 MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden "mform" Klasse, diese benötigt ein Formular-Objekt. Zudem müssen entsprechend Formular-Elemente durch Aufruf der jeweiligen Methoden erzeugt werden. Letztlich wird dann das Formular geparst und kann via print oder echo ausgegeben werden.
 
