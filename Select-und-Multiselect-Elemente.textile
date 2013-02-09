@@ -45,7 +45,7 @@ h5. Hinweis:
 
 h3. Einfaches Select-Element
 
-h6. Optionen und Label werden in der "addLinkField" Methode als $arrOptions und $arrAttributes übergeben:
+h6. Optionen und Label werden in der "addSelectField" Methode als $arrOptions und $arrAttributes übergeben:
 
 <pre><code>  $objForm->addSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));</code></pre>
 
