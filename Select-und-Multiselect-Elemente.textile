@@ -86,23 +86,6 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erford
 
 <pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
 
-h2. Größe des Select-Feldes durch "setSize" festlegen
-
-Es ist durch die Methode "setSize" möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerisheen Wert entscheiden oder via "full" das Feld automatisch berechnen lassen. "full" sorgt dann Dafür, dass alle Select-Optionen angezeigt werden. "setSize" ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
-
-<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
-
-<pre><code>  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
-  $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
-  $objForm->setLabel('Select 2');
-  $objForm->setSize(2);
-</code></pre>
-
-h5. Hinweis: 
-
-* Es sind ausschließlich nummerische Werte und das Wort "full" erlaubt.
-* Die Methode "setSize" wirkt sich nur auf Select-Elemente aus.
-
 h3. Erlaubte Attribut Typen für Select- und Multiselect-Elemente
 
 h6. Liste aller erlaubten Attribut Typen für Select- und Multiselect-Elemente:
@@ -121,3 +104,21 @@ h6. Liste aller erlaubten Attribut Typen für Select- und Multiselect-Elemente:
 h5. Hinweis:
 
 Die Attribute werden in den <code><select></code>-Tag geschrieben.
+
+
+h2. Größe des Select-Feldes durch "setSize" festlegen
+
+Es ist durch die Methode "setSize" möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerisheen Wert entscheiden oder via "full" das Feld automatisch berechnen lassen. "full" sorgt dann Dafür, dass alle Select-Optionen angezeigt werden. "setSize" ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
+
+<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
+
+<pre><code>  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+  $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
+  $objForm->setLabel('Select 2');
+  $objForm->setSize(2);
+</code></pre>
+
+h5. Hinweis: 
+
+* Es sind ausschließlich nummerische Werte und das Wort "full" erlaubt.
+* Die Methode "setSize" wirkt sich nur auf Select-Elemente aus.
