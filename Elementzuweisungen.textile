@@ -85,14 +85,9 @@ h5. Hinweis:
 
 * Auch wenn Attribute für Link-, List- und Media-Buttons zugewiesen werden können, werden diese jedoch nicht im HTML geschrieben.
 
-h6. Alle zulässigen Attribut Typen:
+h6. Zulässigen Attribut Typen:
 
-* label
-* style
-* class
-* rel
-* alt
-* title
+* alle möglichen Attribute ausgenommen 'id', 'name', 'type', 'value', 'checked' und 'selected'
 
 
 h2. Elementen Parameter zuweisen
