@@ -88,7 +88,7 @@ h5. Hinweis:
 h6. Zulässigen Attribut Typen:
 
 * alle möglichen Attribute ausgenommen 'id', 'name', 'type', 'value', 'checked' und 'selected'
-
+* das zulässige 'validation' Attribut muss ein array übergeben
 
 h2. Elementen Parameter zuweisen
 
