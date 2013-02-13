@@ -24,6 +24,9 @@ Es können ohne weiteres beliebig viele Formulare erzeugt werden.
 
 h6. Modul Input Demo
 
+* "Demo Modul Input Redaxo 4":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Rex4
+* "Demo Modul Input Redaxo 5":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Rex4
+
 <pre><code><?php
  /*
  MODUL INPUT DEMO
