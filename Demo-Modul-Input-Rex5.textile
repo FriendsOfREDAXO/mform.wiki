@@ -60,6 +60,7 @@
  // radiobox
  $objForm->addRadioField(11,'REX_VALUE[11]',array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons','radio-attr'=>array(1=>array('data'=>'text-data-radio-1'), 2=>array('data'=>'text-data-radio-2'))));
  
+ 
  // headline
  $objForm->addHeadline('System-Button Elemente');
 
