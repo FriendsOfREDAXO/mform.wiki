@@ -31,7 +31,7 @@ Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächste
 
 h3. Übergabe-Array
 
-Der Konstruktor der Methoden "setAttributes", "setParameter" und "addOptions" erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Namen und Wert übergeben werden.
+Der Konstruktor der Methoden "setAttributes", "setParameter", "setValidations" und "addOptions" erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
 
 h6. Das Array ist wie folgt aufgebaut:
 
@@ -39,7 +39,7 @@ h6. Das Array ist wie folgt aufgebaut:
 
 h5. Hinweis:
 
-* In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden.
+* In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden. Doch nur zulässige Werte werden verarbeitet.
 
 
 h2. Elementen Attribute zuweisen
@@ -75,15 +75,12 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 * Checkbox-Elemente
 ** "addCheckboxField"
 ** "addRadioField"
-* System-Button-Elemente
-** "addLinkField"
-** "addLinklistField"
-** "addMediaField"
-** "addMedialistField"
+* Strukturelle Elemente
+** "addFieldset"
 
 h5. Hinweis:
 
-* Auch wenn Attribute für Link-, List- und Media-Buttons zugewiesen werden können, werden diese jedoch nicht im HTML geschrieben.
+* Auch wenn Attribute Elementen zugewiesen werden können welche in der Liste nicht aufgeführt wurden, werden diese jedoch dann nicht im HTML dieser Elemente geschrieben.
 
 h6. Zulässigen Attribut Typen:
 
