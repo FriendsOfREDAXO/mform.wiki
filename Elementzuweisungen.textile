@@ -23,15 +23,17 @@ Formular-Elemente können Attribute, Parameter, Optionen oder Validierungen zuge
 
 h2. Elementen Attribute, Parameter, Optionen und Validierungen zuweisen
 
-Generell sind die Elementen Methoden so angelegt, dass Attribute, Parameter, Optionen oder Validierungen durch Arrays an die jeweiligen Konstruktoren übergeben werden können, zudem ist es aber auch möglich diese durch Aufruf ihrer eigenen Methoden hinzuzufügen.
+Generell sind die Element-Methoden so angelegt, dass Attribute, Parameter, Optionen oder Validierungen durch Arrays an die jeweiligen Konstruktoren übergeben werden können, zudem ist es aber auch möglich diese durch Aufruf ihrer eigenen Methoden hinzuzufügen.
 
 h3. Generelle Regel
 
-Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen oder Validierungen dem erzeugten Element zugewiesen.*
+Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen und Validierungen dem erzeugten Element zugewiesen.*
+
+Elemente für welche Attribute oder Parameter oder Optionen oder Validierungen nicht zulässig sind verarbeiten unzulässig angelegte Attribute, Parameter, Optionen oder Validierungen nicht.
 
 h3. Übergabe-Array
 
-Der Konstruktor der Methoden "setAttributes", "setParameter", "setValidations" und "addOptions" erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
+Der Konstruktor der Methoden "setAttributes", "setParameter", "setValidations" und "addOptions" erwartet jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
 
 h6. Das Array ist wie folgt aufgebaut:
 
