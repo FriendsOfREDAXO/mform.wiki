@@ -18,10 +18,10 @@ hr.
 
 h1. Elementzuweisungen
 
-Formular-Elemente können Attribute, Parameter oder Optionen und Validierungen zugewiesen bekommen. Dabei ist es vom Element Abhängig ob diese möglich oder nötig sind. Text-Input oder Hidden-Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen erhalten.
+Formular-Elemente können Attribute, Parameter, Optionen oder Validierungen zugewiesen bekommen. Dabei ist es vom Element abhängig ob diese möglich oder nötig sind. Text-Input oder Hidden-Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen erhalten.
 
 
-h2. Elementen Attribute, Parameter, Optionen und Validierenden zuweisen
+h2. Elementen Attribute, Parameter, Optionen und Validierungen zuweisen
 
 Generell sind die Elementen Methoden so angelegt, dass Attribute, Parameter, Optionen oder Validierungen durch Arrays an die jeweiligen Konstruktoren übergeben werden können, zudem ist es aber auch möglich diese durch Aufruf ihrer eigenen Methoden hinzuzufügen.
 
