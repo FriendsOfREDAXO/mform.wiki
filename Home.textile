@@ -6,7 +6,7 @@ MForm wird sowohl für Redaxo 4.4.x & < als auch für Redaxo 5.x bereitgestellt 
 
 h5. Hinweis:
 
-MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Forstend- oder Addon-Formulare zu erzeugen.
+MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Fortend- oder Addon-Formulare zu erzeugen.
 
 hr. 
 
