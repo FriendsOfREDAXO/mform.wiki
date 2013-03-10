@@ -51,6 +51,7 @@ Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute 
 h6. Label, CSS-Style und CSS-Klassen-Definition werden durch "setAttributes" definiert:
 
 <pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+  $objForm->setLabel('Label Name');
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setAttributes(array('class'=>'text_input_feld'));
 
