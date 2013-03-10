@@ -33,7 +33,7 @@ Elemente für welche Attribute oder Parameter oder Optionen oder Validierungen n
 
 h3. Übergabe-Array
 
-Der Konstruktor der Methoden "setAttributes", "setParameter", "setValidations" und "addOptions" erwartet jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
+Die Konstruktoren der Methoden "setAttributes", "setParameter", "setValidations" und "addOptions" erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
 
 h6. Das Array ist wie folgt aufgebaut:
 
