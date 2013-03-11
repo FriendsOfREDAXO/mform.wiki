@@ -8,6 +8,10 @@ h5. Hinweis:
 
 MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Fortend- oder Addon-Formulare zu erzeugen.
 
+h3. Wichtig:
+
+Diese Doku enthält noch nicht die Neuerungen der Version 2.2.0 welche MForm grundlegend in der Handhabung verändern.
+
 hr. 
 
 h3. Wiki Inhalt
