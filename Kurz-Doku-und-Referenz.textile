@@ -34,13 +34,13 @@ h6. MForm stellt folgende Formular Elemente bereit
 ** <code>addTextAreaField</code>
 ** <code>addTextReadOnlyField</code>
 ** <code>addTextAreaReadOnlyField</code>
-* Select Elemente
+* Select-Elemente
 ** <code>addSelectField</code>
 ** <code>addMultiSelectField</code>
 * Checkbox- und Radio-Elemente
 ** <code>addCheckboxField</code>
 ** <code>addRadioField</code>
-* Strukturelle Elemente
+* Strukturelle-Elemente
 ** <code>addHtml</code>
 ** <code>addHeadline</code>
 ** <code>addDescription</code>
