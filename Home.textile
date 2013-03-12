@@ -1,21 +1,3 @@
-MForm ist ein Redaxo Addon, welches das Erstellen von *Modul-Input-Formularen* erheblich erleichtert. Dabei nutzt MForm Templates  welche es dem Administrator ermöglichen den Modul-Style seinen Vorstellungen anzupassen. MForm stellt alle wesentlichen Modul-Input-Formular-Elemente bereit welche sich durch die Methoden der MForm-Classe recht einfach einbinden lassen. Dabei bietet MForm noch Extras, welche sonst in den Modul-Input-Formularen von Redaxo nur mit erhöhtem Aufwand integriert werden können, wie Multiselect-Boxen oder Formular Validierungen.
-
-In diesem Wiki sind detaillierte Beschreibungen zur Nutzung von MForm und zur Erstellung von Modul-Input-Formulare mit den Methoden der MForm-Classe zu finden.
-
-MForm wird sowohl für Redaxo 4.5 & < als auch für Redaxo 5.x bereitgestellt und entwickelt. Die hier im Wiki enthaltene Informationen sollten für beide Versionen Gültigkeit haben, unterschiede in der Handhabung zwischen diesen Versionen werden sofern vorhanden entsprechend besprochen.
-
-h5. Hinweis:
-
-MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Fortend- oder Addon-Formulare zu erzeugen.
-
-h5. Wichtig:
-
-Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr, diese Übergabepflicht wurde komplett entfernt. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr.
-
-Diese Doku enthält noch nicht alle Neuerungen der Version 2.2.0 welche MForm grundlegend in der Handhabung verändern. Die Doku wird momentan Stück für Stück ergänzt und erweitert.
-
-hr. 
-
 h3. Wiki Inhalt
 
 * "+Home+":https://github.com/joachimdoerr/mform/wiki 
@@ -42,3 +24,21 @@ h5. Noch unvollständige Bereichen der Dokumentation
 
 * Text und HTML Elemente
 * Templates für Modul-Input-Style
+
+hr. 
+
+MForm ist ein Redaxo Addon, welches das Erstellen von *Modul-Input-Formularen* erheblich erleichtert. Dabei nutzt MForm Templates  welche es dem Administrator ermöglichen den Modul-Style seinen Vorstellungen anzupassen. MForm stellt alle wesentlichen Modul-Input-Formular-Elemente bereit welche sich durch die Methoden der MForm-Classe recht einfach einbinden lassen. Dabei bietet MForm noch Extras, welche sonst in den Modul-Input-Formularen von Redaxo nur mit erhöhtem Aufwand integriert werden können, wie Multiselect-Boxen oder Formular Validierungen.
+
+In diesem Wiki sind detaillierte Beschreibungen zur Nutzung von MForm und zur Erstellung von Modul-Input-Formulare mit den Methoden der MForm-Classe zu finden.
+
+MForm wird sowohl für Redaxo 4.5 & < als auch für Redaxo 5.x bereitgestellt und entwickelt. Die hier im Wiki enthaltene Informationen sollten für beide Versionen Gültigkeit haben, unterschiede in der Handhabung zwischen diesen Versionen werden sofern vorhanden entsprechend besprochen.
+
+h5. Hinweis:
+
+MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Fortend- oder Addon-Formulare zu erzeugen.
+
+h5. Wichtig:
+
+Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr, diese Übergabepflicht wurde komplett entfernt. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr.
+
+Diese Doku enthält noch nicht alle Neuerungen der Version 2.2.0 welche MForm grundlegend in der Handhabung verändern. Die Doku wird momentan Stück für Stück ergänzt und erweitert.
