@@ -26,7 +26,7 @@ MForm kann ähnlich eingesetzt werden wie die <code>rex_form</code> Klasse, dabe
 
 Es können ohne weiteres beliebig viele Formulare in einem Modul-Input durch MForm erzeugt werden, hierzu muss lediglich eine neue Instanz initiiert werden.
 
-h6. Modul Input Demo
+h6. Modul-Input Demo
 
 * "Demo Modul Input Redaxo 5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x
 * "Demo Modul Input Redaxo 4.5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5
