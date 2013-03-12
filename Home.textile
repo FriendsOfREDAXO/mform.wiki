@@ -8,7 +8,7 @@ h5. Hinweis:
 
 MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Fortend- oder Addon-Formulare zu erzeugen.
 
-h3. Wichtig:
+h5. Wichtig:
 
 Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr, diese Übergabepflicht wurde komplett entfernt. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr.
 
