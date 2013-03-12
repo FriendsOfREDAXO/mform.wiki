@@ -38,20 +38,22 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 
 * ID => <code> 1 </code>
 * $arrAttributes => <code> array('label'=>'Label Name') </code>
+* $arrValidations => <code> array('key'=>'Validation') </code>
+* $strDefaultValue => <code> 'Value' </code>
 
 h5. Hinweis:
 
-* Die ersten 2 Übergabewerte sind Pflichtwerte.
+* Der erste Übergabewert ist ein Pflichtwerte.
 * Die weiteren Übergabewerte ist optional.
 * Attribute können nur als Array übergeben werden.
 * Der erste Wert ID muss der REX_VALUE_ID entsprechen.
 * Im Folgenden werden Beispiel-Werte eingesetzt.
 
-h3. Einfaches Text-Input Element
+h3. Einfaches Text-Input-Element
 
 h6. Label und CSS-Style werden in der "addTextField" Methode als $arrAttributes übergeben:
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
+<pre><code>  $objForm->addTextField(1,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
 
 h6. Label und CSS-Style sind durch die "setAttributes" Methode erfasst:
@@ -62,7 +64,7 @@ h6. Label und CSS-Style sind durch die "setAttributes" Methode erfasst:
 
 h6. Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttributes" Methode erfasst:
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+<pre><code>  $objForm->addTextField(1);
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setLabel('Name');</code></pre>
 
