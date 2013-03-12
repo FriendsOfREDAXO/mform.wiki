@@ -53,12 +53,12 @@ h5. Hinweis:
 
 h3. Einfaches Text-Input-Element
 
-h6. Label und CSS-Style werden in der <code> addTextField </code> Methode als $arrAttributes übergeben:
+h6. Label und CSS-Style werden in der "addTextField"-Methode als $arrAttributes übergeben:
 
 <pre><code>  $objForm->addTextField(1,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
 
-h6. Label und CSS-Style sind durch die <code> setAttributes </code> Methode erfasst:
+h6. Label und CSS-Style sind durch die "setAttributes"-Methode erfasst:
 
 <pre><code>  $objForm->addTextField(1);
   $objForm->setAttributes(array('label'=>'name','style'=>'width:200px'));
@@ -79,7 +79,7 @@ h3. Readonly-Input-Elemente
 <pre><code>  $objForm->addTextReadOnlyField(1,'Readonly Value Wert',array('label'=>'Text Readonly','style'=>'width:200px'));
   $objForm->addTextAreaReadOnlyField(2,'Readonly Value Wert',array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
 
-h3. Textarea Element
+h3. Textarea-Element
 
 <pre><code>  $objForm->addTextAreaField(1,'REX_VALUE[1]',array('label'=>'Textarea','style'=>'width:300px;height:180px'));</code></pre>
 
