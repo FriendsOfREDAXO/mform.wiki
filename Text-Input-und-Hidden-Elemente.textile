@@ -34,12 +34,14 @@ h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" ange
 * <code>addTextReadOnlyField</code>
 * <code>addTextAreaReadOnlyField</code>
 
-Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter, Variablen, Default-Values und Validierungen nach folgendem Schema erwartet: (ID,$arrAttributes,$arrValidations,$strDefaultValue)
+Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter, Variablen, Default-Values und Validierungen nach folgendem Schema erwartet: <code> (ID,$arrAttributes,$arrValidations,$strDefaultValue) </code>
+
+Der Konstruktor von Hidden- und ReadOnly-Elementen erwartet folgendes Schema: <code> (ID,$strDefaultValue,$arrAttributes) </code>
 
 * ID => <code> 1 </code>
 * $arrAttributes => <code> array('label'=>'Label Name') </code>
 * $arrValidations => <code> array('key'=>'Validation') </code>
-* $strDefaultValue => <code> 'Value' </code>
+* $strDefaultValue => <code> 'Default-Value' </code>
 
 h5. Hinweis:
 
@@ -51,28 +53,28 @@ h5. Hinweis:
 
 h3. Einfaches Text-Input-Element
 
-h6. Label und CSS-Style werden in der "addTextField" Methode als $arrAttributes übergeben:
+h6. Label und CSS-Style werden in der <code> addTextField </code> Methode als $arrAttributes übergeben:
 
 <pre><code>  $objForm->addTextField(1,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
 
-h6. Label und CSS-Style sind durch die "setAttributes" Methode erfasst:
+h6. Label und CSS-Style sind durch die <code> setAttributes </code> Methode erfasst:
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+<pre><code>  $objForm->addTextField(1);
   $objForm->setAttributes(array('label'=>'name','style'=>'width:200px'));
 </code></pre>
 
-h6. Label wird durch die "setLabel" Methode und CSS-Style durch die "setAttributes" Methode erfasst:
+h6. Label wird durch die "setLabel" Methode und CSS-Style durch die <code> setAttributes </code> Methode erfasst:
 
 <pre><code>  $objForm->addTextField(1);
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setLabel('Name');</code></pre>
 
-h3. Hidden-Input Element
+h3. Hidden-Input-Element
 
 <pre><code>  $objForm->addHiddenField(1,'Hidden Value Wert');</code></pre>
 
-h3. Readonly-Input Elemente
+h3. Readonly-Input-Elemente
 
 <pre><code>  $objForm->addTextReadOnlyField(1,'Readonly Value Wert',array('label'=>'Text Readonly','style'=>'width:200px'));
   $objForm->addTextAreaReadOnlyField(2,'Readonly Value Wert',array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
