@@ -83,6 +83,9 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 ** <code>addCheckboxField</code>
 ** <code>addRadioField</code>
 * Strukturelle Elemente
+** <code>addHtml</code>
+** <code>addHeadline</code>
+** <code>addDescription</code>
 ** <code>addFieldset</code>
 
 h5. Hinweis:
