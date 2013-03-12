@@ -33,7 +33,9 @@ h3. MForm Element-Erzeugung
 
 Nach dem das Formular-Objekt initialisiert wurde können Element erzeugt werden in dem Element-Methoden aufgerufen werden.
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
+Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr, diese Übergabepflicht wurde komplett entfernt. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr.
+
+<pre><code>  $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
 
 
@@ -52,7 +54,7 @@ h6. MForm Modul-Input Code
 
 <pre><code><?php
   $objForm = new mform();
-  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Label Name','style'=>'width:200px'));
+  $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
   echo $objForm->show_mform();
 ?>
 </code></pre>
@@ -65,7 +67,7 @@ h6. Generiertes Modul-Input Formular aus obigem Code-Beispiel
         <label for="rv1">Label Name</label>
       </th>
       <td>
-        <input id="rv1" type="text" name="VALUE[1]" value=""  style="width:200px" />
+        <input id="rv1" type="text" name="VALUE[1][0]" value=""  style="width:200px" />
       </td>
     </tr>
 </table></code></pre>
