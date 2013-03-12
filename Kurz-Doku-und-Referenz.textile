@@ -24,6 +24,6 @@ Es können ohne weiteres beliebig viele Formulare in einem Modul-Input durch MFo
 
 h6. Modul Input Demo
 
-* "Demo Modul Input Redaxo 5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Rex5
+* "Demo Modul Input Redaxo 5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x
 * "Demo Modul Input Redaxo 4.5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5
 * "Demo Modul Input Redaxo 4.4.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Rex4
