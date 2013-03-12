@@ -55,33 +55,33 @@ h3. Einfaches Text-Input-Element
 
 h6. Label und CSS-Style werden in der "addTextField"-Methode als $arrAttributes übergeben:
 
-<pre><code>  $objForm->addTextField(1,array('label'=>'Label Name','style'=>'width:200px'));
+<pre><code>  $objForm->addTextField(1.1,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
 
 h6. Label und CSS-Style sind durch die "setAttributes"-Methode erfasst:
 
-<pre><code>  $objForm->addTextField(1);
+<pre><code>  $objForm->addTextField(1.2);
   $objForm->setAttributes(array('label'=>'name','style'=>'width:200px'));
 </code></pre>
 
 h6. Label wird durch die "setLabel"-Methode und CSS-Style durch die "setAttributes"-Methode erfasst:
 
-<pre><code>  $objForm->addTextField(1);
+<pre><code>  $objForm->addTextField(1.3);
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setLabel('Name');</code></pre>
 
 h3. Hidden-Input-Element
 
-<pre><code>  $objForm->addHiddenField(1,'Hidden Value Wert');</code></pre>
+<pre><code>  $objForm->addHiddenField(2.1,'Hidden Value Wert');</code></pre>
 
 h3. Readonly-Input-Elemente
 
-<pre><code>  $objForm->addTextReadOnlyField(1,'Readonly Value Wert',array('label'=>'Text Readonly','style'=>'width:200px'));
-  $objForm->addTextAreaReadOnlyField(2,'Readonly Value Wert',array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
+<pre><code>  $objForm->addTextReadOnlyField(2.2,'Readonly Value Wert',array('label'=>'Text Readonly','style'=>'width:200px'));
+  $objForm->addTextAreaReadOnlyField(2.3,'Readonly Value Wert',array('label'=>'Textarea Readonly','style'=>'width:300px;height:180px');</code></pre>
 
 h3. Textarea-Element
 
-<pre><code>  $objForm->addTextAreaField(1,'REX_VALUE[1]',array('label'=>'Textarea','style'=>'width:300px;height:180px'));</code></pre>
+<pre><code>  $objForm->addTextAreaField(3.1,array('label'=>'Textarea','style'=>'width:300px;height:180px'));</code></pre>
 
 h2. Attribute in Text-Input- und Hidden-Elementen
 
@@ -102,7 +102,7 @@ Der Konstruktor der Input-Element Methoden verarbeitet 3 Übergabewerte, dabei i
 
 h6. Einfaches Text Input-Element, Label, CSS-Style und CSS-Klassen-Definition werden dem Konstruktor der Input-Methode zugewiesen:
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]',array('label'=>'Text','style'=>'width:200px','class'=>'text_input_feld'));</code></pre>
+<pre><code>  $objForm->addTextField(4,array('label'=>'Text','style'=>'width:200px','class'=>'text_input_feld'));</code></pre>
 
 h3. Attribute durch die "setAttributes" Methode übergeben
 
@@ -111,13 +111,13 @@ Nach dem erzeugen eines Input-Elements kann diesem durch die "setAttributes" Met
 
 h6. Einfaches Text Input-Element, CSS-Style und CSS-Klassen-Definition werden mit der "setAttributes" Methode dem Element zugewiesen:
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+<pre><code>  $objForm->addTextField(5);
   $objForm->setAttributes(array('style'=>'width:200px','class'=>'text_input_feld'));
 </code></pre>
 
 h6. Einfaches Text Input-Element, CSS-Style und CSS-Klassen-Definition werden jeweils mit der "setAttributes" Methode dem Element zugewiesen:
 
-<pre><code>  $objForm->addTextField(1,'REX_VALUE[1]');
+<pre><code>  $objForm->addTextField(6);
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setAttributes(array('class'=>'text_input_feld')); </code></pre>
 
