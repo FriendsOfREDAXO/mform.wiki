@@ -20,11 +20,11 @@ h3. Wiki Inhalt
 
 hr. 
 
-h1. Text Input und Hidden Elemente
+h1. Text-Input- und Hidden-Elemente
 
-Die Gruppe Text-Input- und Hidden-Elemente umschließt alle Texteingabe Formular Elemente durch welche Text-Strings erfasst werden können.
+Die Gruppe Text-Input- und Hidden-Elemente umschließt alle Texteingabe-Formular-Elemente durch welche Text-Strings erfasst werden können.
 
-h2. Input-Typen als Formular Element
+h2. Input-Typen als Formular-Element
 
 h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 5 Typen:
 
@@ -34,7 +34,7 @@ h6. Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" ange
 * <code>addTextReadOnlyField</code>
 * <code>addTextAreaReadOnlyField</code>
 
-Diese 5 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,$arrAttributes)
+Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Typen-Methode Parameter, Variablen, Default-Values und Validierungen nach folgendem Schema erwartet: (ID,$arrAttributes,$arrValidations,$strDefaultValue)
 
 * ID => <code> 1 </code>
 * $arrAttributes => <code> array('label'=>'Label Name') </code>
