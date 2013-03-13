@@ -125,10 +125,4 @@ h3. Erlaubte Attribut Typen für Input- und Hidden-Elemente
 
 h6. Liste aller erlaubten Attribut Typen für Input- und Hidden-Elemente:
 
-* label
-* style
-* class
-* rel
-* alt
-* title
-* alle weitere in HTML erlaubte Attribute
+Alle in HTML erlaubte Attribute, ausgenommen <code>id</code>, <code>name</code>, <code>type</code>, <code>value</code>, <code>checked</code>, <code>selected</code>
