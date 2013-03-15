@@ -22,8 +22,7 @@ hr.
 
 h1. Elementzuweisungen
 
-Formular-Elemente können Attribute, Parameter, Optionen oder Validierungen zugewiesen bekommen. Dabei ist es vom Element abhängig ob diese möglich oder nötig sind. Text-Input oder Hidden-Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen erhalten.
-
+Formular-Elemente können Attribute, Parameter, Optionen oder Validierungen zugewiesen bekommen. Dabei ist es vom Element abhängig ob diese möglich oder nötig sind. Text-Input- oder Hidden-Elemente können beispielsweise mit Attributen versehen werden und Select-Elemente müssen Optionen erhalten.
 
 h2. Elementen Attribute, Parameter, Optionen und Validierungen zuweisen
 
@@ -33,11 +32,11 @@ h3. Generelle Regel
 
 Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen und Validierungen dem erzeugten Element zugewiesen.*
 
-Elemente für welche Attribute oder Parameter oder Optionen oder Validierungen nicht zulässig sind verarbeiten unzulässig angelegte Attribute, Parameter, Optionen oder Validierungen nicht.
+Elemente für welche Attribute oder Parameter oder Optionen oder Validierungen nicht zulässig sind verarbeiten diese nicht.
 
 h3. Übergabe-Array
 
-Die Konstruktoren der Methoden "setAttributes", "setParameter", "setValidations" und "addOptions" erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
+Die Konstruktoren der Methoden <code>setAttributes</code>, <code>setParameter</code>, <code>setValidations</code> und <code>addOptions</code> erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
 
 h6. Das Array ist wie folgt aufgebaut:
 
@@ -47,12 +46,11 @@ h5. Hinweis:
 
 * In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden. Doch nur zulässige Werte werden verarbeitet.
 
-
 h2. Elementen Attribute zuweisen
 
-Mit der "setAttributes" Methode können beliebigen Formular-Elementen Attribute zugewiesen werden.
+Mit der <code>setAttributes</code> Methode können beliebigen Formular-Elementen Attribute zugewiesen werden.
 
-h6. Label, CSS-Style und CSS-Klassen-Definition werden durch "setAttributes" definiert:
+h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition durch "setAttributes" definiert:
 
 <pre><code>  $objForm->addTextField(1.1);
   $objForm->setLabel('Label Name');
@@ -66,7 +64,7 @@ h6. Label, CSS-Style und CSS-Klassen-Definition werden durch "setAttributes" def
 
 h5. Hinweis:
 
-* Das Attribut "label" ersetzt die "setLabel" Methode.
+* Das Attribut <code>label</code> ersetzt die <code>setLabel</code> Methode.
 
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
@@ -76,13 +74,13 @@ h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 ** <code>addTextAreaField</code>
 ** <code>addTextReadOnlyField</code>
 ** <code>addTextAreaReadOnlyField</code>
-* Select Elemente
+* Select-Elemente
 ** <code>addSelectField</code>
 ** <code>addMultiSelectField</code>
 * Checkbox- und Radio-Elemente
 ** <code>addCheckboxField</code>
 ** <code>addRadioField</code>
-* Strukturelle Elemente
+* Strukturelle-Elemente
 ** <code>addHtml</code>
 ** <code>addHeadline</code>
 ** <code>addDescription</code>
@@ -94,12 +92,12 @@ h5. Hinweis:
 
 h6. Zulässigen Attribut Typen:
 
-* alle möglichen Attribute ausgenommen 'id', 'name', 'type', 'value', 'checked' und 'selected'
-* das zulässige 'validation' Attribut muss ein array übergeben
+* Alle möglichen Attribute ausgenommen <code>id</code>, <code>name</code>, <code>type</code>, <code>value</code>, <code>checked</code> und <code>selected</code>.
+* Das zulässige <code>validation</code> Attribut muss ein Array übergeben.
 
 h2. Elementen Parameter zuweisen
 
-Mit der Methode "setParameters" können System-Button-Elementen diverse Parameter zugewiesen werden.
+Mit der Methode <code>setParameters</code> können System-Button-Elementen diverse Parameter zugewiesen werden.
 
 h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
@@ -113,11 +111,10 @@ h5. Hinweis:
 
 * Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
 
+h6. Zulässige Parameter für Link-, und Linklisten-Buttons:
 
-h6. Zulässige Parameter für Link-, und Linklisten-Buttons
-
-* category
-* label
+* <code>category</code>
+* <code>label</code>
 
 <pre><code>  $objForm->addLinkField(1);
   $objForm->setParameters(array('category'=>1,'label'=>'Interner Link'));
@@ -126,24 +123,23 @@ h6. Zulässige Parameter für Link-, und Linklisten-Buttons
 
 h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
 
-* types
-* preview
-* category
-* label
+* <code>types</code>
+* <code>preview</code>
+* <code>category</code>
+* <code>label</code>
 
 <pre><code>  $objForm->addMediaField(1);
   $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
 
   $objForm->addMediaField(1,array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));</code></pre>
 
-
 h2. Elementen Optionen zuweisen
 
-Mit der Methode "addOptions" können Formular-Elementen diverse Parameter zugewiesen werden.
+Mit der Methode <code>addOptions</code> können Formular-Elementen diverse Parameter zugewiesen werden.
 
-h6. Folgende Select- und Checkbox-Elemente benötigen zwingend Optionen
+h6. Folgende Select- und Checkbox-Elemente benötigen zwingend Optionen:
 
-* Select Elemente
+* Select-Elemente
 ** <code>addSelectField</code>
 ** <code>addMultiSelectField</code>
 * Checkbox- und Radio-Elemente
@@ -153,8 +149,7 @@ h6. Folgende Select- und Checkbox-Elemente benötigen zwingend Optionen
 h5. Hinweis:
 
 * Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox-Elemente eine Bedeutung. 
-* Select- und Checkbox-Elemente Benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
-
+* Select- und Checkbox-Elemente benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
 
 h6. Optionen für Select- oder Checkboxen setzen
 
@@ -173,3 +168,42 @@ h6. Optionen für Select- oder Checkboxen setzen
 h2. Elementen Validierungen zuweisen
 
 Mit MForm ist es möglich ohne Actions Input-Formulare mit Validierungen zu versehen. Dabei greift MForm auf ein geläufiges jQuery Plugin zurück. Die Validierungen lassen sich je nach Element als Attribut oder separiertes Übergabe-Array definieren.
+
+h3. Übergabe-Array
+
+Das Übergabe-Array für die Validierungen ist wie folgt aufgebaut:
+
+<code> array('Validierungsbezeichnung_1', 'Validierungsbezeichnung_2') </code>
+
+h6. Exemplarischer Aufruf für Email- und Empty-Validierung
+
+<pre><code>  $objForm->addTextField(1);
+  $objForm->setLabel('Label Name');
+  $objForm->setAttributes(array('style'=>'width:200px'));
+  $objForm->setValidations(array('compare','empty'));
+
+  $objForm->addTextField(2);
+  $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));
+
+  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));</code></pre>
+
+h6. Folgende Validierungen sind zulässig:
+
+* <code>empty</code>
+* <code>integer</code>
+* <code>float</code>
+* <code>alphanum</code>
+* <code>dateIso</code>
+* <code>compare</code> or <code>email</code>
+* <code>minlength</code> *
+* <code>maxlength</code> *
+* <code>min</code> *
+* <code>max</code> *
+* <code>url</code>
+* <code>regexp</code> *
+* <code>data-mincheck</code> *
+* <code>data-maxcheck</code> *
+
+Die mit * gekennzeichneten Validierungen benötigen einen Verarbeitungswert. Die Validierungsbezeichnung wird hier als Array-Key genutzt. Im Array-Value wird dann der Verarbeitungswert erfasst.
+
+<code> array('Validierungsbezeichnung'=>'Verarbeitungswert') </code>
