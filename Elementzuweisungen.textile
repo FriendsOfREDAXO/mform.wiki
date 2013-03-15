@@ -167,7 +167,7 @@ h6. Optionen für Select- oder Checkboxen setzen
 
 h2. Elementen Validierungen zuweisen
 
-Mit MForm ist es möglich ohne Actions Input-Formulare mit Validierungen zu versehen. Dabei greift MForm auf ein geläufiges jQuery Plugin zurück. Die Validierungen lassen sich je nach Element als Attribut oder separiertes Übergabe-Array definieren.
+Mit MForm ist es möglich ohne Actions Input-Formulare mit Validierungen zu versehen. Dabei greift MForm auf ein geläufiges jQuery Plugin "Parsley":http://parsleyjs.org/documentation.html zurück. Die Validierungen lassen sich je nach Element als Attribut oder separiertes Übergabe-Array definieren.
 
 h3. Übergabe-Array
 
