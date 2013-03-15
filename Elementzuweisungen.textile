@@ -207,3 +207,7 @@ h6. Folgende Validierungen sind zulässig:
 Die mit * gekennzeichneten Validierungen benötigen einen Verarbeitungswert. Die Validierungsbezeichnung wird hier als Array-Key genutzt. Im Array-Value wird dann der Verarbeitungswert erfasst.
 
 <code> array('Validierungsbezeichnung'=>'Verarbeitungswert') </code>
+
+h2. Elemente mit Default-Value versehen
+
+Will man einem Formular-Element einen Default-Wert vergeben kann man hierfür die <code>setDefaultValue</code>-Methode nutzen. Die Konstruktoren einiger Element-Methoden erwarten auch einen Entsprechenden Wert.
