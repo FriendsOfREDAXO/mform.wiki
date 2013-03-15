@@ -45,7 +45,7 @@ Der Konstruktor von Hidden- und ReadOnly-Elementen erwartet folgendes Schema: <c
 
 h5. Hinweis:
 
-* Der erste Übergabewert ist ein Pflichtwert.
+* Der erste Übergabewert <code>ID</code> ist ein Pflichtwert.
 * Die weiteren Übergabewerte ist optional.
 * Attribute können nur als Array übergeben werden.
 * Der erste Wert ID muss der REX_VALUE_ID entsprechen.
