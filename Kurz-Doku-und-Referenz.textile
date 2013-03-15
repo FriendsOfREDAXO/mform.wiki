@@ -53,7 +53,7 @@ h6. MForm stellt folgende Formular Elemente bereit
 * Callback-Element
 ** <code>callback</code>
 
-h6. Modul-Input Demos
+h3. Modul-Input Demos
 
 * "Demo Modul Input Redaxo 5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x
 * "Demo Modul Input Redaxo 4.5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5
