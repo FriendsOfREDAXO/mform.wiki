@@ -50,3 +50,11 @@ h6. Das Array ist wie folgt aufgebaut:
 h5. Hinweis:
 
 * In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden. Doch nur zulässige Werte werden verarbeitet.
+
+h6. Mögliche Zuweisungen - Detailierte Beschreibungen
+
+* "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
+* "Elementen Parameter zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Parameter-zuweisen
+* "Elementen Optionen zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Optionen-zuweisen
+* "Elementen Validierungen zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Validierungen-zuweisen
+* "Default-Values definieren":https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren
