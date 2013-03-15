@@ -13,7 +13,7 @@ h3. Wiki Inhalt
 *** Elementen Parameter zuweisen
 *** Elementen Optionen zuweisen
 *** Elementen Validierungen zuweisen
-*** Elemente mit Default-Values versehen
+*** Default-Values definieren
 * Formular Elemente
 ** "Text Input und Hidden Elemente":https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente 
 ** "Select und Multiselect Elemente":https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente 
