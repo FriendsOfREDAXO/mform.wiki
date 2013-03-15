@@ -20,7 +20,7 @@ h3. Wiki Inhalt
 
 hr. 
 
-h1. Kurz Doku und Referenz Vorwort
+h1. Kurz-Doku und Referenz / Vorwort
 
 MForm kann ähnlich eingesetzt werden wie die <code>rex_form</code> Klasse, dabei kann man mit verschiedenen Methoden einer Instanz Formular-Elemente hinzufügen und durch weitere Methoden den Elementen Attribute, Parameter, Optionen oder Validierungen zuweisen. Bei der Konstruktion von MForm wurden die Element-Methoden jedoch so angelegt, dass deren Konstruktoren jeweils alle möglichen Attribute, Parameter, Optionen oder Validierungen als Übergabe-Arrays verarbeiten, wodurch alle möglichen Elemente kurzgesagt "einzeilig" und mit wenig Aufwand angelegt werden können. Die unten angeführten Links führen zu "Modul-Input Demos" in welchen die Element-Methoden exemplarisch und weitestgehend mit allen möglichen Übergabe-Arrays versehen wurden.
 
