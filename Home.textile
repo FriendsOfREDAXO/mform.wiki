@@ -29,11 +29,19 @@ hr.
 
 h1. MForm - Redaxo Addon für Modul-Input-Formulare
 
-MForm ist ein Redaxo Addon, welches das Erstellen von *Modul-Input-Formularen* erheblich erleichtert. Dabei nutzt MForm Templates  welche es dem Administrator ermöglichen den Modul-Style seinen Vorstellungen anzupassen. MForm stellt alle wesentlichen Modul-Input-Formular-Elemente bereit welche sich durch die Methoden der MForm-Classe recht einfach einbinden lassen. Dabei bietet MForm noch Extras, welche sonst in den Modul-Input-Formularen von Redaxo nur mit erhöhtem Aufwand integriert werden können, wie Multiselect-Boxen oder Formular Validierungen.
+MForm ist ein Redaxo Addon, welches das Erstellen von *Modul-Input-Formularen* erheblich erleichtert. Dabei nutzt MForm Templates  welche es dem Administrator ermöglichen den Modul-Style seinen Vorstellungen anzupassen. MForm stellt alle wesentlichen Modul-Input-Formular-Elemente bereit welche sich durch die Methoden der MForm-Klasse recht einfach einbinden lassen. Dabei bietet MForm weitere Extras, welche sonst in den Modul-Input-Formularen von Redaxo nur mit erhöhtem Aufwand integriert werden können, wie Multiselect-Boxen oder Formular Validierungen.
 
-In diesem Wiki sind detaillierte Beschreibungen zur Nutzung von MForm und zur Erstellung von Modul-Input-Formulare mit den Methoden der MForm-Classe zu finden.
+h2. Wiki-Inhalt und Ziel
 
-MForm wird sowohl für Redaxo 4.5 & < als auch für Redaxo 5.x bereitgestellt und entwickelt. Die hier im Wiki enthaltene Informationen sollten für beide Versionen Gültigkeit haben, unterschiede in der Handhabung zwischen diesen Versionen werden sofern vorhanden entsprechend besprochen.
+In diesem Wiki sind detaillierte Beschreibungen zur Nutzung von MForm und zur Erstellung von Modul-Input-Formulare mit den Methoden der MForm-Klasse zu finden.
+
+Dem erfahrenen Entwickler als auch dem Einsteiger soll dieses Wiki die Handhabung verdeutlichen und Hilfestellung bei allen zu Thema MForm anfallenden Fragen geben.
+
+h2. MForm für Redaxo 4 und 5
+
+MForm wird sowohl für Redaxo 4.4.0 & < als auch für Redaxo 5 bereitgestellt und entwickelt. Die hier im Wiki enthaltene Informationen sollten für beide Versionen Gültigkeit haben, unterschiede in der Handhabung zwischen diesen Versionen, welche es durch Neuerungen zwischen den Redaxo-Versionen gibt, werden sofern vorhanden entsprechend besprochen und gekennzeichnet.
+
+hr. 
 
 h5. Hinweis:
 
