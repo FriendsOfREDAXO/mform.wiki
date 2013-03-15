@@ -24,7 +24,12 @@ h5. Noch unvollständige Bereichen der Dokumentation
 
 * Text und HTML Elemente
 * Templates für Modul-Input-Style
-* Diese Doku enthält noch nicht alle Neuerungen der Version 2.2.0 welche MForm grundlegend in der Handhabung verändern. Die Doku wird momentan Stück für Stück ergänzt und erweitert.
+* Neuerungen der Version 2.2.0
+* Modul-Input Demos
+
+h5. Hinweis:
+
+Die Doku wird momentan Stück für Stück ergänzt und erweitert.
 
 hr. 
 
