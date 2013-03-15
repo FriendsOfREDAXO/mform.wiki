@@ -51,6 +51,8 @@ h5. Hinweis:
 
 * In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden. Doch nur zulässige Werte werden verarbeitet.
 
+hr. 
+
 h6. Mögliche Zuweisungen - Detailierte Beschreibungen
 
 * "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
