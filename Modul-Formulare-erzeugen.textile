@@ -22,12 +22,12 @@ hr.
 
 h1. Modul Formulare erzeugen
 
-MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden "mform" Klasse, diese benötigt ein Formular-Objekt. Zudem müssen entsprechend Formular-Elemente durch Aufruf der jeweiligen Methoden erzeugt werden. Letztlich wird dann das Formular geparst und kann via print oder echo ausgegeben werden.
+MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden <code>mform</code>-Klasse, diese benötigt ein Formular-Objekt. Zudem müssen entsprechend Formular-Elemente durch Aufruf der jeweiligen Methoden erzeugt werden. Letztlich wird dann das Formular geparst und kann via <code>print</code> oder <code>echo</code> ausgegeben werden.
 
 
 h3. MForm Objekt-Initialisierung
 
-Ähnlich wie z.B. rex_form muss auch für MForm ein Objekt initialisiert werden.
+Ähnlich wie z.B. <code>rex_form</code> muss auch für MForm ein Objekt initialisiert werden.
 
 <pre><code>  $objForm = new mform();
 </code></pre>
@@ -37,7 +37,7 @@ h3. MForm Element-Erzeugung
 
 Nach dem das Formular-Objekt initialisiert wurde können Element erzeugt werden in dem Element-Methoden aufgerufen werden.
 
-Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr, diese Übergabepflicht wurde komplett entfernt. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr.
+Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr. Wer ein REX_VALUE als Array nutzen möchte muss an die REX_VALUE_ID den Array-Key Komma getrennt anhängen. Die Array-Keys müssen numerisch sein.
 
 <pre><code>  $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
@@ -54,7 +54,7 @@ Wurden alle Elemente definiert muss final das Formular geparst und angezeigt wer
 
 h2. Beispiel Modul-Input
 
-h6. MForm Modul-Input Code
+h6. MForm Modul-Input-Code
 
 <pre><code><?php
   $objForm = new mform();
@@ -63,7 +63,7 @@ h6. MForm Modul-Input Code
 ?>
 </code></pre>
 
-h6. Generiertes Modul-Input Formular aus obigem Code-Beispiel
+h6. Generiertes Modul-Input-Formular aus obigem Code-Beispiel
 
 <pre><code>  <table class="rex-module">
     <tr class="default">
@@ -78,4 +78,4 @@ h6. Generiertes Modul-Input Formular aus obigem Code-Beispiel
 
 h5. Hinweis:
 
-Bei diesem Code Beispiel handelt es sich um den Output mit dem "Tabellen" Thema des Addons. Es ist auch möglich ein eigenes Thema anzulegen mit einem auf die eigene Bedürfnisse abgestimmten HTML-Output.
+Bei diesem Code Beispiel handelt es sich um den Output mit dem "Tabellen"-Thema des Addons. Es ist auch möglich ein eigenes Thema anzulegen mit einem auf die eigene Bedürfnisse abgestimmten HTML-Output.
