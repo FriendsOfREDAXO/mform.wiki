@@ -32,6 +32,11 @@ Mit der <code>setAttributes</code> Methode können beliebigen Formular-Elementen
 
 h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition durch "setAttributes" definiert:
 
+h5. Hinweis:
+
+* Attribute werden als Array dem Konstruktor übergeben.
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+
 <pre><code>  $objForm->addTextField(1.1);
   $objForm->setLabel('Label Name');
   $objForm->setAttributes(array('style'=>'width:200px'));
@@ -48,7 +53,6 @@ h5. Hinweis:
 * Das Attribut <code>validation</code> ruft die <code>setValidiations</code> Methode auf.
 * Das Attribut <code>size</code> ruft die <code>setSize</code> Methode auf.
 * Das Attribut <code>default-value</code> ruft die <code>setDefaultValue</code> Methode auf.
-
 
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
@@ -74,7 +78,7 @@ h5. Hinweis:
 
 * Auch wenn Attribute Elementen zugewiesen werden können welche in der Liste nicht aufgeführt wurden, werden diese jedoch dann nicht im HTML dieser Elemente geschrieben.
 
-h6. Zulässigen Attribut Typen:
+h6. Zulässigen und unzulässige Attribut Typen:
 
 * Alle möglichen Attribute ausgenommen <code>id</code>, <code>name</code>, <code>type</code>, <code>value</code>, <code>checked</code> und <code>selected</code>.
 * Das zulässige <code>validation</code> Attribut muss ein Array übergeben.
