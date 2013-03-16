@@ -99,7 +99,7 @@ h5. Link zum Thema:
 
 * Grundlagen
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
-*** "+Elementen Attribute zuweisen+":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
+*** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
 
 
 h6. Einfaches Text Input-Element, Label, CSS-Style und CSS-Klassen-Definition werden dem Konstruktor der Input-Methode zugewiesen:
