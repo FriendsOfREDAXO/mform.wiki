@@ -50,11 +50,9 @@ Wurden alle Elemente definiert muss final das Formular geparst und angezeigt wer
 <pre><code>  echo $objForm->show_mform();
 </code></pre>
 
-
-
 h2. Beispiel Modul-Input
 
-h6. MForm Modul-Input-Code
+h6. MForm Modul-Input-Code:
 
 <pre><code><?php
   $objForm = new mform();
@@ -63,7 +61,7 @@ h6. MForm Modul-Input-Code
 ?>
 </code></pre>
 
-h6. Generiertes Modul-Input-Formular aus obigem Code-Beispiel
+h6. Generiertes Modul-Input-Formular aus obigem Code-Beispiel:
 
 <pre><code>  <table class="rex-module">
     <tr class="default">
