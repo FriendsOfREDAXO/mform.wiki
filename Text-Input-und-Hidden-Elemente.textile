@@ -124,6 +124,17 @@ h2. Validierungen Text-Input-Elementen zuweisen
 
 h3. Exemplarische Validierungszuweisungen
 
+h6. Einfaches Text Input-Element, Email- und Empty-Validierungen werden durch Aufruf der "setValidations" Methode dem Element zugewiesen:
+
+<pre><code>  $objForm->addTextField(1);
+  $objForm->setLabel('Label Name');
+  $objForm->setAttributes(array('style'=>'width:200px'));
+  $objForm->setValidations(array('compare','empty'));</code></pre>
+
+<pre><code>  $objForm->addTextField(2);
+  $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));</code></pre>
+
+<pre><code>  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));</code></pre>
 
 
 h5. Wiki-Links zum Thema:
