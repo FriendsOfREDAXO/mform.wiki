@@ -33,12 +33,12 @@ Mit der <code>setAttributes</code> Methode können beliebigen Formular-Elementen
 h5. Es gibt in der Regel 2 Wege Elementen Attribute zuzuweisen:
 
 * als Wert über den Konstruktor der Element-Methode
-* als Wert über den Konstruktor der "setAttributes" Methode
+* als Wert über den Konstruktor der <code>setAttributes</code> Methode
 
 h5. Hinweis:
 
 * Attribute werden als Array dem Konstruktor übergeben.
-* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code>array('1_name'=>'1_wert', '2_name'=>'2_wert')</code>
 
 h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition durch "setAttributes" definiert:
 
