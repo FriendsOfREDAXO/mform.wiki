@@ -83,6 +83,8 @@ h3. Textarea-Element
 
 <pre><code>  $objForm->addTextAreaField(3.1,array('label'=>'Textarea','style'=>'width:300px;height:180px'));</code></pre>
 
+<br><br><br>
+
 h2. Attribute Text-Input- und Hidden-Elementen zuweisen
 
 h3. Exemplarische Attributzuweisungen
@@ -108,6 +110,8 @@ h5. Wiki-Links zum Thema:
 * Grundlagen
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
 *** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
+
+<br><br><br>
 
 h2. Validierungen Text-Input-Elementen zuweisen
 
