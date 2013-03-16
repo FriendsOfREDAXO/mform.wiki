@@ -26,7 +26,7 @@ MForm kann ähnlich eingesetzt werden wie die <code>rex_form</code> Klasse, dabe
 
 Es können ohne weiteres beliebig viele Formulare in einem Modul-Input durch MForm erzeugt werden, hierzu muss lediglich jeweils eine neue Instanz initiiert werden.
 
-h6. MForm stellt folgende Formular Elemente bereit
+h6. MForm stellt folgende Formular Elemente bereit:
 
 * Text-Input- und Hidden-Elemente
 ** <code>addTextField</code>
