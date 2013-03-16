@@ -30,12 +30,12 @@ h1. Elementen Attribute zuweisen
 
 Mit der <code>setAttributes</code> Methode können beliebigen Formular-Elementen Attribute zugewiesen werden.
 
-h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition durch "setAttributes" definiert:
-
 h5. Hinweis:
 
 * Attribute werden als Array dem Konstruktor übergeben.
 * Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+
+h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition durch "setAttributes" definiert:
 
 <pre><code>  $objForm->addTextField(1.1);
   $objForm->setLabel('Label Name');
