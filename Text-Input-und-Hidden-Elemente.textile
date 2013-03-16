@@ -134,6 +134,8 @@ h6. Einfaches Text Input-Element, Email- und Empty-Validierungen werden durch Au
 <pre><code>  $objForm->addTextField(2);
   $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));</code></pre>
 
+h6. Einfaches Text Input-Element, Label, CSS-Style und Validierungen werden dem Konstruktor der Input-Methode zugewiesen:
+
 <pre><code>  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));</code></pre>
 
 
