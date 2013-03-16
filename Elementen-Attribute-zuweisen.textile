@@ -87,3 +87,4 @@ h6. Zulässigen und unzulässige Attribut Typen:
 
 * Alle möglichen Attribute ausgenommen <code>id</code>, <code>name</code>, <code>type</code>, <code>value</code>, <code>checked</code> und <code>selected</code>.
 * Das zulässige <code>validation</code> Attribut muss ein Array übergeben.
+* Dem zulässigen <code>label</code> Attribut kann ein Array oder String übergeben werden.
