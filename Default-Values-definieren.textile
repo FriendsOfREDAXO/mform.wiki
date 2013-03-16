@@ -28,4 +28,4 @@ hr.
 
 h1. Elemente mit Default-Value versehen
 
-Will man einem Formular-Element einen Default-Wert vergeben kann man hierfür die <code>setDefaultValue</code>-Methode nutzen. Die Konstruktoren einiger Element-Methoden erwarten auch einen Entsprechenden Wert.
+Will man einem Formular-Element einen Default-Wert vergeben kann man hierfür die <code>setDefaultValue</code> Methode nutzen. Die Konstruktoren einiger Element-Methoden erwarten auch einen Entsprechenden Wert.
