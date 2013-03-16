@@ -83,7 +83,7 @@ h3. Textarea-Element
 
 <pre><code>  $objForm->addTextAreaField(3.1,array('label'=>'Textarea','style'=>'width:300px;height:180px'));</code></pre>
 
-h2. Attribute in Text-Input- und Hidden-Elementen
+h2. Attribute Text-Input- und Hidden-Elementen zuweisen
 
 h3. Exemplarische Attributzuweisungen
 
@@ -108,3 +108,28 @@ h5. Wiki-Links zum Thema:
 * Grundlagen
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
 *** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
+
+h2. Validierungen Text-Input-Elementen zuweisen
+
+h3. Exemplarische Validierungszuweisungen
+
+
+
+h5. Wiki-Links zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+*** "Elementen Validierungen zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Validierungen-zuweisen
+
+
+
+h2. Default-Value Text-Input- und Hidden-Elementen zuweisen
+
+h3. Exemplarische Default-Value-Zuweisungen
+
+
+
+h5. Wiki-Links zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
