@@ -44,7 +44,11 @@ h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition durch "setAtt
 
 h5. Hinweis:
 
-* Das Attribut <code>label</code> ersetzt die <code>setLabel</code> Methode.
+* Das Attribut <code>label</code> ruft die <code>setLabel</code> Methode auf.
+* Das Attribut <code>validation</code> ruft die <code>setValidiations</code> Methode auf.
+* Das Attribut <code>size</code> ruft die <code>setSize</code> Methode auf.
+* Das Attribut <code>default-value</code> ruft die <code>setDefaultValue</code> Methode auf.
+
 
 h6. Attribute können Folenden Formular-Elementen zugewiesen werden:
 
