@@ -85,12 +85,6 @@ h3. Textarea-Element
 
 h2. Attribute in Text-Input- und Hidden-Elementen
 
-h5. Wiki-Links zum Thema:
-
-* Grundlagen
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
-*** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
-
 h3. Exemplarische Attributzuweisungen
 
 h6. Einfaches Text Input-Element, Label, CSS-Style und CSS-Klassen-Definition werden dem Konstruktor der Input-Methode zugewiesen:
@@ -108,3 +102,9 @@ h6. Einfaches Text Input-Element, CSS-Style und CSS-Klassen-Definition werden je
 <pre><code>  $objForm->addTextField(6);
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setAttributes(array('class'=>'text_input_feld')); </code></pre>
+
+h5. Wiki-Links zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+*** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
