@@ -95,6 +95,13 @@ h5. Hinweis:
 * Attribute werden als Array dem Konstruktor übergeben.
 * Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
 
+h5. Link zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+*** "+Elementen Attribute zuweisen+":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
+
+
 h6. Einfaches Text Input-Element, Label, CSS-Style und CSS-Klassen-Definition werden dem Konstruktor der Input-Methode zugewiesen:
 
 <pre><code>  $objForm->addTextField(4,array('label'=>'Text','style'=>'width:200px','class'=>'text_input_feld'));</code></pre>
