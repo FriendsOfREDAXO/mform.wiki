@@ -57,7 +57,6 @@ h5. Hinweis:
 * Die weiteren Übergabewerte ist optional.
 * Attribute können nur als Array übergeben werden.
 * Der erste Wert <code>ID</code> muss der REX_VALUE_ID entsprechen.
-* Im Folgenden werden Beispiel-Werte eingesetzt.
 
 h3. Einfaches Text-Input-Element
 
