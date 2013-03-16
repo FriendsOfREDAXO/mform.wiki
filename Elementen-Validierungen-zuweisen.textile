@@ -30,7 +30,7 @@ h1. Elementen Validierungen zuweisen
 
 Mit MForm ist es möglich ohne Actions Input-Formulare mit Validierungen zu versehen. Dabei greift MForm auf ein geläufiges jQuery Plugin "Parsley":http://parsleyjs.org/documentation.html zurück. Die Validierungen lassen sich je nach Element als Attribut oder separiertes Übergabe-Array definieren.
 
-Mit der Methode <code> setValidations </code> können Formular-Elementen Validierungen zugewiesen werden.
+Mit der Methode <code>setValidations</code> können Formular-Elementen Validierungen zugewiesen werden. Validierungen können dem Konstruktor der Element-Methoden über das "Attribut-Array" übergeben werden.
 
 h3. Übergabe-Array
 
