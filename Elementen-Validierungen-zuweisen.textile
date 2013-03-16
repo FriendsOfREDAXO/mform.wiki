@@ -36,17 +36,6 @@ Das Übergabe-Array für die Validierungen ist wie folgt aufgebaut:
 
 <code> array('Validierungsbezeichnung_1', 'Validierungsbezeichnung_2') </code>
 
-h6. Validierungen können Folenden Formular-Elementen zugewiesen werden:
-
-* Text-Input- und Hidden-Elemente
-** <code>addTextField</code>
-** <code>addTextAreaField</code>
-* Select-Elemente
-** <code>addSelectField</code>
-** <code>addMultiSelectField</code>
-* Checkbox-Elemente
-** <code>addCheckboxField</code>
-
 h6. Exemplarischer Aufruf für Email- und Empty-Validierung
 
 <pre><code>  $objForm->addTextField(1);
@@ -84,3 +73,14 @@ h5. Hinweis:
 
 * Nicht alle Formular Elemente reagieren auf eingesetzt Validierungen.
 * Validierungen lassen sich ggf. kombinieren.
+
+h6. Validierungen können Folenden Formular-Elementen zugewiesen werden:
+
+* Text-Input- und Hidden-Elemente
+** <code>addTextField</code>
+** <code>addTextAreaField</code>
+* Select-Elemente
+** <code>addSelectField</code>
+** <code>addMultiSelectField</code>
+* Checkbox-Elemente
+** <code>addCheckboxField</code>
