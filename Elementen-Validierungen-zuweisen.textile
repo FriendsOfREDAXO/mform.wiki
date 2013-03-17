@@ -38,7 +38,7 @@ Das Übergabe-Array für die Validierungen ist wie folgt aufgebaut:
 
 <code> array('Validierungsbezeichnung_1', 'Validierungsbezeichnung_2') </code>
 
-h6. Exemplarischer Aufruf für Email- und Empty-Validierung
+h6. Exemplarischer Aufruf für Email- und Empty-Validierung:
 
 <pre><code>  $objForm->addTextField(1);
   $objForm->setLabel('Label Name');
