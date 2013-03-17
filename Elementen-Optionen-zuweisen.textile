@@ -28,9 +28,38 @@ hr.
 
 h1. Elementen Optionen zuweisen
 
-Mit der Methode <code>addOptions</code> können Formular-Elementen diverse Parameter zugewiesen werden.
+Mit der Methode <code>addOptions</code> können Formular-Elementen diverse Optionen zugewiesen werden.
 
-h6. Folgende Select- und Checkbox-Elemente benötigen zwingend Optionen:
+h5. Es gibt 2 Wege Select- und Multiselect-Elemente Attribute zuzuweisen:
+
+* als Wert über den Konstruktor der Select-Elemente
+* als Wert über den Konstruktor der "setAttributes" oder "setOptions" Methode.
+
+h5. Hinweis:
+
+* Optionen werden als Array dem Konstruktor übergeben.
+* Die Übergabe-Arrays müssen nach folgendem Schema Aufgebaut sein: <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
+* Optionen sind für Select-, Radio- und Checkbox-Elementen erforderlich. 
+
+h6. Im Beispiel werden Optionen für Select- oder Checkboxen gesetzt:
+
+<pre><code>  $objForm->addSelectField(1);
+  $objForm->addOptions(array(1=>'test-1',2=>'test-2'));
+  $objForm->setLabel('Select Name');
+
+  $objForm->addSelectField(2,array(1=>'test-1',2=>'test-2'),array('label'=>'Select Name'));
+
+  $objForm->addCheckboxField(3);
+  $objForm->addOptions(array(1=>'test-1'));
+  $objForm->setLabel('Checkbox Name');
+
+  $objForm->addCheckboxField(4,array(1=>'test-1',2=>'test-2'),array('label'=>'Checkbox Name'));</code></pre>
+
+h5. Hinweis:
+
+* Die <code>addOptions</code> Methode verarbeitet keine Fremdwerte wie beispielsweise die <code>setAttributes</code> Methode.
+
+h6. Folgende Select-, Radio- und Checkbox-Elemente benötigen zwingend Optionen:
 
 * Select-Elemente
 ** <code>addSelectField</code>
@@ -41,19 +70,5 @@ h6. Folgende Select- und Checkbox-Elemente benötigen zwingend Optionen:
 
 h5. Hinweis:
 
-* Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select- und Checkbox-Elemente eine Bedeutung. 
-* Select- und Checkbox-Elemente benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
-
-h6. Optionen für Select- oder Checkboxen setzen
-
-<pre><code>  $objForm->addSelectField(2.1);
-  $objForm->addOptions(array(1=>'test-1',2=>'test-2'));
-  $objForm->setLabel('Select Name');
-
-  $objForm->addSelectField(2.2,array(1=>'test-1',2=>'test-2'),array('label'=>'Select Name'));
-
-  $objForm->addCheckboxField(2.3);
-  $objForm->addOptions(array(1=>'test-1'));
-  $objForm->setLabel('Checkbox Name');
-
-  $objForm->addCheckboxField(2.4,array(1=>'test-1',2=>'test-2'),array('label'=>'Checkbox Name'));</code></pre>
+* Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select-, Radio- und Checkbox-Elemente eine Bedeutung. 
+* Select-, Radio- und Checkbox-Elemente benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
