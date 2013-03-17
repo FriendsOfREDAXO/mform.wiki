@@ -39,7 +39,6 @@ h5. Hinweis:
 
 * Parameter werden als Array dem Konstruktor übergeben.
 * Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code>array('1_name'=>'1_wert', '2_name'=>'2_wert')</code>
-* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
 
 h6. Im Beispiel werden unterschiedliche System-Elemente mit Parameter versehen:
 
@@ -67,7 +66,7 @@ h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
 h5. Hinweis: 
 
-* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
+* Auch wenn Parameter für alle anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
 
 h6. Zulässige Parameter für Link-, und Linklisten-Buttons:
 
