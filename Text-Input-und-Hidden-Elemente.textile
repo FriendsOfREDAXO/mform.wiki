@@ -96,17 +96,17 @@ h2. Attribute Text-Input- und Hidden-Elementen zuweisen
 
 h3. Exemplarische Attributzuweisungen
 
-h6. Einfaches Text Input-Element, Label, CSS-Style und CSS-Klassen-Definition werden dem Konstruktor der Input-Methode zugewiesen:
+h6. Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition dem Konstruktor der Input-Methode zugewiesen:
 
 <pre><code>  $objForm->addTextField(4,array('label'=>'Text','style'=>'width:200px','class'=>'text_input_feld'));</code></pre>
 
-h6. Einfaches Text Input-Element, CSS-Style und CSS-Klassen-Definition werden mit der "setAttributes" Methode dem Element zugewiesen:
+h6. Im Beispiel werden CSS-Style und CSS-Klassen-Definition durch die "setAttributes" Methode dem Element zugewiesen:
 
 <pre><code>  $objForm->addTextField(5);
   $objForm->setAttributes(array('style'=>'width:200px','class'=>'text_input_feld'));
 </code></pre>
 
-h6. Einfaches Text Input-Element, CSS-Style und CSS-Klassen-Definition werden jeweils mit der "setAttributes" Methode dem Element zugewiesen:
+h6. Im Beispiel werden CSS-Style und CSS-Klassen-Definition jeweils durch die "setAttributes" Methode dem Element zugewiesen:
 
 <pre><code>  $objForm->addTextField(6);
   $objForm->setAttributes(array('style'=>'width:200px'));
@@ -124,19 +124,19 @@ h2. Validierungen Text-Input-Elementen zuweisen
 
 h3. Exemplarische Validierungszuweisungen
 
-h6. Einfaches Text Input-Element, Email- und Empty-Validierungen werden durch Aufruf der "setValidations" Methode dem Element zugewiesen:
+h6. In dem Beispiel werden Email- und Empty-Validierungen durch Aufruf der "setValidations" Methode dem Element zugewiesen:
 
 <pre><code>  $objForm->addTextField(1);
   $objForm->setLabel('Label Name');
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setValidations(array('compare','empty'));</code></pre>
 
-h6. Einfaches Text Input-Element, Label, CSS-Style und Validierungen werden mit der “setAttributes” Methode dem Element zugewiesen:
+h6. In dem Beispiel werden Label, CSS-Style und Validierungen mit der “setAttributes” Methode dem Element zugewiesen:
 
 <pre><code>  $objForm->addTextField(2);
   $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));</code></pre>
 
-h6. Einfaches Text Input-Element, Label, CSS-Style und Validierungen werden dem Konstruktor der Input-Methode zugewiesen:
+h6. In dem Beispiel werden Label, CSS-Style und Validierungen dem Konstruktor der Input-Methode zugewiesen:
 
 <pre><code>  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));</code></pre>
 
