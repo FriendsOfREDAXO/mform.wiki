@@ -59,7 +59,7 @@ h5. Hinweis:
 * Das Attribut <code>size</code> ruft die <code>setSize</code> Methode auf.
 * Das Attribut <code>default-value</code> ruft die <code>setDefaultValue</code> Methode auf.
 
-h6. Attribute können folenden Formular-Elementen zugewiesen werden:
+h6. Attribute können folgenden Formular-Elementen zugewiesen werden:
 
 * Text-Input- und Hidden-Elemente
 ** <code>addTextField</code>
