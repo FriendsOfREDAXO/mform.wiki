@@ -32,8 +32,8 @@ Mit der <code>setAttributes</code> Methode können beliebigen Formular-Elementen
 
 h5. Es gibt in der Regel 2 Wege Elementen Attribute zuzuweisen:
 
-* als Wert über den Konstruktor der Element-Methode
-* als Wert über den Konstruktor der <code>setAttributes</code> Methode
+* Als Wert über den Konstruktor der Element-Methode.
+* Als Wert über den Konstruktor der <code>setAttributes</code> Methode.
 
 h5. Hinweis:
 
