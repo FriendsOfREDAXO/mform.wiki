@@ -40,9 +40,8 @@ h5. Gibt also je nach Element bis zu 3 Wege eine Validierung zu definieren:
 
 Hinweis:
 
+* Validierungen werden als Array dem Konstruktor übergeben.
 * Validierungen werden als <code>data-attribut</code> in das entsprechenden Element geschrieben.
-* Validierungen können ggf. kombiniert werden.
-* Validierungen werden nicht von jedem Formular-Element verarbeitet.
 
 h3. Übergabe-Array
 
