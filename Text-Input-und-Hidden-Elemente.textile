@@ -44,7 +44,7 @@ h6. Erwartete Übergabewerte der "addHiddenField", "addTextReadOnlyField", "addT
 
 <code> (ID,$strDefaultValue,$arrAttributes) </code>
 
-h6. Exemplarische Übergabewerte
+h6. Exemplarische Übergabewerte:
 
 * ID => <code>1</code>
 * $arrAttributes => <code>array('label'=>'Label Name')</code>
