@@ -33,7 +33,7 @@ Mit der Methode <code>addOptions</code> können Formular-Elemente diverse Option
 h5. Es gibt 2 Wege Select-, Radio- und Checkbox-Elemente Attribute zuzuweisen:
 
 * als Wert über den Konstruktor der Select-, Radio- und Checkbox-Elemente.
-* als Wert über den Konstruktor der "setOptions" Methode.
+* als Wert über den Konstruktor der <code>addOptions</code> Methode.
 
 h5. Hinweis:
 
