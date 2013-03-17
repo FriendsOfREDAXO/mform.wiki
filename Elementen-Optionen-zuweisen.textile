@@ -28,12 +28,12 @@ hr.
 
 h1. Elementen Optionen zuweisen
 
-Mit der Methode <code>addOptions</code> können Formular-Elementen diverse Optionen zugewiesen werden.
+Mit der Methode <code>addOptions</code> können Formular-Elemente diverse Optionen zugewiesen werden.
 
-h5. Es gibt 2 Wege Select- und Multiselect-Elemente Attribute zuzuweisen:
+h5. Es gibt 2 Wege Select-, Radio- und Checkbox-Elemente Attribute zuzuweisen:
 
-* als Wert über den Konstruktor der Select-Elemente
-* als Wert über den Konstruktor der "setAttributes" oder "setOptions" Methode.
+* als Wert über den Konstruktor der Select-, Radio- und Checkbox-Elemente.
+* als Wert über den Konstruktor der "setOptions" Methode.
 
 h5. Hinweis:
 
