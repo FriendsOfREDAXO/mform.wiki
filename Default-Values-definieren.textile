@@ -39,7 +39,7 @@ h5. Hinweis:
 
 * Default-Werte werden als String dem Konstruktor übergeben.
 
-h6. Im Beispiel werden Text-Inputs mit Default-Values versehen
+h6. Im Beispiel werden Text-Inputs mit Default-Values versehen:
 
 <pre><code>  $objForm->addTextField(1);
   $objForm->setLabel('Label Name');
