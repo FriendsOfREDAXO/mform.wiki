@@ -50,3 +50,21 @@ h6. Im Beispiel werden Text-Inputs mit Default-Values versehen:
 
   $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px'),'','DEFAULT VAL');
 </code></pre>
+
+
+h6. Default-Values können für folgende Formular-Elemente definiert werden:
+
+* Text-Input- und Hidden-Elemente
+** <code>addTextField</code>
+** <code>addTextAreaField</code>
+* Select-Elemente
+** <code>addSelectField</code>
+** <code>addMultiSelectField</code>
+* Checkbox- und Radio-Elemente
+** <code>addCheckboxField</code>
+** <code>addRadioField</code>
+
+h5. Hinweis:
+
+* Auch wenn Default-Values Elementen zugewiesen werden können welche in der Liste nicht aufgeführt wurden, werden diese jedoch dann nicht im HTML dieser Elemente geschrieben.
+* Default-Values von Select-, Radio- und Checkbox-Elemente dürfen nur deren "Key-Werten" entsprechen.
