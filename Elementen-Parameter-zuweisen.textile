@@ -30,6 +30,16 @@ h1. Elementen Parameter zuweisen
 
 Mit der Methode <code>setParameters</code> können System-Button-Elementen diverse Parameter zugewiesen werden.
 
+h5. Es gibt in der Regel 2 Wege System-Buttons mit Parametern zu versehen:
+
+* als Wert über den Konstruktor der System-Button-Methode
+* als Wert über den Konstruktor der <code>setParameters</code> Methode
+
+h5. Hinweis:
+
+* Parameter werden als Array dem Konstruktor übergeben.
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code>array('1_name'=>'1_wert', '2_name'=>'2_wert')</code>
+
 h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
 * System-Button-Elemente
