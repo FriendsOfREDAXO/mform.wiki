@@ -39,6 +39,24 @@ h5. Hinweis:
 
 * Parameter werden als Array dem Konstruktor übergeben.
 * Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: <code>array('1_name'=>'1_wert', '2_name'=>'2_wert')</code>
+* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
+
+h6. Im Beispiel werden unterschiedliche System-Elemente mit Parameter versehen:
+
+<pre><code>  $objForm->addLinkField(1);
+  $objForm->setParameters(array('category'=>1,'label'=>'Interner Link'));
+
+  $objForm->addLinkField(2,array('category'=>1,'label'=>'Interner Link'));
+  
+  $objForm->addMediaField(1);
+  $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
+
+  $objForm->addMediaField(1,array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));</code></pre>
+
+Hinweis:
+
+* Das Attribut <code>Label</code> ruft die <code>setLabel</code> Methode auf.
+
 
 h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
@@ -48,28 +66,12 @@ h6. Folgende System-Button-Elemente reagieren auf Parameter:
 ** <code>addMediaField</code>
 ** <code>addMedialistField</code>
 
-h5. Hinweis: 
-
-* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
-
 h6. Zulässige Parameter für Link-, und Linklisten-Buttons:
 
-* <code>category</code>
-* <code>label</code>
-
-<pre><code>  $objForm->addLinkField(1);
-  $objForm->setParameters(array('category'=>1,'label'=>'Interner Link'));
-
-  $objForm->addLinkField(2,array('category'=>1,'label'=>'Interner Link'));</code></pre>
+* <code>category</code>, <code>label</code>
+* Dem zulässigen <code>label</code> Attribut kann ein Array oder String übergeben werden.
 
 h6. Zulässige Parameter für Media-, und Medialiste-Buttons:
 
-* <code>types</code>
-* <code>preview</code>
-* <code>category</code>
-* <code>label</code>
-
-<pre><code>  $objForm->addMediaField(1);
-  $objForm->setParameters(array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));
-
-  $objForm->addMediaField(1,array('types'=>'gif,jpg','preview'=>1,'category'=>4,'label'=>'Bild'));</code></pre>
+* <code>types</code>, <code>preview</code>, <code>category</code>, <code>label</code>
+* Dem zulässigen <code>label</code> Attribut kann ein Array oder String übergeben werden.
