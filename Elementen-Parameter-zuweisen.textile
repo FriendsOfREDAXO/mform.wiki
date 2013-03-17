@@ -32,8 +32,8 @@ Mit der Methode <code>setParameters</code> können System-Button-Elementen diver
 
 h5. Es gibt in der Regel 2 Wege System-Buttons mit Parametern zu versehen:
 
-* als Wert über den Konstruktor der System-Button-Methode
-* als Wert über den Konstruktor der <code>setParameters</code> Methode
+* Als Wert über den Konstruktor der System-Button-Methode.
+* Als Wert über den Konstruktor der <code>setParameters</code> Methode.
 
 h5. Hinweis:
 
