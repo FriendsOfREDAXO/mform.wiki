@@ -39,3 +39,11 @@ h5. Hinweis:
 
 * Default-Werte werden als String dem Konstruktor übergeben.
 
+<pre><code>  $objForm->addTextField(1);
+  $objForm->setLabel('Label Name');
+  $objForm->setDefaultValue('Default Value');
+
+  $objForm->addTextField(2,array('label'=>'Label Name','style'=>'width:200px','default-value'=>'DEFAULT VAL'));
+
+  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px'),'','DEFAULT VAL');
+</code></pre>
