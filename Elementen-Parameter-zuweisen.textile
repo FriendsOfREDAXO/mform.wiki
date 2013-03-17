@@ -57,7 +57,6 @@ Hinweis:
 
 * Das Attribut <code>Label</code> ruft die <code>setLabel</code> Methode auf.
 
-
 h6. Folgende System-Button-Elemente reagieren auf Parameter:
 
 * System-Button-Elemente
@@ -65,6 +64,10 @@ h6. Folgende System-Button-Elemente reagieren auf Parameter:
 ** <code>addLinklistField</code>
 ** <code>addMediaField</code>
 ** <code>addMedialistField</code>
+
+h5. Hinweis: 
+
+* Auch wenn Parameter für alle Elemente zugewiesen werden können haben diese jedoch ausschließlich für System-Button-Elemente eine Bedeutung.
 
 h6. Zulässige Parameter für Link-, und Linklisten-Buttons:
 
