@@ -60,6 +60,22 @@ Hinweis:
 
 * Validierungen werden als <code>data-attribut</code> in das entsprechenden Element geschrieben.
 
+h6. Validierungen können Folenden Formular-Elementen zugewiesen werden:
+
+* Text-Input- und Hidden-Elemente
+** <code>addTextField</code>
+** <code>addTextAreaField</code>
+* Select-Elemente
+** <code>addSelectField</code>
+** <code>addMultiSelectField</code>
+* Checkbox-Elemente
+** <code>addCheckboxField</code>
+
+h5. Hinweis:
+
+* Nicht alle Formular Elemente reagieren auf eingesetzt Validierungen.
+* Validierungen lassen sich ggf. kombinieren.
+
 h6. Folgende Validierungen sind zulässig:
 
 * <code>empty</code>
@@ -80,19 +96,3 @@ h6. Folgende Validierungen sind zulässig:
 Die mit * gekennzeichneten Validierungen benötigen einen Verarbeitungswert. Die Validierungsbezeichnung wird hier als Array-Key genutzt. Im Array-Value wird dann der Verarbeitungswert erfasst:
 
 <code> array('Validierungsbezeichnung'=>'Verarbeitungswert') </code>
-
-h5. Hinweis:
-
-* Nicht alle Formular Elemente reagieren auf eingesetzt Validierungen.
-* Validierungen lassen sich ggf. kombinieren.
-
-h6. Validierungen können Folenden Formular-Elementen zugewiesen werden:
-
-* Text-Input- und Hidden-Elemente
-** <code>addTextField</code>
-** <code>addTextAreaField</code>
-* Select-Elemente
-** <code>addSelectField</code>
-** <code>addMultiSelectField</code>
-* Checkbox-Elemente
-** <code>addCheckboxField</code>
