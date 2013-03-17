@@ -70,5 +70,5 @@ h6. Folgende Select-, Radio- und Checkbox-Elemente benötigen zwingend Optionen:
 
 h5. Hinweis:
 
-* Auch wenn Optionen anderen Elemente zugewiesen werden können haben diese jedoch ausschließlich für Select-, Radio- und Checkbox-Elemente eine Bedeutung. 
+* Auch wenn Optionen anderen Elementen zugewiesen werden können haben diese jedoch ausschließlich für Select-, Radio- und Checkbox-Elemente eine Bedeutung. 
 * Select-, Radio- und Checkbox-Elemente benötigen Optionen zwingend, werden keine zugewiesen, wird das Formular-Element nicht erzeugt.
