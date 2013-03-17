@@ -41,13 +41,8 @@ h5. Gibt also je nach Element bis zu 3 Wege eine Validierung zu definieren:
 Hinweis:
 
 * Validierungen werden als Array dem Konstruktor übergeben.
-* Validierungen werden als <code>data-attribut</code> in das entsprechenden Element geschrieben.
-
-h3. Übergabe-Array
-
-Das Übergabe-Array für die Validierungen ist wie folgt aufgebaut:
-
-<code> array('Validierungsbezeichnung_1', 'Validierungsbezeichnung_2') </code>
+* Das Übergabe-Array muss nach folgendem Schema aufgebaut sein: <code> array('Validierungsbezeichnung_1', 'Validierungsbezeichnung_2') </code>
+* Das Übergabe-Array von Validierungen welche ein Übergabewert erwarten muss nach folgendem Schema aufgebaut sein: <code> array('Validierungsbezeichnung'=>'Verarbeitungswert') </code>
 
 h6. Exemplarischer Aufruf für Email- und Empty-Validierung:
 
@@ -60,6 +55,10 @@ h6. Exemplarischer Aufruf für Email- und Empty-Validierung:
   $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));
 
   $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));</code></pre>
+
+Hinweis: 
+
+* Validierungen werden als <code>data-attribut</code> in das entsprechenden Element geschrieben.
 
 h6. Folgende Validierungen sind zulässig:
 
