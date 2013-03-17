@@ -32,7 +32,7 @@ Mit MForm ist es möglich ohne Actions Input-Formulare mit Validierungen zu vers
 
 Mit der Methode <code>setValidations</code> können Formular-Elementen Validierungen zugewiesen werden. Validierungen können dem Konstruktor der Element-Methoden über das "Attribut-Array" übergeben werden.
 
-h5. Gibt also je nach Element bis zu 3 Wege eine Validierung zu definieren:
+h5. Es gibt also je nach Element bis zu 3 Wege eine Validierung zu definieren:
 
 * Als Wert über den Konstruktor der Element-Methode.
 * Als Wert über den Konstruktor der <code>setValidations</code> Methode.
