@@ -47,7 +47,7 @@ Wurden alle Elemente definiert muss final das Formular geparst und angezeigt wer
 <pre><code>  echo $objForm->show_mform();
 </code></pre>
 
-<br><br>
+hr. 
 
 h2. Beispiel Modul-Input
 
