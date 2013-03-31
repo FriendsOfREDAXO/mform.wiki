@@ -35,7 +35,7 @@ h3. MForm Element-Erzeugung
 
 Nach dem das Formular-Objekt initialisiert wurde können Element erzeugt werden in dem Element-Methoden aufgerufen werden.
 
-Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen REX_VALUE-ARRAYs unterstütz gibt es praktisch keine REX_VALUE-Limitierung mehr. Wer ein REX_VALUE als Array nutzen möchte muss an die REX_VALUE_ID den Array-Key Komma getrennt anhängen. Die Array-Keys müssen numerisch sein.
+Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen <code>REX_VALUE</code>-ARRAYs unterstütz gibt es praktisch keine <code>REX_VALUE</code>-Limitierung mehr. Wer ein <code>REX_VALUE</code> als Array nutzen möchte muss an die <code>REX_VALUE_ID</code> den Array-Key Komma getrennt anhängen. Die Array-Keys müssen numerisch sein.
 
 <pre><code>  $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
 </code></pre>
