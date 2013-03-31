@@ -56,7 +56,7 @@ h5. Hinweis:
 * Der erste Übergabewert <code>ID</code> ist ein Pflichtwert.
 * Die weiteren Übergabewerte ist optional.
 * Attribute können nur als Array übergeben werden.
-* Der erste Wert <code>ID</code> muss der REX_VALUE_ID entsprechen.
+* Der erste Wert <code>ID</code> muss der <code>REX_VALUE_ID</code> entsprechen.
 
 h3. Einfaches Text-Input-Element
 
