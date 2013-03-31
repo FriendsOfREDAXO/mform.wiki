@@ -85,20 +85,6 @@ h2. Attribute in Select- und Multiselect-Elementen
 
 h3. Exemplarische Attributzuweisungen
 
-h3. Erlaubte Attribut Typen für Select- und Multiselect-Elemente
-
-h6. Liste aller erlaubten Attribut Typen für Select- und Multiselect-Elemente:
-
-* label
-* size
-* multiple
-* style
-* class
-* rel
-* alt
-* title
-* data
-* alle weitere in HTML erlaubte Attribute
 
 h5. Hinweis:
 
