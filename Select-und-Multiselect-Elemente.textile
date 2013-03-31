@@ -31,21 +31,23 @@ h6. Es gibt 2 Select-Typen die bereit gestellt werden, diese werden durch ihre j
 * <code>addSelectField</code>
 * <code>addMultiSelectField</code>
 
-Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet: (ID,‘REX_VALUE[ID]’,$arrOptions,$arrAttributes,$strSize)
+Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet:
+
+h6. Erwartete Übergabewerte der “addSelectField”, “addMultiSelectField” Methoden:
+
+(ID,$arrOptions,$arrAttributes,$strSize)
 
 * ID => <code> 1 </code>
-* 'REX_VALUE[ID]' => <code> 'REX_VALUE[1]' </code>
 * $arrOptions => <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
 * $arrAttributes => <code> array('label'=>'Label Name') </code>
 * $strSize => <code> 1 </code> <code> full </code>
 
 h5. Hinweis:
 
-* Die ersten 2 Übergabewerte sind Pflichtwerde.
+* Der erste Übergabewerte <code>id</code> ist ein Pflichtwert.
 * Die weiteren Übergabewerte ist optional.
 * Optionen und Attribute können nur als Arrays übergeben werden.
-* Der erste Wert ID muss der REX_VALUE_ID entsprechen.
-* Im Folgenden werden Beispiel-Werte eingesetzt.
+* Der erste Wert <code>ID</code> muss der <code>REX_VALUE_ID</code> entsprechen.
 
 h3. Einfaches Select-Element
 
