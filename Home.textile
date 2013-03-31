@@ -53,7 +53,7 @@ hr.
 
 h5. Hinweis:
 
-MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Fortend- oder Addon-Formulare zu erzeugen.
+MForm ist ausschließlich zum erstellen von *Modul-Input-Formularen* geeignet. Es ist nicht gedacht um damit Frontend- oder Addon-Formulare zu erzeugen.
 
 h5. Wichtig:
 
