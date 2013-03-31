@@ -77,6 +77,8 @@ h2. Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
 
 Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erforderlich.
 
+h3. Exemplarische Optionenzuweisungen
+
 <pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
 
 h2. Attribute in Select- und Multiselect-Elementen
@@ -102,6 +104,7 @@ h5. Hinweis:
 
 Die Attribute werden in den <code><select></code>-Tag geschrieben.
 
+hr. 
 
 h2. Größe des Select-Feldes durch "setSize" festlegen
 
