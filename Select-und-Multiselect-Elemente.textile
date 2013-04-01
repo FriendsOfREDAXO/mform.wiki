@@ -81,6 +81,12 @@ h3. Exemplarische Optionenzuweisungen
 
 <pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
 
+h5. Wiki-Links zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+*** "Elementen Optionen zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Optionen-zuweisen
+
 h2. Attribute in Select- und Multiselect-Elementen
 
 h3. Exemplarische Attributzuweisungen
@@ -89,6 +95,12 @@ h3. Exemplarische Attributzuweisungen
 h5. Hinweis:
 
 Die Attribute werden in den <code><select></code>-Tag geschrieben.
+
+h5. Wiki-Links zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+*** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
 
 hr. 
 
@@ -108,3 +120,10 @@ h5. Hinweis:
 
 * Es sind ausschließlich nummerische Werte und das Wort "full" erlaubt.
 * Die Methode "setSize" wirkt sich nur auf Select-Elemente aus.
+
+
+h5. Wiki-Links zum Thema:
+
+* Grundlagen
+** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+*** "Sonstige Zuweisungen":https://github.com/joachimdoerr/mform/wiki/Sonstige-Zuweisungen
