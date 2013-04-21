@@ -80,7 +80,7 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 
 ```php
-  $objForm->addSelectField(2,'REX_VALUE[2]');
+  $objForm->addSelectField(2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
 ```
@@ -90,11 +90,11 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 
 ```php
-  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
+  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
 ```
 
 ```php
-  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+  $objForm->addMultiSelectField(2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
 ```
@@ -113,7 +113,7 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwinge
 
 
 ```php
-  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
+  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
 ```
 
 
@@ -158,11 +158,11 @@ Es ist durch die Methode "setSize" möglich einem Select-Feld eine feste Größe
 
 
 ```php
-  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
+  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
 ```
 
 ```php
-  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+  $objForm->addMultiSelectField(2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
   $objForm->setSize(2);
