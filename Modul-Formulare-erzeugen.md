@@ -94,7 +94,6 @@ echo $objForm->show_mform();
 </table>
 ```
 
-
 ###### Hinweis:
 
 Bei diesem Code Beispiel handelt es sich um den Output mit dem "Tabellen"-Thema des Addons. Es ist auch möglich ein eigenes Thema anzulegen mit einem auf die eigene Bedürfnisse abgestimmten HTML-Output.
