@@ -1,68 +1,88 @@
-h3. Wiki Inhalt
+### Wiki Inhalt
 
-* "Home":https://github.com/joachimdoerr/mform/wiki 
-* "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
+
+* [Home](https://github.com/joachimdoerr/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
 * Modul-Input Demo
-** "Demo Modul-Input Redaxo 5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x
-** "Demo Modul-Input Redaxo 4.5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5
-** "Demo Modul-Input Redaxo 4.4.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x
+  * [Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
 * Grundlagen
-** "+Modul Formulare erzeugen+":https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen 
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+  * <u>[Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)</u>
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
 * Formular Elemente
-** "Text Input und Hidden Elemente":https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente 
-** "Select und Multiselect Elemente":https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente 
-** "Radio und Checkbox Elemente":https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente 
-** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
-** "Text, HTML und Fieldset Elemente":https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente
+  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * [Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)
+  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
+  * [Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)
 * Template System
-** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
+  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
 
-hr. 
 
-h1. Modul Formulare erzeugen
+***
 
-MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden <code>mform</code>-Klasse, diese benötigt ein Formular-Objekt. Zudem müssen entsprechend Formular-Elemente durch Aufruf der jeweiligen Methoden erzeugt werden. Letztlich wird dann das Formular geparst und kann via <code>print</code> oder <code>echo</code> ausgegeben werden.
 
-h3. MForm Objekt-Initialisierung
+# Modul Formulare erzeugen
 
-Ähnlich wie z.B. <code>rex_form</code> muss auch für MForm ein Objekt initialisiert werden.
 
-<pre><code>  $objForm = new mform();
-</code></pre>
+MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden `mform`-Klasse, diese benötigt ein Formular-Objekt. Zudem müssen entsprechend Formular-Elemente durch Aufruf der jeweiligen Methoden erzeugt werden. Letztlich wird dann das Formular geparst und kann via `print` oder `echo` ausgegeben werden.
 
-h3. MForm Element-Erzeugung
+
+### MForm Objekt-Initialisierung
+
+
+Ähnlich wie z.B. `rex_form` muss auch für MForm ein Objekt initialisiert werden.
+
+
+```php
+$objForm = new mform();
+```
+
+### MForm Element-Erzeugung
+
 
 Nach dem das Formular-Objekt initialisiert wurde können Element erzeugt werden in dem Element-Methoden aufgerufen werden.
 
-Ab Version 2.2.0 benötigt MForm keine <code>REX_VALUE[x]</code>-Übergabe mehr. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen <code>REX_VALUE</code>-ARRAYs unterstütz gibt es praktisch keine <code>REX_VALUE</code>-Limitierung mehr. Wer ein <code>REX_VALUE</code> als Array nutzen möchte muss an die <code>REX_VALUE_ID</code> den Array-Key Komma getrennt anhängen. Die Array-Keys müssen numerisch sein.
+Ab Version 2.2.0 benötigt MForm keine `REX_VALUE[x]`-Übergabe mehr. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen `REX_VALUE`-ARRAYs unterstütz gibt es praktisch keine `REX_VALUE`-Limitierung mehr. Wer ein `REX_VALUE` als Array nutzen möchte muss an die `REX_VALUE_ID` den Array-Key Komma getrennt anhängen. Die Array-Keys müssen numerisch sein.
 
-<pre><code>  $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
-</code></pre>
 
-h3. MForm Formular-Parsing und Anzeige
+```php
+$objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
+```
+
+### MForm Formular-Parsing und Anzeige
+
 
 Wurden alle Elemente definiert muss final das Formular geparst und angezeigt werden.
 
-<pre><code>  echo $objForm->show_mform();
-</code></pre>
 
-hr. 
+```php
+echo $objForm->show_mform();
+```
 
-h2. Beispiel Modul-Input
+***
 
-h6. MForm Modul-Input-Code:
 
-<pre><code><?php
+## Beispiel Modul-Input
+
+
+###### MForm Modul-Input-Code:
+
+
+```php
+<?php
   $objForm = new mform();
   $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
   echo $objForm->show_mform();
 ?>
-</code></pre>
+```
 
-h6. Generiertes Modul-Input-Formular aus obigem Code-Beispiel:
+###### Generiertes Modul-Input-Formular aus obigem Code-Beispiel:
 
-<pre><code>  <table class="rex-module">
+
+```php
+  <table class="rex-module">
     <tr class="default">
       <th>
         <label for="rv1">Label Name</label>
@@ -71,8 +91,10 @@ h6. Generiertes Modul-Input-Formular aus obigem Code-Beispiel:
         <input id="rv1" type="text" name="VALUE[1][0]" value=""  style="width:200px" />
       </td>
     </tr>
-</table></code></pre>
+</table>
+```
 
-h5. Hinweis:
+
+###### Hinweis:
 
 Bei diesem Code Beispiel handelt es sich um den Output mit dem "Tabellen"-Thema des Addons. Es ist auch möglich ein eigenes Thema anzulegen mit einem auf die eigene Bedürfnisse abgestimmten HTML-Output.
