@@ -96,7 +96,7 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ***
 
 
-### Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
+### Optionen in Select- und Multiselect-Elementen
 
 
 ##### Hinweis: 
