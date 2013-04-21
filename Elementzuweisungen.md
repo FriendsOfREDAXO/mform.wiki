@@ -41,7 +41,7 @@ Formular-Elemente können Attribute, Parameter, Optionen oder Validierungen zuge
 Generell sind die Element-Methoden so angelegt, dass Attribute, Parameter, Optionen oder Validierungen durch Arrays an die jeweiligen Konstruktoren übergeben werden können, zudem ist es aber auch möglich diese durch Aufruf ihrer eigenen Methoden hinzuzufügen.
 
 
-### Generelle Regel
+###### Generelle Regel
 
 
 Hierfür gilt immer die generelle Regel: **Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen und Validierungen dem erzeugten Element zugewiesen.**
