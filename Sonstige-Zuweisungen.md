@@ -84,3 +84,25 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
 * Select-Elemente
   * `addSelectField`
   * `addMultiSelectField`
+
+
+***
+
+
+### Kategorie durch die "setCategory" Methode festlegen
+
+
+Redaxo bietet die Möglichkeit Link-, Linklisten-Buttons oder Media- und Medialisten-Buttons jeweils eine Kategorie zuzuweisen. Es handelt sich bei Link-Buttons um Kategorien aus der Seiten Struktur und bei Media-Buttons um Medienpool-Kategorien welche jeweils durch eine eindeutige ID definiert werden können.
+
+
+```php
+  $objForm-> addLinkField(1);
+  $objForm->setCategory(2);
+  $objForm->setLabel('Link');
+```
+
+
+##### Hinweis:
+
+
+* Die `setCategory` Methode verarbeitet ausschließlich numerische Werte.
