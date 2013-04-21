@@ -26,7 +26,7 @@
 # Select und Multiselect Elemente
 
 
-Die Gruppe Select und Multiselect Elemente umschließt alle Select Formular Elemente. Dabei ist vor allem das Multiselect Element in Modul-Input-Formularen eine Neuheit, da dieses dank jQuery ganz ohne Actions auskommt.
+Die Gruppe Select und Multiselect Elemente umschließt alle Select Formular Elemente. Dabei ist vor allem das Multiselect Element in Modul-Input-Formularen eine Neuheit, da dieses dank jQuery ganz ohne komplizierte Modul-Actions auskommt.
 
 
 ## Select-Typen als Formular Elemente
