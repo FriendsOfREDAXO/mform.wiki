@@ -46,7 +46,7 @@ Mit der Methode `addOptions` können Formular-Elemente diverse Optionen zugewies
 
 
 * Optionen werden als Array dem Konstruktor übergeben.
-* Die Übergabe-Arrays müssen nach folgendem Schema Aufgebaut sein: ` array('1_name'=>'1_wert', '2_name'=>'2_wert') `
+* Die Übergabe-Arrays müssen nach folgendem Schema Aufgebaut sein: `array('1_name'=>'1_wert', '2_name'=>'2_wert')`
 * Optionen sind für Select-, Radio- und Checkbox-Elementen erforderlich. 
 
 
