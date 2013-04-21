@@ -32,6 +32,14 @@
 # Sonstige Elementzuweisungen
 
 
+###### Liste sonstiger Elementzuweisungen
+
+* setLabel
+* setSize
+* setCategory
+* setMultiple
+
+
 ### Größe des Select-Feldes durch "setSize" festlegen
 
 
