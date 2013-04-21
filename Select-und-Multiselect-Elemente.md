@@ -181,3 +181,20 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
 * Grundlagen
   * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
   	  * [Sonstige Zuweisungen](https://github.com/joachimdoerr/mform/wiki/Sonstige-Zuweisungen)
+
+
+***
+
+
+## Default-Value Text-Input-Elementen zuweisen
+
+
+### Exemplarische Default-Value-Zuweisungen
+
+
+##### Wiki-Links zum Thema:
+
+
+* Grundlagen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Default-Values definieren](https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren)
