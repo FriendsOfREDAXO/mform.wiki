@@ -91,7 +91,7 @@ echo $objForm->show_mform();
         <input id="rv1" type="text" name="VALUE[1][0]" value=""  style="width:200px" />
       </td>
     </tr>
-</table>
+  </table>
 ```
 
 ###### Hinweis:
