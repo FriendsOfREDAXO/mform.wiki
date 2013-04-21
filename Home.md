@@ -26,13 +26,7 @@
 ##### Noch unvollständige Bereichen der Dokumentation
 
 
-* Text und HTML Elemente
 * Templates für Modul-Input-Style
-
-
-##### Hinweis:
-
-Die Doku wird momentan Stück für Stück ergänzt und erweitert.
 
 
 ***
