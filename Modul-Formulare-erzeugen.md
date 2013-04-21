@@ -35,9 +35,7 @@ MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden `mform` Klasse, diese
 Ähnlich wie z.B. `rex_form` muss auch für MForm ein Objekt initialisiert werden.
 
 
-```php
-$objForm = new mform();
-```
+`$objForm = new mform();`
 
 ### MForm Element-Erzeugung
 
@@ -47,9 +45,7 @@ Nach dem das Formular-Objekt initialisiert wurde können durch Aufruf der jeweil
 Ab Version 2.2.0 benötigt MForm keine `REX_VALUE[x]`-Übergabe mehr. Da MForm ab der Version 2.2.0 die ab Redaxo 4.5 möglichen `REX_VALUE-ARRAYs` unterstütz gibt es praktisch keine `REX_VALUE`-Limitierung mehr. Wer ein `REX_VALUE` als Array nutzen möchte muss an die `REX_VALUE_ID` den Array-Key Punkt-getrennt anhängen. Die Array-Keys müssen numerisch sein.
 
 
-```php
-$objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
-```
+`$objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));`
 
 ### MForm Formular-Parsing und Anzeige
 
@@ -57,9 +53,8 @@ $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
 Wurden alle Elemente definiert muss final das Formular geparst und angezeigt werden.
 
 
-```php
-echo $objForm->show_mform();
-```
+`echo $objForm->show_mform();`
+
 
 ***
 
