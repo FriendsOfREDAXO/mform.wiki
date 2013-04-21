@@ -137,7 +137,7 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwinge
 ##### Hinweis:
 
 
-Die Attribute werden in den `<select>`-Tag geschrieben.
+* Die Attribute werden in den `<select>`-Tag geschrieben.
 
 
 ##### Wiki-Links zum Thema:
