@@ -70,7 +70,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 
 
 * Der erste Übergabewert `ID` ist ein Pflichtwert.
-* Die weiteren Übergabewerte ist optional.
+* Die weiteren Übergabewerte sind optional.
 * Attribute können nur als Array übergeben werden.
 * Der erste Wert `ID` muss der `REX_VALUE_ID` entsprechen.
 
