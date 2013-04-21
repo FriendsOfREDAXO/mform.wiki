@@ -73,11 +73,11 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 
 
 ```php
-  $objForm->addRadioField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
+  $objForm->addRadioField(1.1,array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
 ```
 
 ```php
-  $objForm->addRadioField(2);
+  $objForm->addRadioField(1.2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Radio Buttons 2');
 ```
@@ -86,11 +86,11 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 
 
 ```php
-  $objForm->addCheckboxField(1,array(1=>'test-1'),array('label'=>'Select'));
+  $objForm->addCheckboxField(2.1,array(1=>'test-1'),array('label'=>'Select'));
 ```
 
 ```php
-  $objForm->addCheckboxField(2);
+  $objForm->addCheckboxField(2.2);
   $objForm->setOptions(array(1=>'test-1'));
   $objForm->setLabel('Select 2');
 ```
