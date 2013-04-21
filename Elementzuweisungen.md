@@ -61,7 +61,7 @@ Die Konstruktoren der Methoden `setAttributes`, `setParameter`, `setValidations`
 `array('1_name'=>'1_wert', '2_name'=>'2_wert')`
 
 
-###### Hinweis:
+##### Hinweis:
 
 
 * In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden. Doch nur zulässige Werte werden verarbeitet.
