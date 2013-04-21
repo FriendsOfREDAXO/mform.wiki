@@ -170,8 +170,8 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 
 
 * Grundlagen
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
-*** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)
 
 
 ***
@@ -215,8 +215,8 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 
 
 * Grundlagen
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
-*** "Elementen Validierungen zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Validierungen-zuweisen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Elementen Validierungen zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Validierungen-zuweisen)
 
 
 ***
@@ -230,6 +230,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 
 ##### Wiki-Links zum Thema:
 
+
 * Grundlagen
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen
-*** "Default-Values definieren":https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Default-Values definieren](https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren)
