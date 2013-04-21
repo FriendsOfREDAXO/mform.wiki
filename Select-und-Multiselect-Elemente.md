@@ -151,10 +151,10 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwinge
 ***
 
 
-## Größe des Select-Feldes durch "setSize" festlegen
+## "setSize" in Select- und Multiselect-Elementen
 
 
-Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerishen Wert entscheiden oder via `full` das Feld automatisch berechnen lassen. `full` sorgt dann dafür, dass alle Select-Optionen angezeigt werden. `setSize` ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
+### Exemplarische "setSize"-Zuweisungen
 
 
 ```php
@@ -167,12 +167,6 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
   $objForm->setLabel('Select 2');
   $objForm->setSize(2);
 ```
-
-##### Hinweis: 
-
-
-* Es sind ausschließlich nummerische Werte und das Wort `full` erlaubt.
-* Die Methode `setSize` wirkt sich nur auf Select-Elemente aus.
 
 
 ##### Wiki-Links zum Thema:
