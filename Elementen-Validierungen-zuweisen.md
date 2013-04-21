@@ -1,0 +1,116 @@
+### Wiki Inhalt
+
+
+* [Home](https://github.com/joachimdoerr/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
+* Modul-Input Demo
+  * [Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
+* Grundlagen
+  * [Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+	    * [Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)
+		* [Elementen Parameter zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Parameter-zuweisen)
+		* [Elementen Optionen zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Optionen-zuweisen)
+		* <u>[Elementen Validierungen zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Validierungen-zuweisen)</u>
+		* [Default-Values definieren](https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren)
+		* [Sonstige Zuweisungen](https://github.com/joachimdoerr/mform/wiki/Sonstige-Zuweisungen)
+* Formular Elemente
+  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * [Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)
+  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
+  * [Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)
+* Template System
+  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
+
+
+***
+
+
+# Elementen Validierungen zuweisen
+
+
+Mit MForm ist es möglich ohne Actions Input-Formulare mit Validierungen zu versehen. Dabei greift MForm auf ein geläufiges jQuery Plugin [Parsley](http://parsleyjs.org/documentation.html) zurück. Die Validierungen lassen sich je nach Element als Attribut oder separiertes Übergabe-Array definieren.
+
+Mit der Methode `setValidations` können Formular-Elementen Validierungen zugewiesen werden. Validierungen können dem Konstruktor der Element-Methoden über das "Attribut-Array" übergeben werden.
+
+
+##### Es gibt also je nach Element bis zu 3 Wege eine Validierung zu definieren:
+
+
+* Als Wert über den Konstruktor der Element-Methode.
+* Als Wert über den Konstruktor der `setValidations` Methode.
+* Als Wert über die `setAttributes` Methode.
+
+
+##### Hinweis:
+
+
+* Validierungen werden als Array dem Konstruktor übergeben.
+* Das Übergabe-Array muss nach folgendem Schema aufgebaut sein: `array('Validierungsbezeichnung_1', 'Validierungsbezeichnung_2')`
+* Das Übergabe-Array von Validierungen welche ein Übergabewert erwarten muss nach folgendem Schema aufgebaut sein: `array('Validierungsbezeichnung'=>'Verarbeitungswert')`
+
+###### Beispiel für Aufruf von Email- und Empty-Validierungen:
+
+```php
+  $objForm->addTextField(1);
+  $objForm->setLabel('Label Name');
+  $objForm->setAttributes(array('style'=>'width:200px'));
+  $objForm->setValidations(array('compare','empty'));
+
+  $objForm->addTextField(2);
+  $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));
+
+  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));
+```
+
+
+##### Hinweis: 
+
+
+* Validierungen werden als `data-attribut` in das entsprechenden Element geschrieben.
+
+
+###### Validierungen können Folenden Formular-Elementen zugewiesen werden:
+
+* Text-Input- und Hidden-Elemente
+  * `addTextField`
+  * `addTextAreaField`
+* Select-Elemente
+  * `addSelectField`
+  * `addMultiSelectField`
+* Checkbox-Elemente
+  * `addCheckboxField`
+
+
+##### Hinweis:
+
+
+* Nicht alle Formular Elemente reagieren auf eingesetzt Validierungen.
+* Validierungen lassen sich ggf. kombinieren.
+
+
+###### Folgende Validierungen sind zulässig:
+
+
+* `empty`
+* `integer`
+* `float`
+* `alphanum`
+* `dateIso`
+* `compare` or `email`
+* `minlength` *
+* `maxlength` *
+* `min` *
+* `max` *
+* `url`
+* `regexp` *
+* `data-mincheck` *
+* `data-maxcheck` *
+
+
+Die mit * gekennzeichneten Validierungen benötigen einen Verarbeitungswert. Die Validierungsbezeichnung wird hier als Array-Key genutzt. Im Array-Value wird dann der Verarbeitungswert erfasst:
+
+`array('Validierungsbezeichnung'=>'Verarbeitungswert')`
