@@ -148,13 +148,13 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 
 * Media-Button und Medialist-Button
-  * types
-  * preview
-  * category
-  * label
+  * `types`
+  * `preview`
+  * `category`
+  * `label`
 * Link-Button und Linklist-Button
-  * category
-  * label
+  * `category`
+  * `label`
 
 
 ###### Hinweis:
@@ -168,6 +168,7 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 * Grundlagen
   * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Elementen Parameter zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Parameter-zuweisen)
 
 
 ***
@@ -192,14 +193,18 @@ Diese 4 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ***
 
 
-h2. Kategorie durch die "setCategory" Methode festlegen
+### Kategorie durch die "setCategory" Methode festlegen
 
-Redaxo bietet die Möglichkeit Link-, Linklisten-Buttons oder Media- und Medialisten-Buttons jeweils eine Kategorie zuzuweisen. Es handelt sich bei Link-Buttons um Kategorien aus der Seiten Struktur und bei Media-Buttons um Medienpool-Kategorien welche jeweils durch eine eindeutige ID definiert werden können.
-
-<pre>`  $objForm-> addLinkField(1,'REX_LINK_ID[1]');
-  $objForm->setCategory(2);
-  $objForm->setLabel('Link');`</pre>
 
 h5. Hinweis:
 
-* Die "setCategory" Methode verarbeitet ausschließlich numerische Werte.
+
+* Die `setCategory` Methode verarbeitet ausschließlich numerische Werte.
+
+
+##### Wiki-Links zum Thema:
+
+
+* Grundlagen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Sonstige Zuweisungen](https://github.com/joachimdoerr/mform/wiki/Sonstige-Zuweisungen)
