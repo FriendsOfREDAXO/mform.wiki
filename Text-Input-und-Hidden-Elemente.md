@@ -29,7 +29,7 @@
 Die Gruppe Text-Input- und Hidden-Elemente umschließt alle Texteingabe-Formular-Elemente durch welche Text-Strings erfasst werden können.
 
 
-## Input-Typen als Formular-Element
+### Input-Typen als Formular-Element
 
 
 ###### Unterschiedliche Input-Typen werden durch jeweils ihre eigene "Methoen" angesteuert, es gibt 5 Typen:
@@ -75,37 +75,27 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 * Der erste Wert `ID` muss der `REX_VALUE_ID` entsprechen.
 
 
-### Einfaches Text-Input-Element
-
-
-###### Label und CSS-Style werden in der "addTextField"-Methode als $arrAttributes übergeben:
+###### Einfaches Text-Input-Element
 
 
 ```php
   $objForm->addTextField(1.1,array('label'=>'Label Name','style'=>'width:200px'));
 ```
 
-
-###### Label und CSS-Style sind durch die "setAttributes"-Methode erfasst:
-
-
 ```php
   $objForm->addTextField(1.2);
-  $objForm->setAttributes(array('label'=>'name','style'=>'width:200px'));
+  $objForm->setAttributes(array('label'=>'name','style'=>'width:200px','validation'=>array('compare','empty')));
 ```
-
-
-###### Label wird durch die "setLabel"-Methode und CSS-Style durch die "setAttributes"-Methode erfasst:
-
 
 ```php
   $objForm->addTextField(1.3);
   $objForm->setAttributes(array('style'=>'width:200px'));
   $objForm->setLabel('Name');
+  $objForm->setValidations(array('compare','empty'));
 ```
 
 
-### Hidden-Input-Element
+###### Hidden-Input-Element
 
 
 ```php
@@ -113,7 +103,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 ```
 
 
-### Readonly-Input-Elemente
+###### Readonly-Input-Elemente
 
 
 ```php
@@ -122,7 +112,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 ```
 
 
-### Textarea-Element
+###### Textarea-Element
 
 
 ```php
@@ -133,37 +123,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 ***
 
 
-## Attribute Text-Input- und Hidden-Elementen zuweisen
-
-
-### Exemplarische Attributzuweisungen
-
-
-###### Im Beispiel werden Label, CSS-Style und CSS-Klassen-Definition dem Konstruktor der Input-Methode zugewiesen:
-
-
-```php
-  $objForm->addTextField(4,array('label'=>'Text','style'=>'width:200px','class'=>'text_input_feld'));
-```
-
-
-###### Im Beispiel werden CSS-Style und CSS-Klassen-Definition durch die "setAttributes" Methode dem Element zugewiesen:
-
-
-```php
-  $objForm->addTextField(5);
-  $objForm->setAttributes(array('style'=>'width:200px','class'=>'text_input_feld'));
-```
-
-
-###### Im Beispiel werden CSS-Style und CSS-Klassen-Definition jeweils durch die "setAttributes" Methode dem Element zugewiesen:
-
-
-```php
-  $objForm->addTextField(6);
-  $objForm->setAttributes(array('style'=>'width:200px'));
-  $objForm->setAttributes(array('class'=>'text_input_feld'));
-```
+### Attribute Text-Input- und Hidden-Elementen zuweisen
 
 
 ##### Wiki-Links zum Thema:
@@ -177,38 +137,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 ***
 
 
-## Validierungen Text-Input-Elementen zuweisen
-
-
-### Exemplarische Validierungszuweisungen
-
-
-###### In dem Beispiel werden Email- und Empty-Validierungen durch Aufruf der "setValidations" Methode dem Element zugewiesen:
-
-
-```php
-  $objForm->addTextField(1);
-  $objForm->setLabel('Label Name');
-  $objForm->setAttributes(array('style'=>'width:200px'));
-  $objForm->setValidations(array('compare','empty'));
-```
-
-
-###### In dem Beispiel werden Label, CSS-Style und Validierungen mit der “setAttributes” Methode dem Element zugewiesen:
-
-
-```php
-  $objForm->addTextField(2);
-  $objForm->setAttributes(array('label'=>'Label Name','validation'=>array('compare','empty')));
-```
-
-
-###### In dem Beispiel werden Label, CSS-Style und Validierungen dem Konstruktor der Input-Methode zugewiesen:
-
-
-```php
-  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','validation'=>array('compare','empty')));
-```
+### Validierungen Text-Input-Elementen zuweisen
 
 
 ##### Wiki-Links zum Thema:
@@ -223,9 +152,6 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 
 
 ## Default-Value Text-Input-Elementen zuweisen
-
-
-### Exemplarische Default-Value-Zuweisungen
 
 
 ##### Wiki-Links zum Thema:
