@@ -95,14 +95,27 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
 Redaxo bietet die Möglichkeit Link-, Linklisten-Buttons oder Media- und Medialisten-Buttons jeweils eine Kategorie zuzuweisen. Es handelt sich bei Link-Buttons um Kategorien aus der Seiten Struktur und bei Media-Buttons um Medienpool-Kategorien welche jeweils durch eine eindeutige ID definiert werden können.
 
 
+##### Hinweis:
+
+
+* Die `setCategory` Methode verarbeitet ausschließlich numerische Werte.
+
+
+###### Beispiele für "setCategory"
+
+
 ```php
-  $objForm-> addLinkField(1);
+  $objForm->addLinkField(1);
   $objForm->setCategory(2);
   $objForm->setLabel('Link');
 ```
 
 
-##### Hinweis:
+###### "setCategory" kann für folgende Formular-Elemente definiert werden:
 
 
-* Die `setCategory` Methode verarbeitet ausschließlich numerische Werte.
+* System-Button-Elemente
+  * `addLinkField`
+  * `addLinklistField`
+  * `addMediaField`
+  * `addMedialistField`
