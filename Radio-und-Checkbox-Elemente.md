@@ -29,7 +29,7 @@
 Die Gruppe Radio- und Checkbox-Elemente stellt Checkbox-Formular-Elemente und Radio-Buttons zur Verfügung.
 
 
-## Radio und Checkboxen als Formular Elemente
+### Radio und Checkboxen als Formular Elemente
 
 
 ###### Eine Radiobuttons Gruppe oder Checkboxen werden jeweils durch ihre eigene Methode aufgerufen:
@@ -69,18 +69,12 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 * Optionen sind zwingend erforderlich.
 
 
-### Radiobutton-Elemente
-
-
-###### Optionen und Label werden in der "addRadioField" Methode als $arrOptions und $arrAttributes übergeben:
+###### Radiobutton-Elemente
 
 
 ```php
   $objForm->addRadioField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
 ```
-
-###### Optionen werden durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
-
 
 ```php
   $objForm->addRadioField(2);
@@ -88,18 +82,12 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
   $objForm->setLabel('Radio Buttons 2');
 ```
 
-### Checkboxen-Element
-
-
-###### Option und Label werden in der "addCheckboxField" Methode als $arrOptions und $arrAttributes übergeben:
+###### Checkboxen-Element
 
 
 ```php
   $objForm->addCheckboxField(1,array(1=>'test-1'),array('label'=>'Select'));
 ```
-
-###### Option wird durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
-
 
 ```php
   $objForm->addCheckboxField(2);
@@ -111,18 +99,14 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 ***
 
 
-## Optionen dem Konstruktor der Radio- und Checkbox-Methoden übergeben
+### Optionen dem Konstruktor der Radio- und Checkbox-Methoden übergeben
 
 
-Damit ein Radiobutton- oder Checkbox-Elementen mit Wert erscheint sind Optionen zwingend erforderlich.
+##### Hinweis: 
 
 
-### Exemplarische Optionenzuweisungen
+* Damit ein Radiobutton- oder Checkbox-Elementen mit Wert erscheint sind Optionen zwingend erforderlich.
 
-
-```php
-  $objForm->addRadioField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
-```
 
 ##### Wiki-Links zum Thema:
 
@@ -135,7 +119,7 @@ Damit ein Radiobutton- oder Checkbox-Elementen mit Wert erscheint sind Optionen 
 *** 
 
 
-## Attribute in Radiobutton- oder Checkbox-Elementen
+### Attribute in Radiobutton- oder Checkbox-Elementen
 
 
 ##### Wiki-Links zum Thema:
