@@ -32,7 +32,7 @@
 # Sonstige Elementzuweisungen
 
 
-## Größe des Select-Feldes durch "setSize" festlegen
+### Größe des Select-Feldes durch "setSize" festlegen
 
 
 Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerishen Wert entscheiden oder via `full` das Feld automatisch berechnen lassen. `full` sorgt dann dafür, dass alle Select-Optionen angezeigt werden. `setSize` ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
