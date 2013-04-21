@@ -41,7 +41,7 @@ Formular-Elemente können Attribute, Parameter, Optionen oder Validierungen zuge
 Generell sind die Element-Methoden so angelegt, dass Attribute, Parameter, Optionen oder Validierungen durch Arrays an die jeweiligen Konstruktoren übergeben werden können, zudem ist es aber auch möglich diese durch Aufruf ihrer eigenen Methoden hinzuzufügen.
 
 
-#### Generelle Regel
+### Generelle Regel
 
 
 Hierfür gilt immer die generelle Regel: **Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen und Validierungen dem erzeugten Element zugewiesen.**
@@ -49,7 +49,7 @@ Hierfür gilt immer die generelle Regel: **Vom erzeugten Element bis zum nächst
 Elemente für welche Attribute oder Parameter oder Optionen oder Validierungen nicht zulässig sind verarbeiten diese nicht.
 
 
-#### Übergabe-Array
+### Übergabe-Array
 
 
 Die Konstruktoren der Methoden `setAttributes`, `setParameter`, `setValidations` und `addOptions` erwarten jeweils ein Übergabe-Array in welchem die Zuweisungen durch Name und Wert übergeben werden.
@@ -67,7 +67,7 @@ Die Konstruktoren der Methoden `setAttributes`, `setParameter`, `setValidations`
 * In dem Übergabe-Array können beliebig viele Zuweisungen erfasst werden. Doch nur zulässige Werte werden verarbeitet.
 
 
-#### Mögliche Zuweisungen - Detailierte Beschreibungen
+### Mögliche Zuweisungen - Detailierte Beschreibungen
 
 
 * [Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)
