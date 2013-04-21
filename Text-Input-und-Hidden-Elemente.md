@@ -48,7 +48,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 ###### Erwartete Übergabewerte der "addTextField", "addTextAreaField" Methoden:
 
 
-`(ID,$arrAttributes,$arrValidations,$strDefaultValue)`
+`(ID, $arrAttributes, $arrValidations, $strDefaultValue)`
 
 
 ###### Erwartete Übergabewerte der "addHiddenField", "addTextReadOnlyField", "addTextAreaReadOnlyField" Methoden:
