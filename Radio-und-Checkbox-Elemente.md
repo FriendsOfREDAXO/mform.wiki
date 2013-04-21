@@ -128,3 +128,17 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 * Grundlagen
   * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
   	  * [Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)
+
+
+***
+
+
+### Default-Value in Select- und Multiselect-Elementen
+
+
+##### Wiki-Links zum Thema:
+
+
+* Grundlagen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Default-Values definieren](https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren)
