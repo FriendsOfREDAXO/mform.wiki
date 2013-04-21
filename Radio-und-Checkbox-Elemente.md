@@ -39,9 +39,16 @@ Die Gruppe Radio- und Checkbox-Elemente stellt Checkbox-Formular-Elemente und Ra
 * `addCheckboxField`
 
 
+##### Hinweis: 
+
+
 Zu beachten ist, dass die Checkboxen Methode sich signifikant von der Radiobutton Methode insofern unterscheidet, dass die Radiobuttons Methode alle im `$arrOptions`-Array enthaltenen Reihen-Elemente zu Radiobutton-Felder weiter verarbeitet wo hingegen die Checkbox Methode nur das letzte Reihen-Element zu einem Checkboxen-Feld verarbeitet. Will man mehrere Checkboxen anlegen muss entsprechend oft die Checkbox-Methode bemüht werden, was natürlich auch für Radiobutton-Gruppen gilt.
 
-Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet: 
+Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet:
+
+
+###### Erwartete Übergabewerte der “addRadioField”, “addCheckboxField” Methoden:
+
 
 `(ID, $arrOptions, $arrAttributes, $strDefaultValue)`
 
