@@ -102,7 +102,7 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 
 
 ```php
-  $objForm->addCheckboxField(2,'REX_VALUE[2]');
+  $objForm->addCheckboxField(2);
   $objForm->setOptions(array(1=>'test-1'));
   $objForm->setLabel('Select 2');
 ```
@@ -119,8 +119,9 @@ Damit ein Radiobutton- oder Checkbox-Elementen mit Wert erscheint sind Optionen 
 
 ### Exemplarische Optionenzuweisungen
 
+
 ```php
-  $objForm->addRadioField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
+  $objForm->addRadioField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
 ```
 
 ##### Wiki-Links zum Thema:
@@ -134,12 +135,12 @@ Damit ein Radiobutton- oder Checkbox-Elementen mit Wert erscheint sind Optionen 
 *** 
 
 
-### Erlaubte Attribut Typen für Radiobutton- und Checkbox-Elemente
+## Attribute in Radiobutton- oder Checkbox-Elementen
 
 
-###### Liste aller erlaubten Attribut Typen für Radiobutton- und Checkbox-Elemente:
+##### Wiki-Links zum Thema:
 
 
-* label
-* radio-attr
-* alle in HTML erlaubten Attribute
+* Grundlagen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)
