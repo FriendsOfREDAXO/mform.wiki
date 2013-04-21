@@ -95,6 +95,13 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
 Redaxo bietet die Möglichkeit Link-, Linklisten-Buttons oder Media- und Medialisten-Buttons jeweils eine Kategorie zuzuweisen. Es handelt sich bei Link-Buttons um Kategorien aus der Seiten Struktur und bei Media-Buttons um Medienpool-Kategorien welche jeweils durch eine eindeutige ID definiert werden können.
 
 
+##### Es gibt 2 Wege um eine Kategorie zu zuweisen:
+
+
+* Als Wert über den Konstruktor der Element-Methode.
+* Als Wert über den Konstruktor der `setCategory` Methode.
+
+
 ##### Hinweis:
 
 
