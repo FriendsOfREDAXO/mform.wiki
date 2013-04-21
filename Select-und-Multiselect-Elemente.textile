@@ -1,130 +1,180 @@
-h3. Wiki Inhalt
+### Wiki Inhalt
 
-* "Home":https://github.com/joachimdoerr/mform/wiki 
-* "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
+
+* [Home](https://github.com/joachimdoerr/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
 * Modul-Input Demo
-** "Demo Modul-Input Redaxo 5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x
-** "Demo Modul-Input Redaxo 4.5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5
-** "Demo Modul-Input Redaxo 4.4.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x
+  * [Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
 * Grundlagen
-** "Modul Formulare erzeugen":https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen 
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+  * [Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
 * Formular Elemente
-** "Text Input und Hidden Elemente":https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente 
-** "+Select und Multiselect Elemente+":https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente 
-** "Radio und Checkbox Elemente":https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente 
-** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
-** "Text, HTML und Fieldset Elemente":https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente
+  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * <u>[Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)</u>
+  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
+  * [Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)
 * Template System
-** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
+  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
 
-hr. 
 
-h1. Select und Multiselect Elemente
+***
+
+
+# Select und Multiselect Elemente
+
 
 Die Gruppe Select und Multiselect Elemente umschließt alle Select Formular Elemente. Dabei ist vor allem das Multiselect Element in Modul-Input-Formularen eine Neuheit, da dieses dank jQuery ganz ohne Actions auskommt.
 
-h2. Select-Typen als Formular Elemente
 
-h6. Es gibt 2 Select-Typen die bereit gestellt werden, diese werden durch ihre jeweils eigene Methode aufgerufen:
+## Select-Typen als Formular Elemente
 
-* <code>addSelectField</code>
-* <code>addMultiSelectField</code>
+
+###### Es gibt 2 Select-Typen die bereit gestellt werden, diese werden durch ihre jeweils eigene Methode aufgerufen:
+
+
+* `addSelectField`
+* `addMultiSelectField`
+
 
 Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beachten, dass der Konstruktor der jeweiligen Methode Parameter/Variablen nach folgendem Schema erwartet:
 
-h6. Erwartete Übergabewerte der “addSelectField”, “addMultiSelectField” Methoden:
 
-<code>(ID,$arrOptions,$arrAttributes,$strSize)</code>
+###### Erwartete Übergabewerte der “addSelectField”, “addMultiSelectField” Methoden:
 
-* ID => <code> 1 </code>
-* $arrOptions => <code> array('1_name'=>'1_wert', '2_name'=>'2_wert') </code>
-* $arrAttributes => <code> array('label'=>'Label Name') </code>
-* $strSize => <code> 1 </code> <code> full </code>
 
-h5. Hinweis:
+`(ID,$arrOptions,$arrAttributes,$strSize)`
 
-* Der erste Übergabewerte <code>id</code> ist ein Pflichtwert.
+
+* ID => `1`
+* $arrOptions => `array('1_name'=>'1_wert', '2_name'=>'2_wert')`
+* $arrAttributes => `array('label'=>'Label Name's)`
+* $strSize => `1` `full`
+
+
+##### Hinweis:
+
+
+* Der erste Übergabewerte `id` ist ein Pflichtwert.
 * Die weiteren Übergabewerte ist optional.
 * Optionen und Attribute können nur als Arrays übergeben werden.
-* Der erste Wert <code>ID</code> muss der <code>REX_VALUE_ID</code> entsprechen.
+* Der erste Wert `ID` muss der `REX_VALUE_ID` entsprechen.
 
-h3. Einfaches Select-Element
 
-h6. Optionen und Label werden in der "addSelectField" Methode als $arrOptions und $arrAttributes übergeben:
+### Einfaches Select-Element
 
-<pre><code>  $objForm->addSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));</code></pre>
 
-h6. Optionen werden durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
+###### Optionen und Label werden in der "addSelectField" Methode als $arrOptions und $arrAttributes übergeben:
 
-<pre><code>  $objForm->addSelectField(2,'REX_VALUE[2]');
+
+```php
+  $objForm->addSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
+```
+
+
+###### Optionen werden durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
+
+
+```php
+  $objForm->addSelectField(2,'REX_VALUE[2]');
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
-</code></pre>
+```
 
-h3. Multiselect-Element
 
-<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));</code></pre>
+### Multiselect-Element
 
-<pre><code>  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+
+```php
+  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
+```
+
+```php
+  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
-</code></pre>
+```
 
-hr. 
 
-h2. Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
+***
+
+
+## Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
+
 
 Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erforderlich.
 
-h3. Exemplarische Optionenzuweisungen
 
-<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
+### Exemplarische Optionenzuweisungen
 
-h5. Wiki-Links zum Thema:
+
+```php
+  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
+```
+
+
+##### Wiki-Links zum Thema:
+
 
 * Grundlagen
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
 *** "Elementen Optionen zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Optionen-zuweisen
 
-hr. 
 
-h2. Attribute in Select- und Multiselect-Elementen
-
-h3. Exemplarische Attributzuweisungen
+*** 
 
 
-h5. Hinweis:
+## Attribute in Select- und Multiselect-Elementen
 
-Die Attribute werden in den <code><select></code>-Tag geschrieben.
 
-h5. Wiki-Links zum Thema:
+### Exemplarische Attributzuweisungen
+
+
+##### Hinweis:
+
+
+Die Attribute werden in den `<select>`-Tag geschrieben.
+
+
+##### Wiki-Links zum Thema:
+
 
 * Grundlagen
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
 *** "Elementen Attribute zuweisen":https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen
 
-hr. 
 
-h2. Größe des Select-Feldes durch "setSize" festlegen
+***
+
+
+## Größe des Select-Feldes durch "setSize" festlegen
+
 
 Es ist durch die Methode "setSize" möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerisheen Wert entscheiden oder via "full" das Feld automatisch berechnen lassen. "full" sorgt dann Dafür, dass alle Select-Optionen angezeigt werden. "setSize" ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
 
-<pre><code>  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');</code></pre>
 
-<pre><code>  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
+```php
+  $objForm->addMultiSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
+```
+
+```php
+  $objForm->addMultiSelectField(2,'REX_VALUE[2]');
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
   $objForm->setSize(2);
-</code></pre>
+```
 
-h5. Hinweis: 
-
-* Es sind ausschließlich nummerische Werte und das Wort "full" erlaubt.
-* Die Methode "setSize" wirkt sich nur auf Select-Elemente aus.
+##### Hinweis: 
 
 
-h5. Wiki-Links zum Thema:
+* Es sind ausschließlich nummerische Werte und das Wort `full` erlaubt.
+* Die Methode `setSize` wirkt sich nur auf Select-Elemente ausschließlich.
+
+
+##### Wiki-Links zum Thema:
+
 
 * Grundlagen
 ** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
