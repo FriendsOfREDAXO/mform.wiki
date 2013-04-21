@@ -44,7 +44,7 @@ Generell sind die Element-Methoden so angelegt, dass Attribute, Parameter, Optio
 ### Generelle Regel
 
 
-Hierfür gilt immer die generelle Regel: *Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen und Validierungen dem erzeugten Element zugewiesen.*
+Hierfür gilt immer die generelle Regel: **Vom erzeugten Element bis zum nächsten werden alle durch ihre Methode eingesetzten Attribute, Parameter, Optionen und Validierungen dem erzeugten Element zugewiesen.**
 
 Elemente für welche Attribute oder Parameter oder Optionen oder Validierungen nicht zulässig sind verarbeiten diese nicht.
 
