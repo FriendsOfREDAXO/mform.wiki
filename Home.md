@@ -28,7 +28,6 @@
 
 * Text und HTML Elemente
 * Templates für Modul-Input-Style
-* Neuerungen der Version 2.2.0
 
 
 ##### Hinweis:
