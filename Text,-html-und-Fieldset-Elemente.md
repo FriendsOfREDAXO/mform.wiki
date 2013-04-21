@@ -1,0 +1,114 @@
+
+### Wiki Inhalt
+
+
+* [Home](https://github.com/joachimdoerr/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
+* Modul-Input Demo
+  * [Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
+* Grundlagen
+  * [Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+* Formular Elemente
+  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * [Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)
+  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
+  * <u>[Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)</u>
+* Template System
+  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
+
+
+***
+
+
+# Text, HTML und Fieldset Elemente
+
+
+Mit der Gruppe Text- und HTML-Elemente wird die Möglichkeit bereitgestellt Beschreibungstexte und Individuellen HTML-Code im Formular zu integrieren.
+
+
+### Strukturelle und informative Formular Elemente
+
+
+###### Die Strukturelle und informative Formular Elemente werden jeweils durch ihre eigene Methoden angesteuert:
+
+
+* `addHtml`
+* `addHeadline`
+* `addDescription`
+* `addFieldset`
+
+
+Die Konstruktoren der informativen Element-Methoden `addHtml`, `addHeadline`, `addDescription` erwartet jeweils ein Übergabewert. Der Konstruktor des strukturelle Formular Elements `addFieldset` erwartet 2 Übergabewerte.
+
+
+###### Erwarteter Übergabewert der informativen Element-Methoden:
+
+
+`($strValue)`
+
+
+###### Erwarteter Übergabewert der strukturellen Element-Methoden:
+
+
+`($strValue, $arrAttributes)`
+
+
+* $strValue => `string`
+* $arrAttributes => `array('label'=>'Label Name')`
+
+
+##### Hinweis:
+
+
+* Alle Übergabewerte sind optional.
+* Attribute können nur als Arrays übergeben werden.
+* Attribute stehen nur für strukturelle Formular Elemente zur Verfügung.
+
+
+###### HTML Element
+
+
+$objForm->addHtml('<b>HTML Code</b>');
+
+
+###### Headline-Element
+
+
+$objForm->addHeadline('Text Elemente');
+
+
+###### Description-Element
+
+
+$objForm->addDescription('Beschreibungstext auch Mehrzeilig');
+
+
+###### Fieldset-Element
+
+
+$objForm->addFieldset('Fieldset',array('class'=>'myfieldset'));
+
+
+##### Hinweis: 
+
+* Wird ein Fieldset angelegt ist dieses:
+	a) bis zum Ende des Formulars geöffnet und schließt nach dem letzten Formular-Element oder 
+	b) geöffnet bis ein anderes Fieldset-Element angelegt wird und umschließt folglich alle Elemente vom Fieldset-Element-Methode zu Fieldset-Element-Methode
+
+
+***
+
+
+### Attribute in strukturellen Elementen
+
+
+##### Wiki-Links zum Thema:
+
+
+* Grundlagen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)
