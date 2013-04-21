@@ -222,7 +222,7 @@ Diese 5 Typen können als Formular-Elemente eingesetzt werden. Dabei ist zu beac
 ***
 
 
-## Default-Value Text-Input- und Hidden-Elementen zuweisen
+## Default-Value Text-Input-Elementen zuweisen
 
 
 ### Exemplarische Default-Value-Zuweisungen
