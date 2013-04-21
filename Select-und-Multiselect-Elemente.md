@@ -45,22 +45,24 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ###### Erwartete Übergabewerte der “addSelectField”, “addMultiSelectField” Methoden:
 
 
-`(ID,$arrOptions,$arrAttributes,$strSize)`
+`(ID, $arrOptions, $arrAttributes, $strSize, $strDefaultValue)`
 
 
 * ID => `1`
 * $arrOptions => `array('1_name'=>'1_wert', '2_name'=>'2_wert')`
 * $arrAttributes => `array('label'=>'Label Name's)`
 * $strSize => `1` `full`
+* $strDefaultValue) => 
 
 
 ##### Hinweis:
 
 
 * Der erste Übergabewerte `id` ist ein Pflichtwert.
-* Die weiteren Übergabewerte ist optional.
+* Die weiteren Übergabewerte sind optional.
 * Optionen und Attribute können nur als Arrays übergeben werden.
 * Der erste Wert `ID` muss der `REX_VALUE_ID` entsprechen.
+* Optionen sind zwingend erforderlich.
 
 
 ### Einfaches Select-Element
@@ -104,7 +106,7 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ## Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
 
 
-Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erforderlich.
+Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwingend erforderlich.
 
 
 ### Exemplarische Optionenzuweisungen
