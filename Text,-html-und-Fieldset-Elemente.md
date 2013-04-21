@@ -1,4 +1,3 @@
-
 ### Wiki Inhalt
 
 
@@ -72,32 +71,40 @@ Die Konstruktoren der informativen Element-Methoden `addHtml`, `addHeadline`, `a
 ###### HTML Element
 
 
-$objForm->addHtml('<b>HTML Code</b>');
+```php
+  $objForm->addHtml('<b>HTML Code</b>');
+```
 
 
 ###### Headline-Element
 
 
-$objForm->addHeadline('Text Elemente');
+```php
+  $objForm->addHeadline('Text Elemente');
+``
 
 
 ###### Description-Element
 
 
-$objForm->addDescription('Beschreibungstext auch Mehrzeilig');
-
+```php
+  $objForm->addDescription('Beschreibungstext auch Mehrzeilig');
+```
 
 ###### Fieldset-Element
 
 
-$objForm->addFieldset('Fieldset',array('class'=>'myfieldset'));
+```php
+  $objForm->addFieldset('Fieldset',array('class'=>'myfieldset'));
+```
 
 
 ##### Hinweis: 
 
+
 * Wird ein Fieldset angelegt ist dieses:
-	a) bis zum Ende des Formulars geöffnet und schließt nach dem letzten Formular-Element oder 
-	b) geöffnet bis ein anderes Fieldset-Element angelegt wird und umschließt folglich alle Elemente vom Fieldset-Element-Methode zu Fieldset-Element-Methode
+	- a) bis zum Ende des Formulars geöffnet und schließt nach dem letzten Formular-Element oder 
+	- b) geöffnet bis ein anderes Fieldset-Element angelegt wird und umschließt folglich alle Elemente vom Fieldset-Element-Methode zu Fieldset-Element-Methode
 
 
 ***
