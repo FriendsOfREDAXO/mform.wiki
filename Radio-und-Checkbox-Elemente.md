@@ -32,7 +32,7 @@ Die Gruppe Radio- und Checkbox-Elemente stellt Checkbox-Formular-Elemente und Ra
 ### Radio und Checkboxen als Formular Elemente
 
 
-###### Eine Radiobuttons Gruppe oder Checkboxen werden jeweils durch ihre eigene Methode aufgerufen:
+###### Eine Radiobuttons-Gruppe oder Checkboxe werden jeweils durch ihre eigene Methode aufgerufen:
 
 
 * `addRadioField`
