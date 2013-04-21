@@ -35,7 +35,7 @@
 Mit der Methode `setParameters` können System-Button-Elementen diverse Parameter zugewiesen werden.
 
 
-# Es gibt in der Regel 2 Wege System-Buttons mit Parametern zu versehen:
+##### Es gibt in der Regel 2 Wege System-Buttons mit Parametern zu versehen:
 
 
 * Als Wert über den Konstruktor der System-Button-Methode.
