@@ -30,3 +30,27 @@
 
 
 # Sonstige Elementzuweisungen
+
+
+## Größe des Select-Feldes durch "setSize" festlegen
+
+
+Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe zuzuweisen. Dabei kann man sich für einen nummerishen Wert entscheiden oder via `full` das Feld automatisch berechnen lassen. `full` sorgt dann dafür, dass alle Select-Optionen angezeigt werden. `setSize` ist für einfache Select-Felder als auch für Multi-Select-Felder funktional.
+
+
+```php
+  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
+```
+
+```php
+  $objForm->addMultiSelectField(2);
+  $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
+  $objForm->setLabel('Select 2');
+  $objForm->setSize(2);
+```
+
+##### Hinweis: 
+
+
+* Es sind ausschließlich nummerische Werte und das Wort `full` erlaubt.
+* Die Methode `setSize` wirkt sich nur auf Select-Elemente aus.
