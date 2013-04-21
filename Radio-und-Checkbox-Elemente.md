@@ -133,7 +133,7 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 ***
 
 
-### Default-Value in Select- und Multiselect-Elementen
+### Default-Value in Radiobutton- oder Checkbox-Elementen
 
 
 ##### Wiki-Links zum Thema:
