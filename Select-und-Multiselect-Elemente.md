@@ -106,15 +106,9 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ## Optionen dem Konstruktor der Select- und Multiselect-Methode übergeben
 
 
-Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwingend erforderlich.
+##### Hinweis: 
 
-
-### Exemplarische Optionenzuweisungen
-
-
-```php
-  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
-```
+* Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwingend erforderlich.
 
 
 ##### Wiki-Links zum Thema:
@@ -129,9 +123,6 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwinge
 
 
 ## Attribute in Select- und Multiselect-Elementen
-
-
-### Exemplarische Attributzuweisungen
 
 
 ##### Hinweis:
@@ -154,21 +145,6 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwinge
 ## "setSize" in Select- und Multiselect-Elementen
 
 
-### Exemplarische "setSize"-Zuweisungen
-
-
-```php
-  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'),'full');
-```
-
-```php
-  $objForm->addMultiSelectField(2);
-  $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
-  $objForm->setLabel('Select 2');
-  $objForm->setSize(2);
-```
-
-
 ##### Wiki-Links zum Thema:
 
 
@@ -181,9 +157,6 @@ Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen zwinge
 
 
 ## Default-Value Text-Input-Elementen zuweisen
-
-
-### Exemplarische Default-Value-Zuweisungen
 
 
 ##### Wiki-Links zum Thema:
