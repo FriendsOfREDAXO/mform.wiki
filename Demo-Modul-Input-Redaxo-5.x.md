@@ -26,6 +26,9 @@
 # Modul-Input Demo Redaxo 5.x
 
 
+Für Redaxo 5 steht MForm ab der Version 3.0 zur Verfügung.
+
+
 ```php
 <?php
  /*
@@ -33,7 +36,7 @@
  
  @copyright  Copyright (c) 2011 by Doerr Softwaredevelopment
  @author     Joachim Doerr <mail@doerr-softwaredevelopment.com>
- @version    1.0.3
+ @version    3.2.0
 
  @rex_param  id     1
  @rex_param  name   001 - MODUL INPUT DEMO
@@ -133,7 +136,7 @@
  
  @copyright  Copyright (c) 2011 by Doerr Softwaredevelopment
  @author     Joachim Doerr <mail@doerr-softwaredevelopment.com>
- @version    1.0.3
+ @version    3.2.0
 
  @rex_param  id     2
  @rex_param  name   002 - MODUL MARKITUP INPUT DEMO
