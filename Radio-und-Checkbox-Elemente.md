@@ -68,38 +68,37 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 * Der erste Wert ID muss der REX_VALUE_ID entsprechen.
 
 
-***
-
-
 ### Radiobutton-Elemente
 
 
-###### Optionen und Label werden in der "addRadioField" Methode als $arrOptions und $arrAttributes übergeben, die einzelnen Radiobuttons werden aus den Reihen-Elementen des $arrOptions erzeugt:
+###### Optionen und Label werden in der "addRadioField" Methode als $arrOptions und $arrAttributes übergeben:
 
 
 ```php
-  $objForm->addRadioField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
+  $objForm->addRadioField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
 ```
 
 ###### Optionen werden durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
 
 
 ```php
-  $objForm->addRadioField(2,'REX_VALUE[2]');
+  $objForm->addRadioField(2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Radio Buttons 2');
 ```
 
-
-***
-
-
 ### Checkboxen-Element
 
 
+###### Option und Label werden in der "addCheckboxField" Methode als $arrOptions und $arrAttributes übergeben:
+
+
 ```php
-  $objForm->addCheckboxField(1,'REX_VALUE[1]',array(1=>'test-1'),array('label'=>'Select'));
+  $objForm->addCheckboxField(1,array(1=>'test-1'),array('label'=>'Select'));
 ```
+
+###### Option wird durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
+
 
 ```php
   $objForm->addCheckboxField(2,'REX_VALUE[2]');
@@ -108,35 +107,30 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 ```
 
 
-## Optionen und Attribute in Radiobutton- und Checkbox-Elementen
+***
 
 
-##### Es gibt 2 Wege Attribute für die beiden Element Typen zuzuweisen:
+## Optionen dem Konstruktor der Radio- und Checkbox-Methoden übergeben
 
 
-* als Wert über den Konstruktor des Elementes
-* als Wert über den Konstruktor der "setAttributes" oder "setOptions" Methode.
+Damit ein Radiobutton- oder Checkbox-Elementen mit Wert erscheint sind Optionen zwingend erforderlich.
 
 
-##### Hinweis:
-
-
-* Optionen und Attribute werden als Array dem Konstruktor übergeben.
-* Die Übergabe-Arrays müssen nach folgendem Schema Aufgebaut sein: `array('1_name'=>'1_wert', '2_name'=>'2_wert')`
-* Optionen sind erforderlich. 
-
-
-### Optionen dem Konstruktor der Radio- und Checkbox-Methoden übergeben
-
-
-Der Konstruktor der Radio- oder Checkboxen-Methode verarbeitet 4 Übergabewerte, dabei sind die ersten 2 Übergabewerte zwingend erforderlich. Die Weiteren sind optional, über sie können Optionen und Attribute übergeben werden. Optionen und Attribute werden als Array erwartet.
-
-Damit ein Select oder Multiselect-Feld mit Inhalt erscheint sind Optionen erforderlich.
-
+### Exemplarische Optionenzuweisungen
 
 ```php
   $objForm->addRadioField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Radio Buttons'));
 ```
+
+##### Wiki-Links zum Thema:
+
+
+* Grundlagen
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  	  * [Elementen Optionen zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Optionen-zuweisen)
+
+
+*** 
 
 
 ### Erlaubte Attribut Typen für Radiobutton- und Checkbox-Elemente
