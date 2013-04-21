@@ -1,0 +1,110 @@
+### Wiki Inhalt
+
+
+* [Home](https://github.com/joachimdoerr/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
+* Modul-Input Demo
+  * [Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
+* Grundlagen
+  * [Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+	    * <u>[Elementen Attribute zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Attribute-zuweisen)</u>
+		* [Elementen Parameter zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Parameter-zuweisen)
+		* [Elementen Optionen zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Optionen-zuweisen)
+		* [Elementen Validierungen zuweisen](https://github.com/joachimdoerr/mform/wiki/Elementen-Validierungen-zuweisen)
+		* [Default-Values definieren](https://github.com/joachimdoerr/mform/wiki/Default-Values-definieren)
+		* [Sonstige Zuweisungen](https://github.com/joachimdoerr/mform/wiki/Sonstige-Zuweisungen)
+* Formular Elemente
+  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * [Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)
+  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
+  * [Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)
+* Template System
+  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
+
+
+***
+
+
+# Elementen Attribute zuweisen
+
+
+Mit der `setAttributes` Methode können beliebigen Formular-Elementen Attribute zugewiesen werden.
+
+
+
+##### Es gibt in der Regel 2 Wege Elementen Attribute zuzuweisen:
+
+* Als Wert über den Konstruktor der Element-Methode.
+* Als Wert über den Konstruktor der `setAttributes` Methode.
+
+
+##### Hinweis:
+
+
+* Attribute werden als Array dem Konstruktor übergeben.
+* Das Übergabe-Array muss nach folgendem Schema Aufgebaut sein: `array('1_name'=>'1_wert', '2_name'=>'2_wert')`
+
+
+###### Beispiel für Attributübergaben
+
+
+```php
+  $objForm->addTextField(1);
+  $objForm->setLabel('Label Name');
+  $objForm->setAttributes(array('style'=>'width:200px'));
+  $objForm->setAttributes(array('class'=>'text_input_feld'));
+
+  $objForm->addTextField(2);
+  $objForm->setAttributes(array('label'=>'Label Name','style'=>'width:200px','class'=>'text_input_feld'));
+
+  $objForm->addTextField(3,array('label'=>'Label Name','style'=>'width:200px','class'=>'text_input_feld'));
+```
+
+
+##### Hinweis:
+
+
+* Das Attribut `label` ruft die `setLabel` Methode auf.
+* Das Attribut `validation` ruft die `setValidiations` Methode auf.
+* Das Attribut `size` ruft die `setSize` Methode auf.
+* Das Attribut `default-value` ruft die `setDefaultValue` Methode auf.
+
+
+##### Attribute können folgenden Formular-Elementen zugewiesen werden:
+
+
+* Text-Input- und Hidden-Elemente
+  * `addTextField`
+  * `addHiddenField`
+  * `addTextAreaField`
+  * `addTextReadOnlyField`
+  * `addTextAreaReadOnlyField`
+* Select-Elemente
+  * `addSelectField`
+  * `addMultiSelectField`
+* Checkbox- und Radio-Elemente
+  * `addCheckboxField`
+  * `addRadioField`
+* Strukturelle-Elemente
+  * `addHtml`
+  * `addHeadline`
+  * `addDescription`
+  * `addFieldset`
+
+
+##### Hinweis:
+
+
+* Auch wenn Attribute Elementen zugewiesen werden können welche in der Liste nicht aufgeführt wurden, werden diese jedoch dann nicht im HTML dieser Elemente geschrieben.
+
+
+###### Zulässigen und unzulässige Attribut Typen:
+
+
+* Alle möglichen Attribute ausgenommen `id`, `name`, `type`, `value`, `checked` und `selected`.
+* Das zulässige `validation` Attribut muss ein Array übergeben.
+* Dem zulässigen `label` Attribut kann ein Array oder String übergeben werden.
