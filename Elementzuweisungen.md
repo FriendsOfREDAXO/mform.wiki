@@ -58,9 +58,7 @@ Die Konstruktoren der Methoden `setAttributes`, `setParameter`, `setValidations`
 ###### Das Array ist wie folgt aufgebaut:
 
 
-```php
-array('1_name'=>'1_wert', '2_name'=>'2_wert')
-```
+`array('1_name'=>'1_wert', '2_name'=>'2_wert')`
 
 
 ###### Hinweis:
