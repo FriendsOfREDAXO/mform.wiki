@@ -1,28 +1,33 @@
-h3. Wiki Inhalt
+### Wiki Inhalt
 
-* "Home":https://github.com/joachimdoerr/mform/wiki 
-* "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
+
+* [Home](https://github.com/joachimdoerr/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
 * Modul-Input Demo
-** "+Demo Modul-Input Redaxo 5.x+":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x
-** "Demo Modul-Input Redaxo 4.5.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5
-** "Demo Modul-Input Redaxo 4.4.x":https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x
+  * <u>[Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)</u>
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
 * Grundlagen
-** "Modul Formulare erzeugen":https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen 
-** "Elementzuweisungen":https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen 
+  * [Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)
+  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
 * Formular Elemente
-** "Text Input und Hidden Elemente":https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente 
-** "Select und Multiselect Elemente":https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente 
-** "Radio und Checkbox Elemente":https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente 
-** "System Button Elemente":https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente 
-** "Text, HTML und Fieldset Elemente":https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente
+  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * [Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)
+  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
+  * [Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)
 * Template System
-** "Templates für Modul-Input-Style":https://github.com/joachimdoerr/mform/wiki/Templates
+  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
 
-hr. 
 
-h1. Modul-Input Demo Redaxo 5.x
+***
 
-<pre><code><?php
+
+# Modul-Input Demo Redaxo 5.x
+
+
+```php
+<?php
  /*
  MODUL INPUT DEMO
  
@@ -115,11 +120,14 @@ h1. Modul-Input Demo Redaxo 5.x
  echo $objForm->show_mform();
  
 ?>
-</code></pre>
+```
 
-h6. Markitup Textfeld einsetzen
 
-<pre><code><?php
+###### Markitup Textfeld einsetzen
+
+
+```php
+<?php
  /*
  MODUL INPUT DEMO
  
@@ -148,4 +156,5 @@ h6. Markitup Textfeld einsetzen
  // get formular
  echo $objForm->show_mform();
  
-?></code></pre>
+?>
+```
