@@ -62,10 +62,11 @@ Beide Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beacht
 ##### Hinweis:
 
 
-* Die ersten 2 Übergabewerte sind Pflichtwerde.
+* Der erste Übergabewerte `id` ist ein Pflichtwert.
 * Die weiteren Übergabewerte sind optional.
 * Optionen und Attribute können nur als Arrays übergeben werden.
-* Der erste Wert ID muss der REX_VALUE_ID entsprechen.
+* Der erste Wert `ID` muss der `REX_VALUE_ID` entsprechen.
+* Optionen sind zwingend erforderlich.
 
 
 ### Radiobutton-Elemente
