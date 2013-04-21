@@ -69,11 +69,11 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 
 ```php
-  $objForm->addSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
+  $objForm->addSelectField(1.1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
 ```
 
 ```php
-  $objForm->addSelectField(2);
+  $objForm->addSelectField(1.2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
 ```
@@ -83,11 +83,11 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 
 
 ```php
-  $objForm->addMultiSelectField(1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
+  $objForm->addMultiSelectField(2.1,array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
 ```
 
 ```php
-  $objForm->addMultiSelectField(2);
+  $objForm->addMultiSelectField(2.2);
   $objForm->setOptions(array(1=>'test-1',2=>'test-2'));
   $objForm->setLabel('Select 2');
 ```
@@ -135,7 +135,7 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ***
 
 
-## "setSize" in Select- und Multiselect-Elementen
+## Size von Select- und Multiselect-Elementen
 
 
 ##### Wiki-Links zum Thema:
