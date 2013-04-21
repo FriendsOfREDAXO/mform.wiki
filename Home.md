@@ -1,4 +1,4 @@
-h3. Wiki Inhalt
+### Wiki Inhalt
 
 * "+Home+":https://github.com/joachimdoerr/mform/wiki 
 * "Kurz Doku und Referenz":https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz
