@@ -172,7 +172,7 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
 
 
 * Es sind ausschließlich nummerische Werte und das Wort `full` erlaubt.
-* Die Methode `setSize` wirkt sich nur auf Select-Elemente ausschließlich.
+* Die Methode `setSize` wirkt sich nur auf Select-Elemente aus.
 
 
 ##### Wiki-Links zum Thema:
