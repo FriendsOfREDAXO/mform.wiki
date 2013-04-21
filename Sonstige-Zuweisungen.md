@@ -51,7 +51,7 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
 * Die Methode `setSize` wirkt sich nur auf Select-Elemente aus.
 
 
-###### Beispiel für "setSize"
+###### Beispiele für "setSize"
 
 
 ```php
@@ -64,3 +64,11 @@ Es ist durch die Methode `setSize` möglich einem Select-Feld eine feste Größe
   $objForm->setLabel('Select 2');
   $objForm->setSize(2);
 ```
+
+
+###### "setSize" kann für folgende Formular-Elemente definiert werden:
+
+
+* Select-Elemente
+  * `addSelectField`
+  * `addMultiSelectField`
