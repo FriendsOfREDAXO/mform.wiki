@@ -68,16 +68,9 @@ Diese 2 Typen können als Formular Elemente eingesetzt werden. Dabei ist zu beac
 ### Einfaches Select-Element
 
 
-###### Optionen und Label werden in der "addSelectField" Methode als $arrOptions und $arrAttributes übergeben:
-
-
 ```php
   $objForm->addSelectField(1,'REX_VALUE[1]',array(1=>'test-1',2=>'test-2'),array('label'=>'Select'));
 ```
-
-
-###### Optionen werden durch die "setOptions" Methode definiert und Label durch die "setLabel" Methode erfasst:
-
 
 ```php
   $objForm->addSelectField(2);
