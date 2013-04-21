@@ -1,4 +1,9 @@
-<pre><code><?php
+##### Hinweis:
+
+Für Redaxo 4.4.x müssen sie die Version 2.1.6 nutzen diese benötigt noch die REX_VALUE[x]-Übergabewerte.
+
+```php
+<?php
  /*
  MODUL INPUT DEMO
  
@@ -123,4 +128,4 @@ h6. Markitup Textfeld einsetzen
  // get formular
  echo $objForm->show_mform();
  
-?></code></pre>
+?>```
