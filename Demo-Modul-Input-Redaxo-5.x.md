@@ -39,13 +39,8 @@ MODUL INPUT DEMO
 @version 2.2.0
 */
 
-if(OOAddon::isAvailable('markitup'))
-{
-  a287_markitup::markitup('textarea.markitup1');
-}
-
 // instanziieren
-$objForm = new mform();
+$objForm = new MForm();
 
 // html
 $objForm->addHtml('<b>HTML Code</b>');
@@ -128,7 +123,7 @@ $objForm->addHtml('<b>HTML <i>Text</i></b>');
 
 
 // get formular
-echo $objForm->show_mform();
+echo $objForm->show();
 
 ?>
 ```
