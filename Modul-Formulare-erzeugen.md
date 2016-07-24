@@ -1,23 +1,23 @@
 ### Wiki Inhalt
 
 
-* [Home](https://github.com/joachimdoerr/mform/wiki)
-* [Kurz Doku und Referenz](https://github.com/joachimdoerr/mform/wiki/Kurz-Doku-und-Referenz)
+* [Home](https://github.com/FriendsOfREDAXO/mform/wiki)
+* [Kurz Doku und Referenz](https://github.com/FriendsOfREDAXO/mform/wiki/Kurz-Doku-und-Referenz)
 * Modul-Input Demo
-  * [Demo Modul-Input Redaxo 5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
-  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
-  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/joachimdoerr/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
+  * [Demo Modul-Input Redaxo 5.x](https://github.com/FriendsOfREDAXO/mform/wiki/Demo-Modul-Input-Redaxo-5.x)
+  * [Demo Modul-Input Redaxo 4.5.x](https://github.com/FriendsOfREDAXO/mform/wiki/Demo-Modul-Input-Redaxo-4.5)
+  * [Demo Modul-Input Redaxo 4.4.x](https://github.com/FriendsOfREDAXO/mform/wiki/Demo-Modul-Input-Redaxo-4.4.x)
 * Grundlagen
-  * <u>[Modul Formulare erzeugen](https://github.com/joachimdoerr/mform/wiki/Modul-Formulare-erzeugen)</u>
-  * [Elementzuweisungen](https://github.com/joachimdoerr/mform/wiki/Elementzuweisungen)
+  * <u>[Modul Formulare erzeugen](https://github.com/FriendsOfREDAXO/mform/wiki/Modul-Formulare-erzeugen)</u>
+  * [Elementzuweisungen](https://github.com/FriendsOfREDAXO/mform/wiki/Elementzuweisungen)
 * Formular Elemente
-  * [Text Input und Hidden Elemente](https://github.com/joachimdoerr/mform/wiki/Text-Input-und-Hidden-Elemente)
-  * [Select und Multiselect Elemente](https://github.com/joachimdoerr/mform/wiki/Select-und-Multiselect-Elemente)
-  * [Radio und Checkbox Elemente](https://github.com/joachimdoerr/mform/wiki/Radio-und-Checkbox-Elemente)
-  * [System Button Elemente](https://github.com/joachimdoerr/mform/wiki/System-Button-Elemente)
-  * [Text, HTML und Fieldset Elemente](https://github.com/joachimdoerr/mform/wiki/Text,-html-und-Fieldset-Elemente)
+  * [Text Input und Hidden Elemente](https://github.com/FriendsOfREDAXO/mform/wiki/Text-Input-und-Hidden-Elemente)
+  * [Select und Multiselect Elemente](https://github.com/FriendsOfREDAXO/mform/wiki/Select-und-Multiselect-Elemente)
+  * [Radio und Checkbox Elemente](https://github.com/FriendsOfREDAXO/mform/wiki/Radio-und-Checkbox-Elemente)
+  * [System Button Elemente](https://github.com/FriendsOfREDAXO/mform/wiki/System-Button-Elemente)
+  * [Text, HTML und Fieldset Elemente](https://github.com/FriendsOfREDAXO/mform/wiki/Text,-html-und-Fieldset-Elemente)
 * Template System
-  * [Templates für Modul-Input-Style](https://github.com/joachimdoerr/mform/wiki/Templates)
+  * [Templates für Modul-Input-Style](https://github.com/FriendsOfREDAXO/mform/wiki/Templates)
 
 
 ***
@@ -35,7 +35,7 @@ MForm erzeugt Modul-Formulare mit Hilfe der entsprechenden `mform` Klasse, diese
 Ähnlich wie z.B. `rex_form` muss auch für MForm ein Objekt initialisiert werden.
 
 
-`$objForm = new mform();`
+`$objForm = new MForm();`
 
 ### MForm Element-Erzeugung
 
@@ -53,7 +53,7 @@ Ab Version 2.2.0 benötigt MForm keine `REX_VALUE[x]`-Übergabe mehr. Da MForm a
 Wurden alle Elemente definiert muss final das Formular geparst und angezeigt werden.
 
 
-`echo $objForm->show_mform();`
+`echo $objForm->show();`
 
 
 ***
@@ -67,9 +67,9 @@ Wurden alle Elemente definiert muss final das Formular geparst und angezeigt wer
 
 ```php
 <?php
-  $objForm = new mform();
+  $objForm = new MForm();
   $objForm->addTextField(1.0,array('label'=>'Label Name','style'=>'width:200px'));
-  echo $objForm->show_mform();
+  echo $objForm->show();
 ?>
 ```
 
